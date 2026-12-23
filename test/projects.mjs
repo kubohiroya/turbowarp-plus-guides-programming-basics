@@ -56,3 +56,16 @@ test('published unit index and local resources',async()=>{
   const f=unzipSync(await fs.readFile('docs/work/'+id+'-4.0.sb3'));const p=JSON.parse(strFromU8(f['project.json']));assert.ok(p.targets.some(x=>x.name==='Pura'));assert.ok(p.targets.some(x=>x.name==='案内ロボット'));
  }
 });
+test('visible conversation entry and independent editing path',async()=>{
+ const index=JSON.parse(await fs.readFile('docs/talk-lessons/index.json','utf8'));
+ assert.ok(index.lessons.every(x=>x.launchHref.includes('screen=player')));
+ const html=await fs.readFile('docs/talk-lessons/index.html','utf8');
+ assert.equal((html.match(/class="practice-start"/g)||[]).length,16);
+ for(const [id] of units){
+  const practice=await fs.readFile('docs/practice/'+id+'.html','utf8');
+  assert.ok(practice.includes('screen=editor'),id);
+ }
+ assert.ok((await fs.readFile('docs/practice/plan.html','utf8')).includes('制作計画'));
+ assert.ok((await fs.readFile('docs/practice/build.html','utf8')).includes('完成課題の確認'));
+ assert.ok((await fs.readFile('docs/practice/present.html','utf8')).includes('試用と改善の記録'));
+});
