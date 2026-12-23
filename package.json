@@ -8,5 +8,8 @@
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.126",
     "@kubohiroya/turbowarp-plus-guides-template": "0.5.1"
+  },
+  "devDependencies": {
+    "scratch-render-fonts": "github:TurboWarp/scratch-render-fonts#7b6768fc6dfef6b343a06f992587b74807043961"
   }
 }
