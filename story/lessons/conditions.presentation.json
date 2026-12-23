@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "conditions",
+  "goal": "ロボットがいる場所によって案内を変える。",
+  "part": "制御と状態",
+  "term": "条件分岐",
+  "definition": "条件が真か偽かで実行する処理を選ぶ。",
+  "practice": "ステージ上でロボットを左・中央(x=0)・右へ移動してクリックする。",
+  "question": "xが0より大きい場合と、0の場合は同じ？",
+  "rubric": "真・偽の両方と境界0で、予想した案内が出る。",
+  "project": "practice/conditions-example.sb3",
+  "page": "practice/conditions.html",
+  "requires": "02–03：位置・イベント",
+  "sequence": [
+    "結果を予想する",
+    "ロボットがいる場所によって案内を変える。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Choose with a condition"
+}

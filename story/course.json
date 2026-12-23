@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "programming-basics",
+  "title": "プラとモコのScratch／TurboWarp Plusプログラミング入門",
+  "summary": "標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全16単元。アカウント不要。",
+  "lessons": [
+    {
+      "id": "first-project",
+      "source": "lessons/first-project.k4.yml",
+      "presentation": "lessons/first-project.presentation.json"
+    },
+    {
+      "id": "coordinates",
+      "source": "lessons/coordinates.k4.yml",
+      "presentation": "lessons/coordinates.presentation.json"
+    },
+    {
+      "id": "input-events",
+      "source": "lessons/input-events.k4.yml",
+      "presentation": "lessons/input-events.presentation.json"
+    },
+    {
+      "id": "repeat",
+      "source": "lessons/repeat.k4.yml",
+      "presentation": "lessons/repeat.presentation.json"
+    },
+    {
+      "id": "forever",
+      "source": "lessons/forever.k4.yml",
+      "presentation": "lessons/forever.presentation.json"
+    },
+    {
+      "id": "conditions",
+      "source": "lessons/conditions.k4.yml",
+      "presentation": "lessons/conditions.presentation.json"
+    },
+    {
+      "id": "variables",
+      "source": "lessons/variables.k4.yml",
+      "presentation": "lessons/variables.presentation.json"
+    },
+    {
+      "id": "logic-stop",
+      "source": "lessons/logic-stop.k4.yml",
+      "presentation": "lessons/logic-stop.presentation.json"
+    },
+    {
+      "id": "messages",
+      "source": "lessons/messages.k4.yml",
+      "presentation": "lessons/messages.presentation.json"
+    },
+    {
+      "id": "lists",
+      "source": "lessons/lists.k4.yml",
+      "presentation": "lessons/lists.presentation.json"
+    },
+    {
+      "id": "custom-blocks",
+      "source": "lessons/custom-blocks.k4.yml",
+      "presentation": "lessons/custom-blocks.presentation.json"
+    },
+    {
+      "id": "arguments",
+      "source": "lessons/arguments.k4.yml",
+      "presentation": "lessons/arguments.presentation.json"
+    },
+    {
+      "id": "debug-test",
+      "source": "lessons/debug-test.k4.yml",
+      "presentation": "lessons/debug-test.presentation.json"
+    },
+    {
+      "id": "plan",
+      "source": "lessons/plan.k4.yml",
+      "presentation": "lessons/plan.presentation.json"
+    },
+    {
+      "id": "build",
+      "source": "lessons/build.k4.yml",
+      "presentation": "lessons/build.presentation.json"
+    },
+    {
+      "id": "present",
+      "source": "lessons/present.k4.yml",
+      "presentation": "lessons/present.presentation.json"
+    }
+  ],
+  "extras": [
+    {
+      "href": "en.html",
+      "label": "English overview"
+    },
+    {
+      "href": "connections.html",
+      "label": "次に学ぶ講座"
+    }
+  ]
+}

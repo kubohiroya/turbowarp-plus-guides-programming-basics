@@ -1,0 +1,43 @@
+import fs from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+const data=JSON.parse(await fs.readFile('story/units.json','utf8'));
+const base=JSON.parse(await fs.readFile('scripts/dialogue-base.json','utf8'));
+const write=(file,obj)=>fs.writeFile(file,JSON.stringify(obj,null,2)+'\n');
+await fs.mkdir('story/lessons',{recursive:true});await fs.mkdir('docs/practice',{recursive:true});
+execFileSync('python3',['scripts/projects.py'],{stdio:'inherit'});
+const title='プラとモコのScratch／TurboWarp Plusプログラミング入門';
+const course={version:1,id:'programming-basics',title,summary:'標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全16単元。アカウント不要。',lessons:[],extras:[{href:'en.html',label:'English overview'},{href:'connections.html',label:'次に学ぶ講座'}]};
+const prerequisites=[
+ 'なし。エディターで新規作品を作る。','01：旗と実行順','01–02：実行・座標','01–02：実行順・座標','03–04：イベント・繰り返し','02–03：位置・イベント','01、03：旗・クリック','04–07：繰り返し・条件・変数','03、06：イベントと条件','07：変数に値を入れる','01、04：順序と繰り返し','11：定義・呼び出し','06–08：条件と変数','03–09、11：入力・制御・データ・部品','14：自分で書いた計画','15：自分で作った作品'
+];
+const steps=['何もないところから','制御と状態','データと部品','自分の作品を作る'];
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const root='https://kubohiroya.github.io/turbowarp-plus-guides-programming-basics/';
+const editor=p=>'https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&screen=editor&project_url='+encodeURIComponent(root+p);
+const header='<script type="module" src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script>';
+const page=(title,body,lang='ja',up='')=>'<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+up+'practice-style.css">'+header+'</head><body><turbowarp-plus-header family-only></turbowarp-plus-header><main>'+body+'</main></body></html>\n';
+await fs.writeFile('docs/practice-style.css',`*{box-sizing:border-box}body{margin:0;color:#172a3b;background:#f4f7fb;font:16px/1.7 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px}a{color:#145caa}h1{line-height:1.35}h2{line-height:1.35;font-size:1.3rem}section,article{background:white;padding:18px;border:1px solid #dce6ef;border-radius:12px;margin:16px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.primary{display:inline-block;padding:10px 16px;background:#185fa0;color:#fff;border-radius:8px;text-decoration:none;font-weight:700}nav{display:flex;gap:12px;flex-wrap:wrap}.hint{padding:12px;background:#e8f2ff;border-left:4px solid #185fa0}.diagram{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.diagram span{border:2px solid #7295b6;border-radius:8px;background:#f3f8ff;padding:8px}.record{width:100%;min-height:7em;font:inherit;border:1px solid #9caec0;border-radius:6px;padding:8px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #dde5ee}summary{cursor:pointer;font-weight:700}@media(max-width:480px){main{padding:12px}section,article{padding:12px}h1{font-size:1.5rem}}@media print{.actions,nav,turbowarp-plus-header{display:none}body{background:white}main{max-width:none}}`);
+const table=(u,ix)=>'<tr><th>'+String(ix+1).padStart(2,'0')+'</th><td><a href="talk-lessons/index.html#chapter-'+String(ix+1).padStart(2,'0')+'">'+esc(u[2])+'</a></td><td>'+esc(u[3])+'</td><td>'+u[4]+' min</td></tr>';
+for(let i=0;i<data.length;i++){
+ const [id,name,en,stage,minutes,term,definition,goal,question,action,modify,rubric,...lines]=data[i];
+ const num=String(i+1).padStart(2,'0');
+ const d=structuredClone(base);d.variables.title=name;d.variables.summary=goal;
+ const all=[['motivation',lines.slice(0,2)],['feature',lines.slice(2,4)],['practice',[lines[4],lines[5], '会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。']],['more',['確認の問い：'+question,'終了条件：'+rubric]]];
+ for(const [j,[sec,speech]] of all.entries()){
+  const orig=d.scenes[sec],prefix=orig.filter(a=>!Object.keys(a)[0].endsWith('.say')&&!a.goto);
+  d.scenes[sec]=[...prefix,...speech.map((line,k)=>{const actor=k%2===0?'Moko':'Pura';return {[actor+'.say']:{text:line,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec==='practice'&&k===1?{point:{block:'puraSend'}}:{})}}}),...(j<3?[{goto:all[j+1][0]}]:[])];
+ }
+ const p={version:1,id,goal,part:steps[i<4?0:i<8?1:i<13?2:3],term,definition,practice:modify.length<=90?modify:goal,question,rubric,project:'practice/'+id+'-example.sb3',page:'practice/'+id+'.html',requires:prerequisites[i],sequence:['結果を予想する',goal,'変更前後を比べる'],minutes,stage,titleEn:en};
+ await write('story/lessons/'+id+'.k4.yml',d);await write('story/lessons/'+id+'.presentation.json',p);
+ course.lessons.push({id,source:'lessons/'+id+'.k4.yml',presentation:'lessons/'+id+'.presentation.json'});
+ const cap=i>=13;
+ const sample=i===0?'新規作品を作る（エディター）':cap?'新規作品の素材例を開く':'開始作品を開く';
+ const open=i===0?'https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&screen=editor':editor('practice/'+id+'-start.sb3');
+ const h='<nav><a href="../talk-lessons/index.html#chapter-'+num+'">単元へ戻る</a><a href="../index.html">講座トップ</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a></nav><h1>'+num+' '+esc(name)+'</h1><p>'+minutes+'分（目安）・'+esc(stage)+'</p><p>'+esc(goal)+'</p><section><h2>1. 予想する</h2><p>'+esc(question)+'</p><div class="diagram"><span>'+esc(term)+'</span> → <span>自分で組む・変更する</span> → <span>結果を確認</span></div><p>'+esc(definition)+'</p></section><section><h2>2. 自分で組む</h2><p class="hint">'+esc(prerequisites[i])+'。会話の中の完成例とは別に、標準Scratchの実習作品を開きます。'+(cap?'単元14の計画・単元15の自作ファイルを優先してください。':'前の単元の作品がなくても始められます。')+'</p><div class="actions"><a class="primary" href="'+esc(open)+'" target="_blank" rel="noopener">'+sample+'</a><a download href="'+id+'-start.sb3">開始SB3を保存</a></div><p>'+esc(action)+'</p><p>最初に現在の作品があれば保存してください。緑旗で動かし、赤い停止ボタンで止めます。キー入力が使えない場合、クリック操作を利用するか、PCで該当課題を行います。</p></section><section><h2>3. 変えて確かめる</h2><p>'+esc(modify)+'</p><details><summary>完成例（自分で試した後に）</summary><p>一つの解答例です。自分の変更内容を説明できることを優先します。</p><div class="actions"><a class="primary" target="_blank" rel="noopener" href="'+esc(editor('practice/'+id+'-example.sb3'))+'">完成例を開く</a><a href="'+id+'-example.sb3" download>完成例SB3を保存</a></div></details></section><section><h2>4. 確認して記録する</h2><p><label><input type="checkbox"> '+esc(rubric)+'</label></p><label for="record">予想／実際／変更点・理由</label><textarea class="record" id="record" placeholder="（このページを閉じると入力は消えます。必要なら別のメモへコピーしてください）"></textarea><p>作品はコンピューターに保存し、再度読み込めるか確認します。</p></section><nav>'+(i?'<a href="'+data[i-1][0]+'.html">← 前の実習</a>':'')+(i+1<data.length?'<a href="'+data[i+1][0]+'.html">次の実習 →</a>':'<a href="../connections.html">次に学ぶ講座</a>')+'</nav>';
+ await fs.writeFile('docs/practice/'+id+'.html',page(name,h,'ja','../'));
+}
+await write('story/course.json',course);
+await write('story/assessment-checks.json',Object.fromEntries(data.map(u=>[u[0],u[11]])));
+await fs.writeFile('docs/en.html',page('Programming basics — Pura and Moko','<nav><a href="index.html">日本語</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">All courses</a></nav><h1>Scratch / TurboWarp Plus programming basics</h1><p>16 units, approximately 7 hours 25 minutes. Build, test and improve your own project using standard Scratch blocks; no account required. The dialogue and detailed practice instructions are currently in Japanese.</p><table><thead><tr><th>#</th><th>Unit</th><th>Stage (JA)</th><th>Time</th></tr></thead><tbody>'+data.map(table).join('')+'</tbody></table>','en'));
+const guides=[['イベント','events','03・09の入力イベントとメッセージを発展させる'],['状態設計','state-design','07・10の値とリストを発展させる'],['アルゴリズムとデータ構造','algorithms','04・06・07・10の制御とデータを発展させる'],['関数','functions','11・12の定義と引数を発展させる'],['再利用のための部品づくり','component-design','11・12を発展させ、部品の責務を考える'],['デバッグ','debugging','13の調査と再確認を発展させる'],['プレイテスト','playtesting','16の試用・改善を発展させる']];
+await fs.writeFile('docs/connections.html',page('次に学ぶ講座','<nav><a href="index.html">講座トップ</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html#recommended-learning-paths">全講座の学習経路</a></nav><h1>次に学ぶ講座</h1><p>すべての単元を修了する必要はありません。経験に合わせ、必要な単元から学びます。</p><section><h2>学習を始めるとき</h2><ul><li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/programming/">40分体験教材</a>（任意）</li><li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/">Plusエディター案内</a>（操作の参照）</li></ul></section><section><h2>専門講座</h2><ul>'+guides.map(([name,id,desc])=>'<li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-'+id+'/talk-lessons/">'+name+'</a>：'+desc+'</li>').join('')+'</ul></section>'));

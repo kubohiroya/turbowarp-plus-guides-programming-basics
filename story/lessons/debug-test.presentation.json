@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "debug-test",
+  "goal": "案内回数が再開始で0にならない不具合を直す。",
+  "part": "データと部品",
+  "term": "デバッグ",
+  "definition": "不具合を再現し、原因を調べ、修正して再確認すること。",
+  "practice": "通常の1回、境界の0回、複数回、再開始の全てを修正後に試す。",
+  "question": "何回操作してから再開始すれば不具合が見つかる？",
+  "rubric": "再現、原因、最小修正、再テストを記録して説明できる。",
+  "project": "practice/debug-test-example.sb3",
+  "page": "practice/debug-test.html",
+  "requires": "06–08：条件と変数",
+  "sequence": [
+    "結果を予想する",
+    "案内回数が再開始で0にならない不具合を直す。",
+    "変更前後を比べる"
+  ],
+  "minutes": 30,
+  "stage": "基礎",
+  "titleEn": "Debug and test"
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "present",
+  "goal": "試用をもとに作品を改善し、完成版をSB3で残す。",
+  "part": "自分の作品を作る",
+  "term": "改善",
+  "definition": "試した結果から問題や使いにくさを見つけ、変更すること。",
+  "practice": "一つ変更して再テストし、SB3を別名保存。開き直し、旗・入力・境界・再開始を確認。",
+  "question": "初めて使う人が迷う操作はない？",
+  "rubric": "改善前後の根拠と操作を説明でき、保存版が動く。",
+  "project": "practice/present-example.sb3",
+  "page": "practice/present.html",
+  "requires": "15：自分で作った作品",
+  "sequence": [
+    "結果を予想する",
+    "試用をもとに作品を改善し、完成版をSB3で残す。",
+    "変更前後を比べる"
+  ],
+  "minutes": 40,
+  "stage": "実践",
+  "titleEn": "Test, improve and save"
+}

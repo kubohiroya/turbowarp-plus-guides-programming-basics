@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "logic-stop",
+  "goal": "3回案内または中止で終了する案内デモを作る。",
+  "part": "制御と状態",
+  "term": "論理演算",
+  "definition": "かつ・または・ではないで、条件を組み合わせたり反転したりする。",
+  "practice": "0回で中止、2回、3回、終了後のクリック、旗で再開を試す。",
+  "question": "2回で中止したときも、3回に達したときも終了する？",
+  "rubric": "達成と中止の両方で終了し、終了後は回数が増えない。",
+  "project": "practice/logic-stop-example.sb3",
+  "page": "practice/logic-stop.html",
+  "requires": "04–07：繰り返し・条件・変数",
+  "sequence": [
+    "結果を予想する",
+    "3回案内または中止で終了する案内デモを作る。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Combine conditions and finish"
+}

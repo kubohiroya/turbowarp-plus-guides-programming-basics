@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "arguments",
+  "goal": "一つの移動部品で異なる距離を動く。",
+  "part": "データと部品",
+  "term": "引数",
+  "definition": "呼び出すときに処理へ渡す値。",
+  "practice": "引数を0や-20にも変え、予想する。旗で向きと初期位置を戻す。",
+  "question": "「進む 20」と「進む 50」でどんな違いが出る？",
+  "rubric": "2種類以上の引数で動きが変わり、0や負の値の結果を説明できる。",
+  "project": "practice/arguments-example.sb3",
+  "page": "practice/arguments.html",
+  "requires": "11：定義・呼び出し",
+  "sequence": [
+    "結果を予想する",
+    "一つの移動部品で異なる距離を動く。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Use block arguments"
+}

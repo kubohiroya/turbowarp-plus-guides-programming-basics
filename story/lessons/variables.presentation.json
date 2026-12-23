@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "variables",
+  "goal": "案内回数を記録し、旗で0に戻す。",
+  "part": "制御と状態",
+  "term": "変数",
+  "definition": "名前を付けた値を保持し、あとで読み取ったり変更したりする場所。",
+  "practice": "クリックせず、1回、3回、再開始を順に試す。増加量を2にして比べる。",
+  "question": "3回クリックしたあとで旗を押すといくつ？",
+  "rubric": "0・1・複数回・再開始で期待した値になる。",
+  "project": "practice/variables-example.sb3",
+  "page": "practice/variables.html",
+  "requires": "01、03：旗・クリック",
+  "sequence": [
+    "結果を予想する",
+    "案内回数を記録し、旗で0に戻す。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Store and update values"
+}
