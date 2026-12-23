@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "lists",
+  "goal": "訪問場所の記録を作り、最初の記録を読む。",
+  "part": "データと部品",
+  "term": "リスト",
+  "definition": "複数の値を順番付きで保持するデータ。",
+  "practice": "右キーで「公園」を追加する処理を足す。空、1件、3件、再開始でリストを確認。",
+  "question": "同じ場所を2回追加すると何件になる？",
+  "rubric": "同じ値も別々の項目として記録され、項目の順番と件数を説明できる。",
+  "project": "practice/lists-example.sb3",
+  "page": "practice/lists.html",
+  "requires": "07：変数に値を入れる",
+  "sequence": [
+    "結果を予想する",
+    "訪問場所の記録を作り、最初の記録を読む。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Record ordered values"
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "coordinates",
+  "goal": "出発地点を決め、旗でいつでも戻れるようにする。",
+  "part": "何もないところから",
+  "term": "座標",
+  "definition": "ステージの中心を(0,0)とし、横の位置をx、縦をyで表す。",
+  "practice": "xを100、yを60に変えて予想する。向きを0度にして30歩動く結果も比べる。",
+  "question": "ロボットをドラッグしてから緑旗を押すとどこに戻る？",
+  "rubric": "異なる位置・向きから再開しても、設定した位置と向きから同じ動きをする。",
+  "project": "practice/coordinates-example.sb3",
+  "page": "practice/coordinates.html",
+  "requires": "01：旗と実行順",
+  "sequence": [
+    "結果を予想する",
+    "出発地点を決め、旗でいつでも戻れるようにする。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "入門",
+  "titleEn": "Position and direction"
+}

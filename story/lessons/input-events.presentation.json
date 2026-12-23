@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "input-events",
+  "goal": "自分の操作で案内ロボットを左右に動かす。",
+  "part": "何もないところから",
+  "term": "イベント",
+  "definition": "キーを押す、スプライトをクリックするなど、処理を開始する合図。",
+  "practice": "クリックしたときに「案内します」と1秒言う処理を追加する。タップできる場合はクリックを試す。",
+  "question": "旗を押すだけで左右に動く？",
+  "rubric": "左右のキーとクリックの各入力が対応する動作を起こす。",
+  "project": "practice/input-events-example.sb3",
+  "page": "practice/input-events.html",
+  "requires": "01–02：実行・座標",
+  "sequence": [
+    "結果を予想する",
+    "自分の操作で案内ロボットを左右に動かす。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "入門",
+  "titleEn": "Respond to input"
+}

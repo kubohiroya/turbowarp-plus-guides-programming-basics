@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "custom-blocks",
+  "goal": "何度も使う案内動作を一つの定義にまとめる。",
+  "part": "データと部品",
+  "term": "定義ブロック",
+  "definition": "命令のまとまりに名前をつけて呼び出せるScratchのブロック。",
+  "practice": "定義の30を50に変更し、どちらから呼んでも移動量が変わるか確かめる。",
+  "question": "定義側の移動量を変えたら、呼び出す2箇所に影響する？",
+  "rubric": "元の処理と同じ結果になり、変更する場所が1箇所になったと説明できる。",
+  "project": "practice/custom-blocks-example.sb3",
+  "page": "practice/custom-blocks.html",
+  "requires": "01、04：順序と繰り返し",
+  "sequence": [
+    "結果を予想する",
+    "何度も使う案内動作を一つの定義にまとめる。",
+    "変更前後を比べる"
+  ],
+  "minutes": 25,
+  "stage": "基礎",
+  "titleEn": "Name a reusable block"
+}

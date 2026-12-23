@@ -1,0 +1,12 @@
+{
+  "name": "turbowarp-plus-guides-programming-basics",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/materials.mjs && pura-guides prepare && pura-guides build && node scripts/finish.mjs",
+    "test": "node --test test/*.mjs"
+  },
+  "dependencies": {
+    "@kubohiroya/turbowarp-kamishibai-app": "4.0.126",
+    "@kubohiroya/turbowarp-plus-guides-template": "0.5.1"
+  }
+}
