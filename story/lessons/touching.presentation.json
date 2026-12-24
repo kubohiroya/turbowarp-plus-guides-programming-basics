@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "touching",
+  "goal": "ロボットが駅に着いたことを知らせ、到着回数を1回ずつ数える。",
+  "part": "ゲームやクイズの部品",
+  "term": "当たり判定",
+  "definition": "スプライトが別のスプライトや端などに触れているかを調べること。",
+  "practice": "触れるまで待つ→1回数える→離れるまで待つ、の順に直し、通過・停止・往復で比べる。",
+  "question": "駅に触れている間ずっと調べると、到着回数はいくつになる？",
+  "rubric": "触れている間の数えすぎを説明し、1回の到着を1回だけ数える作品に直す。",
+  "project": "practice/touching-example.sb3",
+  "page": "practice/touching.html",
+  "requires": "05、07、08：ずっと・変数・条件の組み合わせ",
+  "sequence": [
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
+  ],
+  "minutes": 35,
+  "stage": "基礎",
+  "titleEn": "Detect touching sprites"
+}

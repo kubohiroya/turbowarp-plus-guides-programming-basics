@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "ask-answer",
+  "goal": "行き先を尋ね、入力された答えに合わせて案内を変える。",
+  "part": "ゲームやクイズの部品",
+  "term": "答え",
+  "definition": "「聞いて待つ」で入力された文字を持つブロック。次に入力すると新しい値に変わる。",
+  "practice": "「公園」の分岐と、どちらでもない場合の案内を加える。空欄や「えき」も試す。",
+  "question": "「駅」でも「公園」でもない答えを入れると、ロボットは何と言う？",
+  "rubric": "答えごとの案内と、想定外の答えへの案内を試し、比べ方の限界を説明する。",
+  "project": "practice/ask-answer-example.sb3",
+  "page": "practice/ask-answer.html",
+  "requires": "03、06：クリックのイベント・条件分岐",
+  "sequence": [
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
+  ],
+  "minutes": 35,
+  "stage": "基礎",
+  "titleEn": "Ask and use an answer"
+}
