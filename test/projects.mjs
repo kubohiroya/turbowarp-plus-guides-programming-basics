@@ -56,9 +56,9 @@ test('published unit index and local resources',async()=>{
   const f=unzipSync(await fs.readFile('docs/work/'+id+'-4.0.sb3'));const p=JSON.parse(strFromU8(f['project.json']));assert.ok(p.targets.some(x=>x.name==='Pura'));assert.ok(p.targets.some(x=>x.name==='案内ロボット'));
  }
 });
-test('visible conversation entry and independent editing path',async()=>{
+test('conversation opens beside its sample blocks, with an independent editing path',async()=>{
  const index=JSON.parse(await fs.readFile('docs/talk-lessons/index.json','utf8'));
- assert.ok(index.lessons.every(x=>x.launchHref.includes('screen=player')));
+ assert.ok(index.lessons.every(x=>x.launchHref.includes('screen=editor')));
  const html=await fs.readFile('docs/talk-lessons/index.html','utf8');
  assert.equal((html.match(/class="practice-start"/g)||[]).length,units.length);
  for(const [id] of units){
@@ -78,7 +78,7 @@ test('revised units have original dialogues, local SVGs, practice steps and indi
   assert.ok(info.steps.length>=3&&info.cases.length>=3&&info.assessment.length>=3,id);
   const d=JSON.parse(await fs.readFile('story/lessons/'+id+'.k4.yml','utf8'));
   const speech=Object.values(d.scenes).flat().flatMap(a=>Object.entries(a).filter(([k])=>k.endsWith('.say')).map(([,v])=>v));
-  assert.ok(speech.length>=17,id);assert.ok(speech.some(s=>typeof s.point==='string'),id);assert.ok(!speech.some(s=>s.point?.block==='puraSend'),id);
+  assert.ok(speech.length>=17,id);assert.ok(speech.some(s=>s.point),id);
   const fig=speech.find(s=>s.figure)?.figure;
   assert.equal(fig?.asset,'lessonFigure');assert.equal(d.assets.lessonFigure.kind,'image');
   assert.ok(fig.alt&&fig.caption);
@@ -149,11 +149,38 @@ test('ask-answer: known answers, blank and a different spelling',async()=>{
 });
 test('random-costume: number, costume and speech always agree',async()=>{
  const names=['駅','公園','図書館'];const v=await loaded('random-costume');try{
-  const board=v.runtime.targets[2];assert.deepEqual(board.getCostumes().map(c=>c.name),names);
+  const board=v.runtime.targets.find(t=>t.getName()==='案内板');assert.deepEqual(board.getCostumes().map(c=>c.name),names);
   let said='';v.runtime.on('SAY',(t,type,text)=>{if(text)said=text});
   v.greenFlag();await step(v);const seen=new Set();
   const random=Math.random;
   try{for(const r of [0,.4,.99]){Math.random=()=>r;await click(v,board);await step(v,60);const n=Number(value(v,'行き先番号'));seen.add(n);assert.equal(board.currentCostume,n-1);assert.equal(said,names[n-1]+'へ行こう');await step(v,1150);}}finally{Math.random=random}
   assert.deepEqual([...seen],[1,2,3]);
  }finally{v.quit()}
+});
+const guide=JSON.parse(await fs.readFile('story/guide.json','utf8'));
+test('every unit points at real sample blocks and answers each operation with a result figure',async()=>{
+ assert.deepEqual(Object.keys(guide),units.map(u=>u[0]));
+ for(const [id] of units){
+  const d=JSON.parse(await fs.readFile('story/lessons/'+id+'.k4.yml','utf8'));
+  const say=d.scenes.practice.flatMap(a=>Object.entries(a).filter(([k])=>k.endsWith('.say')).map(([k,v])=>({actor:k,...v})));
+  const built=unzipSync(await fs.readFile('docs/work/'+id+'-4.0.sb3')),project=JSON.parse(strFromU8(built['project.json']));
+  const sample=project.targets.find(t=>t.name===(id==='random-costume'?'案内板':'案内ロボット'));
+  const marker=' // _twconfig_',config=Object.values(project.targets[0].comments).flatMap(c=>c.text.split('\n')).find(l=>l.endsWith(marker));
+  const chat=JSON.parse(config.slice(0,-marker.length)).plusPresentation;
+  assert.equal(chat.guideAutoPopout,true);assert.equal(chat.guidePractices[id].name,sample.name,id);
+  let blocks=0;
+  for(const [i,step] of guide[id].entries()){
+   const at=say.findIndex(s=>s.anchor==='guide'+(i+1)+'Ask'),ask=say[at],result=say[at+1];
+   assert.equal(ask.actor,'Pura.say');assert.equal(result.actor,'Moko.say');assert.equal(result.anchor,'guide'+(i+1)+'Result');
+   if(typeof ask.point==='object'){blocks++;const b=sample.blocks[ask.point.block];if(step.point.block!=='puraSend')assert.equal(b.opcode==='event_whenbroadcastreceived'?'event_whenflagclicked':b.opcode,step.point.block,id);if(ask.point.input)assert.ok(b.inputs[ask.point.input],id)}
+   assert.ok(result.figure.alt&&result.figure.caption);
+   const svg=await fs.readFile('story/lessons/figures/guide/'+id+'-'+(i+1)+'.svg','utf8');
+   assert.ok(svg.includes(step.figure.title.replaceAll('&','&amp;')),id+': run npm run figures:guide');
+   // The figure must show the edited value or the stage result the dialogue describes.
+   for(const e of step.figure.edit??[])assert.ok(svg.includes('>'+e.value+'<'),id+' edited '+e.value);
+   for(const [op,label] of step.figure.do)if(op==='snap')assert.ok(svg.includes(label.replaceAll('&','&amp;')),id+': '+label);
+   assert.ok(!/url\(|<style|<script|<image|data:/.test(svg),id);
+  }
+  assert.ok(blocks>=1,id);
+ }
 });

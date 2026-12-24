@@ -370,6 +370,91 @@
       },
       {
         "Pura.say": {
+          "text": "案内板のコードだよ。「実習スタートを送る」の後で、「このスプライトが押されたとき」を何度かクリックしよう。番号はここで決まるよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b3"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "押すたびに変わった！ 番号が2なら、絵もセリフも公園だ。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "行き先番号が3で図書館の絵とセリフ、行き先番号が1で駅の絵とセリフになっている。",
+            "caption": "番号・絵・セリフがそろう"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "全部の絵を確かめるには、運に任せないこと。乱数を外して、ここに2と書いてみよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4",
+            "input": "VALUE"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "何度押しても公園。1、2、3と書き換えれば、全部を順番に確かめられるね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「行き先番号を2にする」に変わったブロックと、公園の絵で「公園へ行こう」と話す案内板。",
+            "caption": "確かめるために番号を固定した後"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "間違えやすいのは絵のほう。変数の代わりに、ここへも乱数を入れると、どうなると思う？",
+          "waitFor": "advance",
+          "anchor": "guide3Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b6"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "番号は1で「駅へ行こう」なのに、絵は図書館。乱数を二回使うと、別々の数になるんだ。",
+          "waitFor": "advance",
+          "anchor": "guide3Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult3",
+            "alt": "「行き先番号を1から3までの乱数にする」と「コスチュームを1から3までの乱数にする」が赤い枠。番号は1で「駅へ行こう」と話しているが、絵は図書館。",
+            "caption": "乱数を二回使った場合"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -521,6 +606,18 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/random-costume.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/random-costume-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/random-costume-2.svg"
+    },
+    "guideResult3": {
+      "kind": "image",
+      "file": "figures/guide/random-costume-3.svg"
     }
   },
   "actors": {

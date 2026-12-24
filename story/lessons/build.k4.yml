@@ -325,6 +325,63 @@
       },
       {
         "Pura.say": {
+          "text": "これは制作例。「実習スタートを送る」の後で、「このスプライトが押されたとき」を4回、終わるのを待ちながらクリックしよう。回数を決めるのはここだよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b11"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "3回目までは進んで案内、4回目は「終了」だけ。回数も3で止まったね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "案内回数は3。ロボットは4回目のクリックで「終了」と話している。",
+            "caption": "上限を超えたときまで試す"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "自分の作品で回数を変えるなら、このブロックの3を直す。直したら、ちょうどの回数と1回多い回数を試そう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b11",
+            "input": "OPERAND2"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "2にしたら、2回目までは案内、3回目で「終了」。境目の前後を試すと、間違いに気づけるね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「案内回数＜2」に変わったスクリプト。案内回数は2で、3回目のクリックで「終了」と話している。",
+            "caption": "上限を2に変えた後のブロックと結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -468,6 +525,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/build.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/build-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/build-2.svg"
     }
   },
   "actors": {

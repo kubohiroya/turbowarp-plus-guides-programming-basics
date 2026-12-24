@@ -359,6 +359,62 @@
       },
       {
         "Pura.say": {
+          "text": "「実習スタートを送る」をクリックして、しばらく見ていよう。止めるときは、動いている「ずっと」をクリックするよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b3"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "駅、公園、駅、公園……。止めるまで、ずっと続くね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "上の場面は「駅はこちら」、下の場面は「公園はこちら」と話すロボット。",
+            "caption": "ずっとの中を順に繰り返す"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "では、この「公園はこちら」を「ずっと」の外へ出して、下につないでみて。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b2"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "あれ、下にはつながらない。「ずっと」は終わらないから、次の命令がないんだね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「ずっと」の中には「駅はこちらと1秒言う」だけが残り、「公園はこちらと1秒言う」は離れて置かれている。ずっとの下側には次をつなぐ出っぱりがない。",
+            "caption": "「ずっと」の下にはつながらない"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -511,6 +567,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/forever.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/forever-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/forever-2.svg"
     }
   },
   "actors": {

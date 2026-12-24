@@ -327,8 +327,64 @@
           "anchor": "practiceLine3",
           "styles": [
             "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "まず「実習スタートを送る」で出発点に置き、次に「右向き矢印キーが押されたとき」をクリックしよう。会話中のキーは話の移動に使うから、帽子のクリックで試すよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
           ],
-          "point": "code.workspace"
+          "point": {
+            "block": "b5"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "xが30増えて、-120から-90になった！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "上の場面はx=-120、下の場面はx=-90にいるロボット。",
+            "caption": "右キーのスクリプトを1回動かした結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "1回で60進むようにしたい。直すのは右向き矢印のほうの、この数字だよ。変えたら、右と左を1回ずつ試そう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4",
+            "input": "DX"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "右は60、左は30。出発点に戻らず、x=-90で止まったよ。左も-60にそろえないとね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "右向き矢印の「x座標を60ずつ変える」と、左向き矢印の「x座標を-30ずつ変える」。右と左を1回ずつ動かしたロボットはx=-90にいる。",
+            "caption": "右だけを60にした後のブロックと結果"
+          }
         }
       },
       {
@@ -476,6 +532,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/input-events.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/input-events-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/input-events-2.svg"
     }
   },
   "actors": {

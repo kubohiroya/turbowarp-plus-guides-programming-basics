@@ -335,7 +335,9 @@
           "styles": [
             "pura"
           ],
-          "point": "palette.variables"
+          "point": {
+            "block": "b3"
+          }
         }
       },
       {
@@ -356,6 +358,63 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "「実習スタートを送る」の後で、「このスプライトが押されたとき」を2回、「右向き矢印キー」のかたまりを1回クリックしよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b3"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "駅、駅、公園の順に3つ入った。同じ「駅」でも、別の項目として残るんだ。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "訪問記録のリストに、1番目が駅、2番目が駅、3番目が公園と並んでいる。長さは3。",
+            "caption": "追加した順に並んだリスト"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "スペースキーのかたまりは、記録の1番目を話すよ。この番号を3に変えて、クリックしてみよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b13",
+            "input": "INDEX"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "3番目の「公園」になった。番号は、中身ではなく並んだ場所を指しているんだね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "スペースキーのスクリプトの「訪問記録の3番目」が赤い枠で囲まれ、ロボットが「公園」と話している。",
+            "caption": "3番目を話すように変えた後"
+          }
         }
       },
       {
@@ -503,6 +562,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/lists.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/lists-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/lists-2.svg"
     }
   },
   "actors": {

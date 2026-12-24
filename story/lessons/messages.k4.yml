@@ -343,6 +343,60 @@
       },
       {
         "Pura.say": {
+          "text": "「実習スタートを送る」の後で、「このスプライトが押されたとき」をクリックしよう。ここが送る側だよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "ロボットを押したのに、話したのは案内板だ！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "右上の案内板が「駅は右です」と話し、左のロボットは話していない。",
+            "caption": "案内ロボットが送り、案内板が話す"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "受け取る側を見よう。スプライトの一覧で「案内板」を選んでね。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": "sprite.list"
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「案内を受け取ったとき」があった。送る側と同じ「案内」だから届くんだね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "上は案内ロボットの「案内を送る」、下は案内板の「案内を受け取ったとき」。どちらもメッセージ名は「案内」。",
+            "caption": "送る側と受け取る側"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -495,6 +549,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/messages.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/messages-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/messages-2.svg"
     }
   },
   "actors": {

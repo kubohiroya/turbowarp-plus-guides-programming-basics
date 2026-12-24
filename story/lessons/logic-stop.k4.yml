@@ -299,8 +299,7 @@
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": "code.workspace"
+          ]
         }
       },
       {
@@ -321,6 +320,91 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "「実習スタートを送る」で始めて、「このスプライトが押されたとき」を3回クリックしよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b17"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "3回目で「案内終了」。右側の「中止」は0のままなのに終わったね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "案内回数が3、中止が0で、ロボットが「案内終了」と話している。",
+            "caption": "回数の条件で終わる"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "もう一度始めて、今度はすぐに「スペースキーが押されたとき」をクリックしよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b19"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "回数は0でも、中止が1になって終わった。「または」は、どちらか片方が真でいいんだ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "案内回数が0、中止が1で、ロボットが「案内終了」と話している。",
+            "caption": "中止の条件で終わる"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "最後に、間違えやすいところ。案内を5回に増やすには、この3だけ直せばいいかな？",
+          "waitFor": "advance",
+          "anchor": "guide3Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b1",
+            "input": "OPERAND2"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "ううん、二か所だ。終わる条件だけ5にすると、回数は「＜ 3」のせいで3で止まって、終われなくなるよ。",
+          "waitFor": "advance",
+          "anchor": "guide3Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult3",
+            "alt": "終わる条件の「案内回数＝5」と、数える条件の「案内回数＜5」が赤い枠で囲まれている。",
+            "caption": "5回にするために直す二か所"
+          }
         }
       },
       {
@@ -468,6 +552,18 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/logic-stop.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/logic-stop-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/logic-stop-2.svg"
+    },
+    "guideResult3": {
+      "kind": "image",
+      "file": "figures/guide/logic-stop-3.svg"
     }
   },
   "actors": {
