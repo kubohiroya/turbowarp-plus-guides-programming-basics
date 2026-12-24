@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "同じ動きを旗でもクリックでもするね。",
+          "text": "旗でもクリックでも、30歩進んで案内する同じコードを書いたよ。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "ひとまとまりの動作に名前をつけて呼べるよ。",
+          "text": "今度は同じまとまりを何度も書かずに名前を付けて、必要な所から呼び出してみよう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "名前を付けると、その動きがすぐ起こる？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "定義だけでは始まらない。呼び出す命令が実行されたときに中身を実行する。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "定義の帽子の下に動作を入れるのね。",
+          "text": "ブロック定義の『ブロックを作る』で名前を入力するのね。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,35 @@
       },
       {
         "Pura.say": {
-          "text": "呼び出しブロックを使うと定義の処理が実行される。",
+          "text": "『少し進んで案内』にし、定義の帽子の下に30歩と発話をつなごう。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "code.workspace",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "定義を1箇所変えると2箇所の呼び出しに反映",
+            "caption": "重複した処理を一つに"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "旗とクリックの下に同じ呼び出しを置く。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "呼び出し途中で定義に移り、終わったら呼び出した側の次の命令に戻る。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "1箇所を変えれば両方変わる？",
+          "text": "最初のコードで到着位置を記録したよ。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +295,41 @@
       },
       {
         "Pura.say": {
-          "text": "変更前後を比べよう。必要もないのに部品を増やす必要はないよ。",
+          "text": "今は呼び出しだけに置き換え、旗の出発位置を同じにして比較してみよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "旗もクリックも同じ結果。定義を50歩にしたら？",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "変更場所は定義の1箇所。両方の呼び出しに反映されるはず。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：定義側の移動量を変えたら、呼び出す2箇所に影響する？",
+          "text": "二つの呼び出しで50歩ずつ進んだよ。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：元の処理と同じ結果になり、変更する場所が1箇所になったと説明できる。",
+          "text": "重複を見つけて、名前を付けると変更が楽になる。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "でも命令が一つだけでも部品にした方がいい？",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "必要な時にまとめよう。次は同じ部品に違う距離を指定するよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/custom-blocks.svg"
     }
   },
   "actors": {

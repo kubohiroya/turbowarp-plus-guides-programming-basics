@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "案内はずっと出せるようにしたいな。",
+          "text": "駅と公園の案内を繰り返したいけど、何回にするか分からない。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,46 @@
       },
       {
         "Pura.say": {
-          "text": "回数を決めずに、止めるまで繰り返すこともできるよ。",
+          "text": [
+            "回数ではなく、止められるまで続ける『",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "ずっと"
+              }
+            },
+            "』があるよ。"
+          ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "ずっと"
+              }
+            },
+            "ならいつか終わる？"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "自分から回数で終わらない。停止操作で止めることができる。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +202,7 @@
       },
       {
         "Moko.say": {
-          "text": "一瞬で何度も変わると読めないね。",
+          "text": "『駅はこちら』と『公園はこちら』を入れればいいの？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +212,34 @@
       },
       {
         "Pura.say": {
-          "text": "秒数付きの発話なら、読む時間を確保できる。",
+          "text": "時間付き発話を入れて、読む時間を確保しよう。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "指定回数の後で終わるのか、停止まで続くのか",
+            "caption": "回数指定とずっと"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "時間なしならどうなる？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "続けて更新されるので、表示の区別が難しくなる。待つ時間は見る人のためにも大事だ。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +301,16 @@
       },
       {
         "Moko.say": {
-          "text": "止めたらどうなるのかな。",
+          "text": [
+            "二つの発話を",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "ずっと"
+              }
+            },
+            "の内側に入れたよ。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +320,50 @@
       },
       {
         "Pura.say": {
-          "text": "停止してから旗。回数の繰り返しとの違いを確かめよう。",
+          "text": "旗で開始し、数回の切り替えを見てから赤い停止ボタンで止めよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "editor.greenFlag"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "旗をもう一度押したら最初から始まった。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "ずっと"
+              }
+            },
+            "が終わったのではなく、実行を止めて再び開始したんだ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +423,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：回数を指定しなければ、いつ案内が終わる？",
+          "text": "2秒に変えると切り替わる回数が少なくなった。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +433,38 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：指定回数の繰り返しとずっとの違いを説明し、停止と再開始を確認。",
+          "text": [
+            "指定回数の場合は回数で終わる、",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "ずっと"
+              }
+            },
+            "の場合は停止するまで続く。"
+          ],
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "じゃあ操作を受けるスクリプトは別のままなんだね。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "旗からの継続動作と別のイベントが独立していることも試してみよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +507,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/forever.svg"
     }
   },
   "actors": {

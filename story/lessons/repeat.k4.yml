@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "同じブロックを4回並べたら長くなるね。",
+          "text": "20歩進んで少し待つ、を4回書いたらコードが長いね。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,38 @@
       },
       {
         "Pura.say": {
-          "text": "繰り返すブロックの中に命令を入れれば短くなるよ。",
+          "text": [
+            "同じまとまりを指定回数だけ行う",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "繰り返し"
+              }
+            },
+            "にまとめよう。"
+          ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "20歩が4回だから、80歩進むかな。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "そう。合計移動量は1回の移動量×回数で考えられる。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +194,15 @@
       },
       {
         "Moko.say": {
-          "text": "待つ命令も4回実行されるんだ。",
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "繰り返し"
+              }
+            },
+            "ブロックに空いたところがあるね。"
+          ],
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +212,43 @@
       },
       {
         "Pura.say": {
-          "text": "中に入った命令がひとまとまり。外側の命令とは違うよ。",
+          "text": "そこに動く命令と待つ命令を両方入れる。中の命令を1回のまとまりとして数えるよ。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "20歩と0.3秒待つを4回。動作と到着点を比較",
+            "caption": "4回の繰り返し"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "待つも中に入れる？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "入れた場合は毎回待つ。外なら",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "繰り返し"
+              }
+            },
+            "が終わってから1回待つ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +310,7 @@
       },
       {
         "Moko.say": {
-          "text": "回数を変えれば違う距離まで進めるね。",
+          "text": "最初の長いコードを動かして、到着位置を記録したよ。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +320,42 @@
       },
       {
         "Pura.say": {
-          "text": "2回と6回の結果を予想と比べてみよう。",
+          "text": "次に「4回繰り返す」を用いて同じ動きを作る。開始位置は変えないで比べてね。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "code.workspace"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "-120から80進んで-40、同じ結果になった。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "演算の掛け算ブロックは値を返すので、動く歩数欄に入れることもできる。ただし待つ回数は変わるよ。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +415,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：20歩を4回繰り返すと、合計何歩？",
+          "text": "一度に80歩動くのと20歩ずつ4回では、途中の様子が違うね。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +425,38 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：繰り返し回数×1回の移動量と実際の到着位置を説明できる。",
+          "text": "同じ到着点でも動作の過程は異なる。2回や6回に変えて確認しよう。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "前の単元のキーでも同じ動きを始められるかな。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "統合課題で試そう。旗で出発点を整え、キーで",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "繰り返し"
+              }
+            },
+            "を始める。"
+          ],
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +499,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/repeat.svg"
     }
   },
   "actors": {

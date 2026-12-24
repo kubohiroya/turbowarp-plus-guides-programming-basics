@@ -7,16 +7,16 @@
   "definition": "停止されるまで同じ処理を繰り返す制御ブロック。",
   "practice": "1秒を2秒に変え、赤い停止ボタンを押し、もう一度旗で再開する。",
   "question": "回数を指定しなければ、いつ案内が終わる？",
-  "rubric": "指定回数の繰り返しとずっとの違いを説明し、停止と再開始を確認。",
+  "rubric": "指定回数とずっとを区別し、表示時間・停止・再開始を確認する。",
   "project": "practice/forever-example.sb3",
   "page": "practice/forever.html",
-  "requires": "03–04：イベント・繰り返し",
+  "requires": "03–04：イベント・固定回数の繰り返し",
   "sequence": [
-    "結果を予想する",
-    "案内表示を交互に更新し、停止と再開始を確かめる。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 25,
+  "minutes": 30,
   "stage": "基礎",
   "titleEn": "Keep running and stop"
 }

@@ -5,18 +5,18 @@
   "part": "制御と状態",
   "term": "論理演算",
   "definition": "かつ・または・ではないで、条件を組み合わせたり反転したりする。",
-  "practice": "0回で中止、2回、3回、終了後のクリック、旗で再開を試す。",
+  "practice": "2回で中止、3回達成、終了後の操作と再開始を段階別に確認する。",
   "question": "2回で中止したときも、3回に達したときも終了する？",
-  "rubric": "達成と中止の両方で終了し、終了後は回数が増えない。",
+  "rubric": "基本と応用で終了条件を確認し、発展では終了後の更新を防ぐ。",
   "project": "practice/logic-stop-example.sb3",
   "page": "practice/logic-stop.html",
-  "requires": "04–07：繰り返し・条件・変数",
+  "requires": "04–07：繰り返し・比較・変数の初期化と更新",
   "sequence": [
-    "結果を予想する",
-    "3回案内または中止で終了する案内デモを作る。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 25,
+  "minutes": 45,
   "stage": "基礎",
   "titleEn": "Combine conditions and finish"
 }

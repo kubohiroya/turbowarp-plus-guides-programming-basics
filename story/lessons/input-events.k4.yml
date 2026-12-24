@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗だけじゃなくて、私が操作できるようにしたい。",
+          "text": "ロボットを自分で操作したい。旗だけでは足りないね。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "キーやクリックをきっかけに別の処理が始まるよ。",
+          "text": "入力は使う人からの合図。キーを押したときやスプライトをクリックしたときにも動作を始められるよ。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "緑旗の続きに右キーと左キーを置けばいい？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "それぞれ帽子の形だから、独立したスクリプトにする。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "それぞれ別の帽子ブロックから始まるんだ。",
+          "text": "右キーならxを30増やして、左キーなら30減らすんだね。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,42 @@
       },
       {
         "Pura.say": {
-          "text": "右と左ではxの変化量の符号を変えよう。",
+          "text": "動きの『x座標を30ずつ変える』では、今の位置から30足す。左は-30だ。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "右・左・クリックが異なる役割のスクリプトを始める",
+            "caption": "入力ごとに別スクリプト"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "合図は押したときに処理を始めるんだ。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "イベント"
+              }
+            },
+            "は処理の開始を知らせるできごと。旗が唯一の開始方法ではないよ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +292,7 @@
       },
       {
         "Moko.say": {
-          "text": "クリックには何を割り当てる？",
+          "text": "右と左の帽子を用意した。まず右を一回押す。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +302,42 @@
       },
       {
         "Pura.say": {
-          "text": "短い案内を言う処理を足して、3つの合図を試そう。",
+          "text": "ステージに操作が届くようにして、短く一回ずつ押そう。連続入力も試せる。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "クリックした場合には話してもらいたい。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "三つ目の帽子を使う。それぞれの下につなぐ命令を見比べよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ],
+          "point": "code.workspace"
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +397,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：旗を押すだけで左右に動く？",
+          "text": "右を押してから左を押したら元の位置、クリックで案内が出た。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +407,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：左右のキーとクリックの各入力が対応する動作を起こす。",
+          "text": "一つの長いスクリプトではなく、合図ごとに役割があるね。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "旗を押した場合は？",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "初期位置に戻るスクリプトが始まる。入力の違いを自分の言葉で説明しよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +472,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/input-events.svg"
     }
   },
   "actors": {

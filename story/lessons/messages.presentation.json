@@ -5,18 +5,18 @@
   "part": "データと部品",
   "term": "メッセージ",
   "definition": "別のスプライトなどに合図を送って処理を始める仕組み。",
-  "practice": "メッセージ名を「公園」に変え、送信側と受信側をそろえる。片方だけ変更した場合も確認。",
+  "practice": "別の新規メッセージを選び、一致・不一致の動作を確かめる。",
   "question": "ロボットが合図を送ると、案内板はどう動く？",
-  "rubric": "2つのスプライトの役割と、名前が一致する必要を説明できる。",
+  "rubric": "送信・受信を分担し、合図の一致・不一致を確認する。",
   "project": "practice/messages-example.sb3",
   "page": "practice/messages.html",
-  "requires": "03、06：イベントと条件",
+  "requires": "03：イベントとスプライト",
   "sequence": [
-    "結果を予想する",
-    "ロボットと案内板で役割を分ける。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 25,
+  "minutes": 35,
   "stage": "基礎",
   "titleEn": "Send messages between sprites"
 }

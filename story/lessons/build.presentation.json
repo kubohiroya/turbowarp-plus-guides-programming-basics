@@ -7,16 +7,16 @@
   "definition": "設計した動きを実際のプログラムとして組み立てること。",
   "practice": "一つ追加するたびに緑旗と停止を試す。境界を含む確認例を実行し、保存する。",
   "question": "最初にどの機能が動けば、作りたい作品を試せる？",
-  "rubric": "自分の作品で入力、制御、変数、部品化または分担が動く。",
+  "rubric": "計画から最小版・制作版を自作し、機能追加とテストを記録する。",
   "project": "practice/build-example.sb3",
   "page": "practice/build.html",
   "requires": "14：自分で書いた計画",
   "sequence": [
-    "結果を予想する",
-    "計画した作品を新規作品から作り、最小機能から追加する。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 50,
+  "minutes": 60,
   "stage": "実践",
   "titleEn": "Build your project"
 }
