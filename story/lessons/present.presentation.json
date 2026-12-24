@@ -7,16 +7,16 @@
   "definition": "試した結果から問題や使いにくさを見つけ、変更すること。",
   "practice": "一つ変更して再テストし、SB3を別名保存。開き直し、旗・入力・境界・再開始を確認。",
   "question": "初めて使う人が迷う操作はない？",
-  "rubric": "改善前後の根拠と操作を説明でき、保存版が動く。",
+  "rubric": "自作作品の試用・改善前後の根拠を記録し、保存版を再読込する。",
   "project": "practice/present-example.sb3",
   "page": "practice/present.html",
   "requires": "15：自分で作った作品",
   "sequence": [
-    "結果を予想する",
-    "試用をもとに作品を改善し、完成版をSB3で残す。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 40,
+  "minutes": 45,
   "stage": "実践",
   "titleEn": "Test, improve and save"
 }

@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "何も指示しないロボットは動かないね。",
+          "text": "ロボットにあいさつしてほしいな。どうすれば動くの？",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "命令をブロックでつなぐと、その順番で動くよ。",
+          "text": "コンピューターにしてほしいことを、ブロックで組み立てる。それがプログラムだよ。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "新しい作品には、すでにネコなどのスプライトがいるね。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "スプライトは動かす相手、ステージは動く場所。まず相手を選ぼう。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗はプログラムを始める合図なんだね。",
+          "text": "イベントの黄色いブロックは形が違うね。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,35 @@
       },
       {
         "Pura.say": {
-          "text": "緑旗が押されたときの下に、言う・動くをつなごう。",
+          "text": "帽子の形はスクリプトの入口。緑の旗が押されたとき、下につないだ命令を上から順に実行するよ。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "palette.events",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "旗から始まる2つの命令の順を入れ替える",
+            "caption": "同じ命令、違う順番"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「こんにちは」と30歩動く命令を別々に置いたら？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "旗につながっていない命令は旗からは実行されない。つないで順番を確かめよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "順序を逆にしたら先に動くはず！",
+          "text": "先に話して、それから動くと予想したよ。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +295,41 @@
       },
       {
         "Pura.say": {
-          "text": "旗を押して結果を比べ、ファイルからコンピューターに保存しよう。",
+          "text": "見た目から「こんにちは と2秒言う」、動きから「30歩動かす」をつなぎ、旗を押そう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "話してから移動した！ 次は逆にしてみる。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "ブロックをドラッグして順番を組み替えよう。同じ場所から試すと比べやすいよ。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：「こんにちは」を2秒言ってから30歩動く。順番を逆にするとどうなる？",
+          "text": "逆にしたら、移動してから話した。命令は同じなのにね。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：発話と移動の順序が変わる理由を説明し、保存したSB3を開き直せる。",
+          "text": "一つのスクリプトでは実行順が結果に関係する。他のイベントは別に始まることもあるよ。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "作った作品をあとで開けるようにしたい。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "ファイルからSB3を保存し、開き直して旗を押そう。次は出発位置を決めるよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/first-project.svg"
     }
   },
   "actors": {

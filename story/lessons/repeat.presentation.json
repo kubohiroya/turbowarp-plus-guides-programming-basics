@@ -7,16 +7,16 @@
   "definition": "同じ命令のまとまりを指定した回数だけ実行する。",
   "practice": "回数を2、6に変え、出発点からの移動量を予想し確認する。",
   "question": "20歩を4回繰り返すと、合計何歩？",
-  "rubric": "繰り返し回数×1回の移動量と実際の到着位置を説明できる。",
+  "rubric": "展開版と繰り返し版を比較し、回数×移動量を説明する。",
   "project": "practice/repeat-example.sb3",
   "page": "practice/repeat.html",
   "requires": "01–02：実行順・座標",
   "sequence": [
-    "結果を予想する",
-    "ロボットが決められた歩数で進む処理を短く書く。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 25,
+  "minutes": 30,
   "stage": "入門",
   "titleEn": "Repeat a sequence"
 }

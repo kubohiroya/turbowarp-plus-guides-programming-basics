@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "計画した作品をいっぺんに全部作るのは難しそう。",
+          "text": "計画を見ながら作品を作るよ。初めに何を作るべき？",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,12 +101,33 @@
       },
       {
         "Pura.say": {
-          "text": "まず一つ入力して反応するものを作ろう。",
+          "text": "一つの入力に、一つの反応が起きる最小版を組もう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "何も起きないと困るから、まずクリックで案内を表示する。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "そこまで動いたら保存しよう。次に計画に必要な機能を一つずつ足す。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
+          "styles": [
+            "pura"
+          ],
+          "point": "editor.fileMenu"
         }
       },
       {
@@ -165,7 +186,7 @@
       },
       {
         "Moko.say": {
-          "text": "できたら変数や条件を足すのね。",
+          "text": "得点や回数が必要だから変数を作って旗で初期化する。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +196,34 @@
       },
       {
         "Pura.say": {
-          "text": "追加するごとにテストしよう。リストは必要なときだけ使うよ。",
+          "text": "値が正しく更新されることを先に確認。次に条件や繰り返しを必要な時だけ追加する。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "機能を一つ足すごとに実行・確認・保存",
+            "caption": "最小版から制作版へ"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "役割を分ける方法はメッセージか定義ブロックを選べばいいね。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "自分の題材でなぜその方法が合うのか説明できるようにしよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "お手本と違う題材でもいい？",
+          "text": "一気に追加したら動かなくなった。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +295,41 @@
       },
       {
         "Pura.say": {
-          "text": "もちろん。自分の変更が動くことを確かめよう。",
+          "text": "最後に動いた版へ戻り、変更を一個ずつ試そう。13で学んだ再現と最小修正を使えるね。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "動いたので普通の操作と境界、再開始も試す。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "計画に書いた期待結果との差を記録。追加機能は最小版が動いてからでいい。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：最初にどの機能が動けば、作りたい作品を試せる？",
+          "text": "案内の見本と違う作品になったよ。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：自分の作品で入力、制御、変数、部品化または分担が動く。",
+          "text": "自分で考えた題材ならそれでいい。見本は1つの例に過ぎない。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "完成したSB3を残しておこう。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "次に使う人に試してもらい、改善する。制作時の記録とSB3を保存してね。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/build.svg"
     }
   },
   "actors": {

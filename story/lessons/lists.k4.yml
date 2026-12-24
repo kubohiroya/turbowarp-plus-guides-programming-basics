@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "案内した場所を全部覚えておきたい。",
+          "text": "案内回数だけじゃなく、訪れた場所全部を覚えたい。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,38 @@
       },
       {
         "Pura.say": {
-          "text": "変数1つより、順番のあるリストが便利だよ。",
+          "text": [
+            "変数は一つの値。複数の値を順序付きで持つなら",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "リスト"
+              }
+            },
+            "を使おう。"
+          ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "同じ駅を二回訪ねることもあるよ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "同じ文字列も別の項目として入る。最初の項目は番号1。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +194,16 @@
       },
       {
         "Moko.say": {
-          "text": "駅を2回入れると同じ名前が2つ並ぶのね。",
+          "text": [
+            "空の",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "リスト"
+              }
+            },
+            "から1番目を取り出したら？"
+          ],
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +213,42 @@
       },
       {
         "Pura.say": {
-          "text": "1番目は最初の値。空ならその項目はないので確認してから読もう。",
+          "text": "項目がないので、先に長さが0か調べる。入っていれば番号で取り出せるよ。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "駅を2回、公園を1回追加すると重複して3項目",
+            "caption": "順番・項目番号・長さ"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "リスト"
+              }
+            },
+            "には駅や公園という文字列を入れられるんだね。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "個々の値と、順番と、長さを区別しよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +310,7 @@
       },
       {
         "Moko.say": {
-          "text": "次は公園も追加するね。",
+          "text": "旗で全部消して、クリックで駅を追加したよ。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +320,51 @@
       },
       {
         "Pura.say": {
-          "text": "空から複数件まで試し、旗で全部消えるか確かめよう。",
+          "text": [
+            "追加の後なら1番目は存在する。",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "リスト"
+              }
+            },
+            "表示で確認してから読み取ろう。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "palette.variables"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "右キーで公園を追加すると順番はどうなる？",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "末尾に追加される。駅、駅、公園なら1番目は駅、件数は3。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +424,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：同じ場所を2回追加すると何件になる？",
+          "text": "最後に旗を押したら空になった。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +434,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：同じ値も別々の項目として記録され、項目の順番と件数を説明できる。",
+          "text": "新たな試行で記録を消すのも初期化。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "空の時と、同じ値を2回入れた時を比較したよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "項目番号と件数を説明して、次は処理そのものをまとめよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +499,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/lists.svg"
     }
   },
   "actors": {

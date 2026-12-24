@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "自分では使えるけど、初めての人にも分かるかな。",
+          "text": "自分では動かせるけれど、初めての人も使えるかな。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "説明なしで試してもらって、迷ったところを聞こう。一人なら別条件で試そう。",
+          "text": "作った人と初めて使う人では見え方が違う。目的や操作で迷うところを調べよう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "まず説明せず他の人に試してもらうね。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "一人なら別条件の自己テストで代替できる。ただし他者試用とは区別して記録しよう。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "何を直したか残しておくのね。",
+          "text": "案内の終わり方が分かりにくかったみたい。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,43 @@
       },
       {
         "Pura.say": {
-          "text": "改善前後で同じ条件を試すと、変化を説明できるよ。",
+          "text": [
+            "起きたことを先に記録し、どこを",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "改善"
+              }
+            },
+            "すればよいか考えよう。"
+          ],
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "同じ条件で比較し、改善版を別名保存",
+            "caption": "試用の前後を記録する"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "終了時にもう一度旗を押すよう表示したらどうかな。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "試用した条件を同じにして、変更前と後を比べよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +293,15 @@
       },
       {
         "Moko.say": {
-          "text": "最後にファイルを保存して開き直すね。",
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "改善"
+              }
+            },
+            "前のSB3はそのままにして、コピーを編集したよ。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +311,42 @@
       },
       {
         "Pura.say": {
-          "text": "作品が動くことと、自分で考えた工夫を説明して完成だよ。",
+          "text": "入力、境界、再開始の確認も再度行う。変えなかった機能が壊れていないか確かめよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "editor.fileMenu"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "変えた部分だけじゃなく全体を見ておくんだね。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "使いにくさから考えた変更とテスト結果を記録してね。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +406,15 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：初めて使う人が迷う操作はない？",
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "改善"
+              }
+            },
+            "版を別名保存して開き直して動いた。"
+          ],
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +424,38 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：改善前後の根拠と操作を説明でき、保存版が動く。",
+          "text": [
+            "どんな作品を作り、何を確かめ、どう",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "改善"
+              }
+            },
+            "したか、自分の言葉でまとめよう。"
+          ],
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "作品を公開しなくてもいい？",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "もちろん。SB3と説明を自分の端末に残せば十分。次は関心のある専門講座へ進もう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +498,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/present.svg"
     }
   },
   "actors": {

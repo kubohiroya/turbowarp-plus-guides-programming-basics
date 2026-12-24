@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗を押したのに、回数が前のままだよ。",
+          "text": "旗を押したのに回数が2のまま。困ったな。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "まず同じ手順で問題を再現しよう。",
+          "text": "すぐにコードを変えず、どんな順序なら同じ現象が起こるか調べよう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "旗、クリック2回、旗。もう一度同じ結果だ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "その手順と期待した値、実際の値を記録しよう。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "変数表示を見たら、旗で0に戻っていないね。",
+          "text": "回数はクリックで増えている。でも次の旗で戻らない。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,12 +195,38 @@
       },
       {
         "Pura.say": {
-          "text": "旗の下を調べ、初期化だけ直す。関係ない部分は変えない。",
+          "text": "クリック側と旗側、どこから調べると原因に近づけるだろう？",
           "waitFor": "advance",
           "anchor": "featureLine1",
           "styles": [
             "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "旗で初期化されない不具合を再現・推定・再テスト",
+            "caption": "予想と実際を比較して修正"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "旗で位置は戻るけれど、回数は変わらない。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "いい観察だ。変数表示とコードを照らし合わせ、必要な箇所だけ変えよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
+          "styles": [
+            "pura"
+          ],
+          "point": "code.workspace"
         }
       },
       {
@@ -239,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "直った！ でも他の操作も大丈夫かな。",
+          "text": "旗側のコードに何が足りないのか分かった気がする。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +295,41 @@
       },
       {
         "Pura.say": {
-          "text": "修正前と同じ手順、0、1、複数回で確認しよう。",
+          "text": "ヒントを必要な時だけ開いて、自分で修正してみよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "修正後、同じ再現手順で回数が0になることを確かめたよ。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "それで終わりにせず、0回や1回、複数回操作でも以前の正常な動きが壊れていないか確かめよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：何回操作してから再開始すれば不具合が見つかる？",
+          "text": "修正前は2、修正後は0。違いを記録したよ。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,38 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：再現、原因、最小修正、再テストを記録して説明できる。",
+          "text": [
+            "再現、原因の推定、最小修正、再テストという手順が",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "デバッグ"
+              }
+            },
+            "だ。"
+          ],
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "次の自作作品でも、予想と違う時にはこの順に試すね。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "うまく動く時も、どう確認したかを残すと後で役立つよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +473,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/debug-test.svg"
     }
   },
   "actors": {

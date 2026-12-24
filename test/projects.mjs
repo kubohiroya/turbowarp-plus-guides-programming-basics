@@ -66,6 +66,61 @@ test('visible conversation entry and independent editing path',async()=>{
   assert.ok(practice.includes('screen=editor'),id);
  }
  assert.ok((await fs.readFile('docs/practice/plan.html','utf8')).includes('制作計画'));
- assert.ok((await fs.readFile('docs/practice/build.html','utf8')).includes('完成課題の確認'));
+ assert.ok((await fs.readFile('docs/practice/build.html','utf8')).includes('制作の中間記録'));
  assert.ok((await fs.readFile('docs/practice/present.html','utf8')).includes('試用と改善の記録'));
+});
+
+const details=JSON.parse(await fs.readFile('story/unit-details.json','utf8'));
+test('revised units have original dialogues, local SVGs, practice steps and individual assessment',async()=>{
+ const texts=new Set(),hashes=new Set();
+ for(const [id] of units){
+  const info=details[id];assert.equal(info.dialogue.length,4);assert.ok(info.dialogue.every(scene=>scene.length>=4),id);
+  assert.ok(info.steps.length>=3&&info.cases.length>=3&&info.assessment.length>=3,id);
+  const d=JSON.parse(await fs.readFile('story/lessons/'+id+'.k4.yml','utf8'));
+  const speech=Object.values(d.scenes).flat().flatMap(a=>Object.entries(a).filter(([k])=>k.endsWith('.say')).map(([,v])=>v));
+  assert.ok(speech.length>=17,id);assert.ok(speech.some(s=>typeof s.point==='string'),id);assert.ok(!speech.some(s=>s.point?.block==='puraSend'),id);
+  const fig=speech.find(s=>s.figure)?.figure;
+  assert.equal(fig?.asset,'lessonFigure');assert.equal(d.assets.lessonFigure.kind,'image');
+  assert.ok(fig.alt&&fig.caption);
+  const source=await fs.readFile('story/lessons/'+d.assets.lessonFigure.file);
+  const published=await fs.readFile('docs/work/figures/'+id+'.svg');
+  assert.deepEqual(source,published);assert.deepEqual(source,await fs.readFile('docs/talk-lessons/assets/'+id+'-0.svg'));
+  const h=createHash('sha256').update(source).digest('hex');assert.ok(!hashes.has(h));hashes.add(h);
+  const transcript=speech.map(s=>JSON.stringify(s.text)).join('');
+  assert.ok(!texts.has(transcript));texts.add(transcript);
+  const html=await fs.readFile('docs/practice/'+id+'.html','utf8');
+  assert.ok(html.includes('work/figures/'+id+'.svg'),id);
+  assert.equal((html.match(/type="checkbox"/g)||[]).length,info.assessment.length);
+  assert.equal((html.match(/期待する結果/g)||[]).length,info.cases.length);
+  assert.ok(html.includes('学習記録をテキストで保存'));
+  assert.ok(html.includes('困ったときのヒント'));
+  if(['repeat','logic-stop','arguments'].includes(id))assert.ok(html.includes('統合課題'));
+  const built=unzipSync(await fs.readFile('docs/work/'+id+'-4.0.sb3'));
+  // The same source SVG must be carried by the published conversation archive, not a remote-only dependency.
+  assert.ok(Object.values(built).some(bytes=>createHash('sha256').update(bytes).digest('hex')===h)||strFromU8(built['project.json']).includes(source.toString('base64')),id+' conversation embedded figure bytes');
+ }
+ assert.equal(hashes.size,16);
+});
+test('guarded empty list, duplicate entries, list length and clearing',async()=>{
+ const v=await loaded('lists');try{
+  v.greenFlag();await step(v);await key(v,'space');assert.deepEqual(v.runtime.targets[0].variables.visits.value,[]);
+  await click(v);await click(v);await key(v,'right arrow');
+  assert.deepEqual(v.runtime.targets[0].variables.visits.value,['駅','駅','公園']);
+  v.greenFlag();await step(v);assert.equal(v.runtime.targets[0].variables.visits.value.length,0);
+ }finally{v.quit()}
+});
+test('logic-stop: 2 clicks then abort, 3 clicks success, reset; guard remains effective',async()=>{
+ const v=await loaded('logic-stop');try{
+  v.greenFlag();await step(v);await click(v);await click(v);await key(v,'space');await step(v,300);await click(v);assert.equal(value(v,'案内回数'),2);
+  v.greenFlag();await step(v);for(let i=0;i<4;i++)await click(v);assert.equal(value(v,'案内回数'),3);
+  v.greenFlag();await step(v);assert.equal(value(v,'案内回数'),0);assert.equal(value(v,'中止'),0);
+ }finally{v.quit()}
+});
+test('capstone samples represent separate artifacts and improvement',async()=>{
+ const get=async(id,kind='example')=>JSON.parse(strFromU8(unzipSync(await read(id,kind))['project.json']));
+ const plan=await get('plan'),building=await get('build'),before=await get('present','start'),after=await get('present');
+ assert.equal(Object.keys(plan.targets[1].blocks).length,5);
+ assert.deepEqual(building,before);
+ assert.notDeepEqual(before,after);
+ assert.ok(JSON.stringify(after).includes('終了。旗で再開'));assert.ok(!JSON.stringify(before).includes('終了。旗で再開'));
 });

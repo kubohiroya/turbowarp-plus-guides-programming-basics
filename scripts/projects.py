@@ -46,6 +46,7 @@ class Sprite:
  def broadcast(self,name):return self.b('event_broadcast',{'BROADCAST_INPUT':[1,[11,name,'msg-'+name]]})
  def receive(self,name,*cmd):return self.hat(*cmd,kind='event_whenbroadcastreceived',fields={'BROADCAST_OPTION':field(name,'msg-'+name)})
  def add(self,v):return self.b('data_addtolist',{'ITEM':txt(v)},{'LIST':field('訪問記録','visits')})
+ def length(self):return [3,self.b('data_lengthoflist',fields={'LIST':field('訪問記録','visits')}),[4,'0']]
  def clear(self):return self.b('data_deletealloflist',fields={'LIST':field('訪問記録','visits')})
  def item(self):return [3,self.b('data_itemoflist',{'INDEX':[1,[7,'1']]},{'LIST':field('訪問記録','visits')}),[10,'']]
  def define(self,name,argument=False):
@@ -111,14 +112,14 @@ def make(i,starter=False):
   if starter:r.hat(r.setv(v,0),r.setv(c,0));r.click(r.changev(v,1))
   else:
    end=r.logic('or',r.cmp('equals',var(v),num(3)),r.cmp('equals',var(c),num(1)))
-   r.hat(r.setv(v,0),r.setv(c,0),r.saynow('クリックで案内・スペースで中止'),r.loop('repeat_until',[r.wait(1)],CONDITION=end),r.saynow('案内終了'))
+   r.hat(r.setv(v,0),r.setv(c,0),r.saynow('クリックで案内・スペースで中止'),r.loop('repeat_until',[r.wait(.2)],CONDITION=end),r.saynow('案内終了'))
    r.click(r.condition(r.logic('and',r.cmp('lt',var(v),num(3)),r.logic('not',r.cmp('equals',var(c),num(1)))),[r.changev(v,1)]));r.key('space',r.setv(c,1))
  elif i==9:
   start();b=Sprite('案内板',110,30,True);sp.append(b);b.hat(b.xy(110,30))
   if not starter:ms=['案内'];r.click(r.broadcast('案内'));b.receive('案内',b.say('駅は右です',2))
  elif i==10:
   if starter:start()
-  else:ls=True;r.hat(r.clear());r.click(r.add('駅'),r.say(r.item()));r.key('right arrow',r.add('公園'),r.say(r.item()))
+  else:ls=True;r.hat(r.clear());r.click(r.add('駅'),r.say(r.item()));r.key('right arrow',r.add('公園'),r.say(r.item()));r.key('space',r.condition(r.cmp('gt',r.length(),num(0)),[r.say(r.item())],[r.say('記録なし')]))
  elif i==11:
   if starter:r.hat(r.xy(),r.direction(),r.move(30),r.say('こちらです'));r.click(r.move(30),r.say('こちらです'))
   else:f=r.define('少し進んで案内');r.hat(r.xy(),r.direction(),f());r.click(f())
@@ -127,12 +128,16 @@ def make(i,starter=False):
   else:f=r.define('進む',True);r.hat(r.xy(),r.direction(),f(20));r.click(f(50))
  elif i==13:
   vs=['案内回数'];r.hat(r.xy(),None if starter else r.setv(vs[0],0));r.click(r.changev(vs[0],1))
- elif i>=14:
-  if starter:pass
+ elif i==14:
+  # An optional planning reference: one input and one response, not a completed capstone.
+  if not starter:start();r.click(r.say('入力：クリック → 結果：案内'))
+ elif i>=15:
+  if i==15 and starter:pass
   else:
+   improved=i==16 and not starter
    vs=['案内回数'];v=vs[0];f=r.define('進む',True)
-   r.hat(r.xy(),r.direction(),r.setv(v,0),r.say('クリックで案内を3回',2) if i==16 else r.say('クリックで案内'))
-   r.click(r.condition(r.cmp('lt',var(v),num(3)),[r.changev(v,1),r.loop('repeat',[f(15),r.wait(.2)],TIMES=[1,[6,'2']]),r.say('こちらです')],[r.say('終了。旗で再開' if i==16 else '終了')]))
+   r.hat(r.xy(),r.direction(),r.setv(v,0),r.say('クリックで案内を3回',2) if improved else r.say('クリックで案内'))
+   r.click(r.condition(r.cmp('lt',var(v),num(3)),[r.changev(v,1),r.loop('repeat',[f(15),r.wait(.2)],TIMES=[1,[6,'2']]),r.say('こちらです')],[r.say('終了。旗で再開' if improved else '終了')]))
  return sp,vs,ls,ms
 if __name__=='__main__':
  units=json.loads((ROOT/'story'/'units.json').read_text())

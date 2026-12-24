@@ -32,7 +32,7 @@
   },
   "variables": {
     "title": "自分の作品を計画する",
-    "summary": "自分が作りたい対話的な作品の計画を紙やメモに描く。",
+    "summary": "自分が作りたい対話的な作品の計画を考え、計画書を残す。",
     "motivation_title": "動機",
     "feature_title": "機能",
     "practice_title": "使い方",
@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "今度は自分で作る題材を選びたい。",
+          "text": "自分の作品を作りたいけど、何から始めよう。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "最初から大きな作品を作らず、一つの入力と結果から考えよう。",
+          "text": "いきなりプログラムを組まずに、使う人、入力、処理、結果を小さく決めよう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "クイズなら、答えを選ぶと正解かどうか分かるものかな。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "案内なら場所を選ぶ、ゲームなら目標まで移動する。題材は自由だよ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "案内クイズなら、場所を選んで答えが出るようにしようかな。",
+          "text": "全部の機能を一度に作らなくてもいい？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,35 @@
       },
       {
         "Pura.say": {
-          "text": "回数をどう記録する？ どんな部品に分ければよい？",
+          "text": "まず入力一つでステージに反応が出る最小の形を決める。次に必要なデータと制御、担当を考える。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "editor.stage",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "クイズの例。最小の機能とテスト条件を先に決める",
+            "caption": "計画：入力 → 処理 → 結果"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "得点や回数は変数、同じ処理なら部品？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "そう。メッセージによる分担か、定義ブロックによる共通化を必要に応じて選ぶ。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "通常、境界、再開始の結果も先に決めるんだね。",
+          "text": "クイズなら答えを押す、正誤を判定する、結果を表示する、だね。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +295,41 @@
       },
       {
         "Pura.say": {
-          "text": "小さな計画を書いてから次に進もう。",
+          "text": "その3つを計画記録欄に書いてみよう。案内やゲームでも同じ考え方で書ける。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "完成したかは何で決めたらいい？",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "期待する反応、境界となる場面、旗での初期化を具体的に書こう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」で制作計画を記録しよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：誰が何を操作すると、何が起きる？",
+          "text": "通常と境界と再開始のテストを先に決めた。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：実装できる大きさの計画とテスト例が決まっている。",
+          "text": "計画を保存する。必要最小限の機能と余裕があれば追加する機能を分けてね。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "今日はコードを書かなくてもいいの？",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "この単元の成果物は計画書。次で計画に沿って動く作品を作るよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/plan.svg"
     }
   },
   "actors": {

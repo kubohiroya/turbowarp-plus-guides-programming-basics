@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "同じ部品でも距離を変えたいな。",
+          "text": "同じ部品なのに、旗では20歩、クリックでは50歩進めたい。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,47 @@
       },
       {
         "Pura.say": {
-          "text": "呼び出すときに距離を渡す引数を使おう。",
+          "text": [
+            "違う部品を二つ作る代わりに、呼び出しごとに違う値を渡せる",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "引数"
+              }
+            },
+            "を使おう。"
+          ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "それは変数と同じ？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "変数は名前の付いた値を保持して更新する。",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "引数"
+              }
+            },
+            "は呼び出した時にその処理へ渡される値だ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +203,7 @@
       },
       {
         "Moko.say": {
-          "text": "定義の中では渡された値を使えるんだね。",
+          "text": "『進む』ブロックを作り、数値または文字列の入力に『距離』を付けたよ。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +213,35 @@
       },
       {
         "Pura.say": {
-          "text": "Scratchの通常の定義ブロックは値を直接返す報告ブロックではないよ。",
+          "text": "定義の帽子の入力『距離』を、動かす歩数の欄へドラッグして入れよう。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "code.workspace",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "20、50、0、負の距離を同じ定義で使う",
+            "caption": "引数：入力による動作の違い"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "距離のブロックが丸いから、そこに値が入るんだね。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "呼び出しに20を入れると距離が20、50なら50として使われる。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +303,7 @@
       },
       {
         "Moko.say": {
-          "text": "0やマイナスを渡したらどうなる？",
+          "text": "旗では20、クリックでは50にした。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +313,41 @@
       },
       {
         "Pura.say": {
-          "text": "距離0と負の値を試して、実行結果を見よう。",
+          "text": "位置を一度戻してから、旗→クリックの到着座標を予想して確かめよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": {
-            "block": "puraSend"
-          }
+          ]
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "-120から-100、クリックで-50だね。0と-20では？",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "0なら進まない。負の歩数なら向きと反対側へ動く。開始条件をそろえて試してね。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +407,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：「進む 20」と「進む 50」でどんな違いが出る？",
+          "text": "値を渡して動かすけど、計算結果を直接取り出すことはできる？",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +417,37 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：2種類以上の引数で動きが変わり、0や負の値の結果を説明できる。",
+          "text": "通常のScratchの定義ブロックは命令であり、丸い報告ブロックとして値を直接返すわけではないよ。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "引数"
+              }
+            },
+            "があれば、距離ごとに別の処理を書かずに済むね。"
+          ],
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "統合課題で入力と変数もつなげよう。値を渡す場所と使う場所を説明してね。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +490,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/arguments.svg"
     }
   },
   "actors": {

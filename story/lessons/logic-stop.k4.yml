@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "目標に達したら終わりたいけど、途中でやめることもあるね。",
+          "text": "3回の案内で終わりにしたいな。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "回数が3、または中止が1になったら終わる条件にしよう。",
+          "text": "まず案内回数が3に達するまで待つ繰り返しを作ろう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "条件が真になると、中の処理をもう繰り返さないの？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "そう。終わった後は次の命令に進める。作品全体の停止とは違うよ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "「かつ」は両方、「または」は少なくとも一方が真だね。",
+          "text": "途中で中止したい場合にも終わらせたい。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,34 @@
       },
       {
         "Pura.say": {
-          "text": "「ではない」で条件を反転できる。数を増やす時にも終了条件を調べよう。",
+          "text": "回数が3、または中止が1。どちらか一方が真なら終了する。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "または／かつの違い、終了後の更新防止",
+            "caption": "終了条件と更新条件"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "『かつ』は？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "両方が真の場合だけ。『ではない』は真偽を反対にする。図の4通りで確かめよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +284,7 @@
       },
       {
         "Moko.say": {
-          "text": "3回ちょうどと、中止のときはどうなる？",
+          "text": "基本版で3回を確認した。次はスペースで中止にするね。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +294,42 @@
       },
       {
         "Pura.say": {
-          "text": "待ちを入れて入力を受け付け、両方の終了と再開始を確認しよう。",
+          "text": "旗で中止も0にし、スペースのイベントで1に設定する。終了条件に『または』で追加しよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "code.workspace"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "途中で中止できた。でも終わってからクリックすると回数が増える。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "クリックは独立したイベントだからね。回数が3未満、かつ中止ではない時だけ増やすよう守りを付けよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：2回で中止したときも、3回に達したときも終了する？",
+          "text": "0回で中止、2回で中止、3回に達した時を比べよう。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：達成と中止の両方で終了し、終了後は回数が増えない。",
+          "text": "緑旗で毎回初期化し、境界の2と3、終了後の操作を試す。待つ時間は短かい間隔で条件を再確認するために入れているよ。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "終わった後にも他のイベントは起こり得るんだ。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "だから終了表示だけでなく、値が変わらない仕組みを自分で確かめる。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/logic-stop.svg"
     }
   },
   "actors": {

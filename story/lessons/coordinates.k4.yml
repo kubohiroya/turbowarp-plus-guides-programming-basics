@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "さっきと違う場所にロボットがいたら？",
+          "text": "旗を何度も押すとロボットが端へ行っちゃう。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,38 @@
       },
       {
         "Pura.say": {
-          "text": "旗の後で座標と向きを決めると、いつも同じ出発点になる。",
+          "text": "前の動きで位置が変わったままだからね。開始時に位置を決めれば、同じ条件で試せる。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "ステージの真ん中を出発点にしてもいい？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "中心が横0・縦0。場所を数字の組で表す",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "座標"
+              }
+            },
+            "を使うよ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +194,7 @@
       },
       {
         "Moko.say": {
-          "text": "xが増えると右、yが増えると上だね。",
+          "text": "横の数字のxが増えると右？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +204,34 @@
       },
       {
         "Pura.say": {
-          "text": "90度は右、0度は上。座標と向きは別々に変えられるよ。",
+          "text": "そう。yが増えると上。負の数なら中心より左や下を表す。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "x・yの座標と右・上の方向を比較",
+            "caption": "位置と向き"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "向きもxとyで決まるの？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "位置と向きは別の情報。右は90度、上は0度。この図で見比べよう。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +293,7 @@
       },
       {
         "Moko.say": {
-          "text": "ドラッグしてから旗を押しても同じなのかな。",
+          "text": "左の(-120, 0)から右へ30歩なら、-90になるかな。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +303,60 @@
       },
       {
         "Pura.say": {
-          "text": "2つの出発位置と向きを試し、記録してね。",
+          "text": [
+            "動きの「x",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "座標"
+              }
+            },
+            "を…、y座標を…にする」で場所を設定し、90度に向け、30歩動かそう。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "code.workspace"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "今度は先にドラッグしてから旗を押すね。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "どこからでも同じ到着点になるか、画面の",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "座標"
+              }
+            },
+            "欄で確かめよう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +416,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：ロボットをドラッグしてから緑旗を押すとどこに戻る？",
+          "text": "どこにいたとしてもいったん-120に戻るんだ。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +426,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：異なる位置・向きから再開しても、設定した位置と向きから同じ動きをする。",
+          "text": "位置を設定する命令と、今の位置から動く命令を区別できたね。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "向きを0度に変えれば上側に進むはず。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "初期位置と向きを一つずつ変え、予想と実際を記録しよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +491,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/coordinates.svg"
     }
   },
   "actors": {

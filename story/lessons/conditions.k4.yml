@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "同じ案内じゃなく、今いる場所を知らせたい。",
+          "text": "場所によって案内を変えたい。右なら東側、左なら西側。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,29 @@
       },
       {
         "Pura.say": {
-          "text": "条件を調べれば、場所によって違う処理を選べるよ。",
+          "text": "今いる位置が条件に合うかを調べて、処理を選ぶ分岐を使おう。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "条件は数字を入れる丸いブロックと形が違うね。",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "条件には真か偽を返す六角形のブロックが入る。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "0より大きいときだけ東側なんだね。",
+          "text": "x座標は丸い形で、数字が入っている。",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +195,34 @@
       },
       {
         "Pura.say": {
-          "text": "等しい0は条件が偽になる。でなければの方が動くよ。",
+          "text": "これは値を返すブロック。演算の『より大きい』にx座標と0を入れると真偽が返る。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "x座標が0より大きい時だけ東側",
+            "caption": "条件が真か偽か"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "xが0のときも東側になっちゃう？",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "0より大きいは0を含まない。だから偽になり、でなければ側を実行する。",
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +284,7 @@
       },
       {
         "Moko.say": {
-          "text": "左・真ん中・右を試してみるね。",
+          "text": "クリックで毎回場所を調べるようにしたい。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +294,42 @@
       },
       {
         "Pura.say": {
-          "text": "境界の0も必ず試そう。",
+          "text": "クリックの帽子に「もし…なら、でなければ」をつないで、両方の発話を入れよう。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "code.workspace"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": "中央はドラッグだけではぴったり0にしにくいね。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "コード欄に隣接するスプライトのx座標欄で0を指定しよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +389,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：xが0より大きい場合と、0の場合は同じ？",
+          "text": "右は東側、左と0は中央・西側になった。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +399,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：真・偽の両方と境界0で、予想した案内が出る。",
+          "text": "両方の分岐と条件の境界を確かめたね。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "『0より小さい』に変えると、どこで真になるかな？",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "比較を変えると選ぶ結果が変わる。その予想も実験しよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +464,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/conditions.svg"
     }
   },
   "actors": {

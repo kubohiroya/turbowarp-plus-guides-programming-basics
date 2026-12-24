@@ -7,16 +7,16 @@
   "definition": "条件が真か偽かで実行する処理を選ぶ。",
   "practice": "ステージ上でロボットを左・中央(x=0)・右へ移動してクリックする。",
   "question": "xが0より大きい場合と、0の場合は同じ？",
-  "rubric": "真・偽の両方と境界0で、予想した案内が出る。",
+  "rubric": "真・偽・境界0を試し、条件と分岐の関係を説明する。",
   "project": "practice/conditions-example.sb3",
   "page": "practice/conditions.html",
-  "requires": "02–03：位置・イベント",
+  "requires": "02–03：位置と入力イベント",
   "sequence": [
-    "結果を予想する",
-    "ロボットがいる場所によって案内を変える。",
-    "変更前後を比べる"
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
   ],
-  "minutes": 25,
+  "minutes": 30,
   "stage": "基礎",
   "titleEn": "Choose with a condition"
 }

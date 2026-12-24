@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "何回案内したか覚えておけないかな。",
+          "text": "何回案内したか忘れるから、ロボットに数えてほしい。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,9 +101,38 @@
       },
       {
         "Pura.say": {
-          "text": "変数に値を入れておき、クリックごとに増やそう。",
+          "text": [
+            "名前を付けて値を記憶する",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "変数"
+              }
+            },
+            "を作ろう。今回は『案内回数』だ。"
+          ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "値は名前そのもの？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "名前は札、値は変わる中身。数値のほか、文字列も入れられるよ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
           "styles": [
             "pura"
           ]
@@ -165,7 +194,7 @@
       },
       {
         "Moko.say": {
-          "text": "ずっと前の値が残ったら困るね。",
+          "text": "クリックするたびに数を1にすればいい？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -175,9 +204,43 @@
       },
       {
         "Pura.say": {
-          "text": "緑旗のとき0にする。これが初期化だよ。",
+          "text": "『1にする』なら毎回1のまま。増やしたいなら『1ずつ変える』で今の値に1を足す。",
           "waitFor": "advance",
           "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "現在の値を読む、0で初期化する、1ずつ増やす",
+            "caption": "設定と更新"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "いま2なら3ということだね。",
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "そう。橙色の丸い",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "変数"
+              }
+            },
+            "は今の値を読む。表示や演算にも使えるよ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine3",
           "styles": [
             "pura"
           ]
@@ -239,7 +302,7 @@
       },
       {
         "Moko.say": {
-          "text": "0回、1回、3回、もう一度旗を押すね。",
+          "text": "一度数えた後で旗を押したら、前の回数が残る？",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -249,24 +312,60 @@
       },
       {
         "Pura.say": {
-          "text": "数を予想して、ステージの変数表示で確かめよう。",
+          "text": [
+            "新しい試行では0から数えるよう、旗で",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "変数"
+              }
+            },
+            "を0にする。これを初期化と呼ぶ。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
             "pura"
           ],
-          "point": {
-            "block": "puraSend"
-          }
+          "point": "palette.variables"
         }
       },
       {
         "Moko.say": {
-          "text": "会話付き作品は動きの見本だよ。単元の「自分で組む実習・完成例」から実習だけを開いて、自分で組んでみよう。",
+          "text": [
+            "クリックで1ずつ変え、",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "変数"
+              }
+            },
+            "表示を出したよ。"
+          ],
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
             "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "0回、1回、3回で予想を記録し、旗で再開しよう。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
           ]
         }
       },
@@ -326,7 +425,7 @@
       },
       {
         "Moko.say": {
-          "text": "確認の問い：3回クリックしたあとで旗を押すといくつ？",
+          "text": "0、1、3、0になった。増加量を2にしたら？",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -336,9 +435,29 @@
       },
       {
         "Pura.say": {
-          "text": "終了条件：0・1・複数回・再開始で期待した値になる。",
+          "text": "旗で0にして、2回操作なら4と予想できるね。",
           "waitFor": "advance",
           "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "実際に4になった。『2にする』に変えると2のまま。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "設定、更新、読み取りの違いを説明できれば、次の終了条件に進めるよ。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
           "styles": [
             "pura"
           ]
@@ -381,6 +500,10 @@
       "kind": "costume",
       "target": "Heading",
       "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/variables.svg"
     }
   },
   "actors": {
