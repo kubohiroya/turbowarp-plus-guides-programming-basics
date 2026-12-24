@@ -342,6 +342,35 @@
       },
       {
         "Pura.say": {
+          "text": "試した人が「終了」の後で迷っていた。改善したのは、このセリフだよ。4回クリックして確かめよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b17",
+            "input": "MESSAGE"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「終了。旗で再開」なら、次に何をすればいいか分かるね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "「でなければ」の中が「終了。旗で再開と1秒言う」になっている。案内回数3で、ロボットがそのセリフを話している。",
+            "caption": "改善した後のブロックと結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -502,6 +531,10 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/present.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/present-1.svg"
     }
   },
   "actors": {

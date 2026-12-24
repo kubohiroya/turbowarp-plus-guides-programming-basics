@@ -343,6 +343,64 @@
       },
       {
         "Pura.say": {
+          "text": "呼び出すときの20を80に変えて、「実習スタートを送る」をクリックしよう。定義は触らないよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b8",
+            "input": "distance"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "80歩進んで、x=-40に着いた。クリックのほうは50のまま。呼ぶたびに違う値を渡せるんだね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "旗のスクリプトは「進む80」、クリックのスクリプトは「進む50」。ロボットはx=-40にいる。",
+            "caption": "渡す値を変えた後のブロックと結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "間違えやすいのは定義の中。丸い「距離」を外して、ここに30と書くとどうなる？",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b5",
+            "input": "STEPS"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "20を渡しても、50を渡しても、30歩しか進まない。渡した値を定義の中で使わないと、効き目がないんだ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「定義 進む 距離」の中が「30歩動かす」になっている。20を渡したロボットはx=-90にいる。",
+            "caption": "「距離」を使わない定義にした場合"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -494,6 +552,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/arguments.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/arguments-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/arguments-2.svg"
     }
   },
   "actors": {

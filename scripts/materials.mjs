@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {figures} from './figures.mjs';
+import {guideSpeeches,resolvePoint} from './guide.mjs';
 const data=JSON.parse(await fs.readFile('story/units.json','utf8'));
 const details=JSON.parse(await fs.readFile('story/unit-details.json','utf8'));
 const base=JSON.parse(await fs.readFile('scripts/dialogue-base.json','utf8'));
@@ -49,20 +50,14 @@ const extra={
 };
 const rubric=Object.create(null);
 const cues={
- 'first-project':['feature',1,'palette.events'],
- 'coordinates':['practice',1,'code.workspace'],
- 'input-events':['practice',3,'code.workspace'],
- 'repeat':['practice',1,'code.workspace'],
+ 'first-project':['feature',1,{block:'event_whenflagclicked'}],
  'forever':['practice',1,'editor.greenFlag'],
- 'conditions':['practice',1,'code.workspace'],
- 'variables':['practice',1,'palette.variables'],
- 'logic-stop':['practice',1,'code.workspace'],
+ 'variables':['practice',1,{block:'data_setvariableto'}],
  'messages':['feature',3,'sprite.list'],
- 'lists':['practice',1,'palette.variables'],
+ 'lists':['practice',1,{block:'data_addtolist'}],
  'custom-blocks':['feature',1,'code.workspace'],
  'arguments':['feature',1,'code.workspace'],
  'debug-test':['feature',3,'code.workspace'],
- 'touching':['practice',1,'code.workspace'],
  'ask-answer':['feature',1,'code.workspace'],
  'random-costume':['feature',1,'panel.costumes'],
  'plan':['feature',1,'editor.stage'],
@@ -76,14 +71,15 @@ for(let i=0;i<data.length;i++){
  const d=structuredClone(base);d.variables.title=name;d.variables.summary=goal;
  // A local SVG in the DSL enables the common story figure thumbnail/viewer.
  d.assets.lessonFigure={kind:'image',file:diagram.file};
+ const shown=await guideSpeeches(id),cue=cues[id]&&await resolvePoint(id,cues[id][2]);Object.assign(d.assets,shown.assets);
  for(const [j,sec] of ['motivation','feature','practice','more'].entries()){
   const prefix=d.scenes[sec].filter(a=>!Object.keys(a)[0].endsWith('.say')&&!a.goto);
   const speeches=info.dialogue[j].map((line,k)=>{
    const actor=k%2===0?'Moko':'Pura';
    const first=line.indexOf(term),styled=first>=0?[line.slice(0,first),{span:{style:'keyword',text:term}},line.slice(first+term.length)].filter(x=>x!==''):line;
-   return {[actor+'.say']:{text:styled,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec===cues[id][0]&&k===cues[id][1]?{point:cues[id][2]}:{}),...(sec==='feature'&&k===1?{figure:{asset:'lessonFigure',alt:diagram.alt,caption:diagram.title}}:{})}};
+   return {[actor+'.say']:{text:styled,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec===cues[id]?.[0]&&k===cues[id][1]?{point:cue}:{}),...(sec==='feature'&&k===1?{figure:{asset:'lessonFigure',alt:diagram.alt,caption:diagram.title}}:{})}};
   });
-  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[{'Pura.say':{text:id==='plan'?'単元の「自分で組む実習」で制作計画を記録しよう。':id==='present'?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
+  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[...shown.speeches,{'Pura.say':{text:id==='plan'?'単元の「自分で組む実習」で制作計画を記録しよう。':id==='present'?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
  }
  rubric[id]=summary;
  const p={version:1,id,goal,part:partOf(i),term,definition,practice:modify.length<=90?modify:goal,question,rubric:summary,project:'practice/'+id+'-example.sb3',page:'practice/'+id+'.html',requires:prerequisites[id],sequence:['予想・操作','結果を比較','記録・説明'],minutes,stage,titleEn:en};

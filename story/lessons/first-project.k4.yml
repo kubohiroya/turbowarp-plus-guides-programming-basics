@@ -201,7 +201,9 @@
           "styles": [
             "pura"
           ],
-          "point": "palette.events",
+          "point": {
+            "block": "b3"
+          },
           "figure": {
             "asset": "lessonFigure",
             "alt": "旗から始まる2つの命令の順を入れ替える",
@@ -321,6 +323,62 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "左が見本のブロックだよ。会話中は旗が話の進行に使われるから、旗の代わりに「実習スタートを送る」をクリックしよう。▼ではなく、文字のところを押してね。ロボットは「ステージ」で見られるよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "puraSend"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「こんにちは」と話してから、右へ30歩動いた！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "上の場面では出発点のロボットが「こんにちは」と話し、下の場面ではセリフが消えて30歩右へ動いている。",
+            "caption": "話してから、動く"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "今度は「30歩動かす」をつかんで下へ外し、「こんにちは」のすぐ上に差し込もう。それから「実習スタートを送る」をもう一度クリックするよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b2"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "順番が入れかわった。先に動いて、着いた場所で話したよ。図の帽子は、ふつうの作品で使う「旗」だね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「30歩動かす」が帽子のすぐ下、「こんにちはと2秒言う」がその下にある。ロボットは30歩右へ動いた場所で「こんにちは」と話している。",
+            "caption": "入れ替えた後のブロックと結果"
+          }
         }
       },
       {
@@ -468,6 +526,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/first-project.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/first-project-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/first-project-2.svg"
     }
   },
   "actors": {

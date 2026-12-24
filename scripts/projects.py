@@ -1,5 +1,5 @@
 """Generate deterministic, extension-free Scratch 3 projects for each unit."""
-import hashlib, json, pathlib, zipfile
+import hashlib, json, pathlib, sys, zipfile
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DEST=ROOT/'docs'/'practice'
 DEST.mkdir(parents=True, exist_ok=True)
@@ -9,16 +9,31 @@ def ref(kind,name,id):return [3,[kind,name,id],[10,'']]
 def field(name,id=None):return [name,id]
 class Sprite:
  def __init__(self,name='案内ロボット',x=-120,y=0,board=False,looks=None):
-  self.name=name;self.looks=looks or [(name,BOARD if board else ROBOT)];self.x=x;self.y=y;self.blocks={};self.i=0;self.board=board;self.stack=0
+  self.name=name;self.looks=looks or [(name,BOARD if board else ROBOT)];self.x=x;self.y=y;self.blocks={};self.i=0;self.board=board
  def b(self,opcode,inputs=None,fields=None,top=False,shadow=False,mutation=None):
   self.i+=1;k='b'+str(self.i);b={'opcode':opcode,'next':None,'parent':None,'inputs':inputs or {},'fields':fields or {},'shadow':shadow,'topLevel':top}
-  if top:b.update(x=40+(self.stack//3)*410,y=40+(self.stack%3)*270);self.stack+=1
+  if top:b.update(x=0,y=0)
   if mutation:b['mutation']=mutation
   self.blocks[k]=b
   for val in b['inputs'].values():
    for item in val[1:]:
     if isinstance(item,str) and item in self.blocks:self.blocks[item]['parent']=k
   return k
+ def height(self,k):
+  """重ならない配置に使う、下につながる命令も含めた高さの目安。"""
+  total=0
+  while k:
+   b=self.blocks[k];subs=[b['inputs'].get(n) for n in ('SUBSTACK','SUBSTACK2')]
+   total+=72+sum((self.height(v[1]) if v and v[1] else 24)+32 for v in subs if v is not None)
+   k=b['next']
+  return total
+ def layout(self):
+  """旗のスクリプトは左の列、ほかは右の列に上から並べる。会話用の作品では旗の列だけ190下がる。"""
+  y=[40,40]
+  for k,b in self.blocks.items():
+   if not b['topLevel']:continue
+   col=0 if b['opcode']=='event_whenflagclicked' else 1
+   b.update(x=40+720*col,y=y[col]);y[col]+=self.height(k)+60
  def chain(self,*ids):
   ids=[i for i in ids if i]
   for a,b in zip(ids,ids[1:]):self.blocks[a]['next']=b;self.blocks[b]['parent']=a
@@ -84,6 +99,7 @@ def output(path, sprites, variables=(),lists=False,msgs=()):
  stage['variables']={vid(n):[n,0] for n in variables};stage['lists']={'visits':['訪問記録',[]]} if lists else {};stage['broadcasts']={'msg-'+n:n for n in msgs}
  files={name:asset};ts=[stage];mon=[]
  for i,s in enumerate(sprites):
+  s.layout()
   t,n,a=target(s.name,False,s.looks[0][1],s.blocks,x=s.x,y=s.y,size=75,direction=90,visible=True,draggable=True,rotationStyle='all around')
   t['layerOrder']=i+1;ts.append(t);files[n]=a
   t['costumes'][0]['name']=s.looks[0][0]
@@ -96,10 +112,13 @@ def output(path, sprites, variables=(),lists=False,msgs=()):
  with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
   for n,a in files.items():
    zi=zipfile.ZipInfo(n,(1980,1,1,0,0,0));zi.compress_type=zipfile.ZIP_DEFLATED;z.writestr(zi,a)
+def station():
+ s=Sprite('駅',60,0,looks=[('駅',STATION)]);s.hat(s.xy(60,0))
+ return s
 def game_units(u,r,sp,vs,starter):
  """触れた・聞いて待つ・乱数の3単元。"""
  if u=='touching':
-  vs.append('到着回数');v=vs[0];sp.append(Sprite('駅',60,0,looks=[('駅',STATION)]))
+  vs.append('到着回数');v=vs[0];sp.append(station())
   watch=[] if starter else [r.loop('forever',[r.wait_until(r.touching('駅')),r.changev(v,1),r.say('着きました'),r.wait_until(r.logic('not',r.touching('駅')))])]
   r.hat(r.setv(v,0),r.xy(),r.direction(),*watch)
   r.key('right arrow',r.change_x(30));r.key('left arrow',r.change_x(-30))
@@ -111,11 +130,34 @@ def game_units(u,r,sp,vs,starter):
     r.condition(same('駅'),[r.say('駅は右です',2)],[r.condition(same('公園'),[r.say('公園は左です',2)],[r.say('駅か公園と入力してね',2)])]))
  elif u=='random-costume':
   vs.append('行き先番号');v=vs[0]
-  b=Sprite('案内板',110,30,looks=[('駅',STATION),('公園',PARK),('図書館',LIBRARY)]);sp.append(b)
+  b=Sprite('案内板',110,30,looks=[('駅',STATION),('公園',PARK),('図書館',LIBRARY)]);sp.insert(0,b)
   r.hat(r.xy(),r.direction());b.hat(b.xy(110,30))
   if not starter:
    b.click(b.setv(v,[3,b.b('operator_random',{'FROM':num(1),'TO':num(3)}),[4,'1']]),b.costume(var(v)),
     *[b.condition(b.cmp('equals',var(v),num(n)),[b.say(place+'へ行こう')]) for n,place in enumerate(['駅','公園','図書館'],1)])
+def edited(name):
+ """会話の図に使う「変更した後」の作品。値だけの変更は story/guide.json の edit に書く。"""
+ r=Sprite();sp=[r];vs=[]
+ if name=='first-project-swap':r.hat(r.move(30),r.say('こんにちは',2))
+ elif name=='repeat-wait-outside':r.hat(r.xy(),r.direction(),r.loop('repeat',[r.move(20)],TIMES=[1,[6,'6']]),r.wait(.3))
+ elif name=='forever-loose':
+  r.hat(r.loop('forever',[r.say('駅はこちら')]));k=r.say('公園はこちら');r.blocks[k].update(topLevel=True,x=0,y=0)
+ elif name=='arguments-literal':
+  f=r.define('進む',True);d=next(b for b in r.blocks.values() if b['opcode']=='motion_movesteps');d['inputs']['STEPS']=num(30)
+  r.hat(r.xy(),r.direction(),f(20));r.click(f(50))
+ elif name=='touching-every-second':
+  vs=['到着回数'];v=vs[0];sp.append(station())
+  r.hat(r.setv(v,0),r.xy(),r.direction(),r.loop('forever',[r.wait_until(r.touching('駅')),r.changev(v,1),r.say('着きました')]))
+  r.key('right arrow',r.change_x(30));r.key('left arrow',r.change_x(-30))
+ elif name in ('random-fixed','random-twice'):
+  vs=['行き先番号'];v=vs[0];b=Sprite('案内板',110,30,looks=[('駅',STATION),('公園',PARK),('図書館',LIBRARY)]);sp.insert(0,b)
+  dice=lambda:[3,b.b('operator_random',{'FROM':num(1),'TO':num(3)}),[4,'1']]
+  r.hat(r.xy(),r.direction());b.hat(b.xy(110,30))
+  b.click(b.setv(v,2 if name=='random-fixed' else dice()),b.costume(var(v) if name=='random-fixed' else dice()),
+   *[b.condition(b.cmp('equals',var(v),num(n)),[b.say(place+'へ行こう')]) for n,place in enumerate(['駅','公園','図書館'],1)])
+ else:raise ValueError(name)
+ return sp,vs,False,[]
+EDITED=['first-project-swap','repeat-wait-outside','forever-loose','arguments-literal','touching-every-second','random-fixed','random-twice']
 def make(u,starter=False):
  r=Sprite();sp=[r];vs=[];ls=False;ms=[]
  start=lambda:r.hat(r.xy(),r.direction())
@@ -175,6 +217,9 @@ def make(u,starter=False):
  game_units(u,r,sp,vs,starter)
  return sp,vs,ls,ms
 if __name__=='__main__':
+ if sys.argv[1:2]==['--edited']:
+  for name in EDITED:output(pathlib.Path(sys.argv[2])/(name+'.sb3'),*edited(name))
+  sys.exit()
  units=json.loads((ROOT/'story'/'units.json').read_text())
  for unit in units:
   for starter in [True,False]:output(DEST/(unit[0]+('-start' if starter else '-example')+'.sb3'),*make(unit[0],starter))

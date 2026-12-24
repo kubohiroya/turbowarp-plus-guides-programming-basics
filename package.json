@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/materials.mjs && pura-guides prepare && pura-guides build && node scripts/finish.mjs",
+    "figures:guide": "node scripts/render-guide-figures.mjs",
     "test": "node --test test/*.mjs"
   },
   "dependencies": {

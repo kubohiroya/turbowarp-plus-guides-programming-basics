@@ -379,6 +379,62 @@
       },
       {
         "Pura.say": {
+          "text": "「実習スタートを送る」の後で「このスプライトが押されたとき」をクリックし、「ステージ」を開こう。下の入力欄に「駅」と入れて、右のチェックを押すよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "質問が出て、答えたら「駅は右です」と案内してくれた！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "上の場面はロボットの質問と、下の入力欄に入れた「駅」。下の場面は「駅は右です」と話すロボット。",
+            "caption": "質問に「駅」と答える"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "次は、ひらがなで「えき」と答えてみよう。比べているのは、このブロックだよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b6"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "読み方は同じでも「駅」とは違う文字。だから最後の「駅か公園と入力してね」になったんだ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「答え＝駅」と「答え＝公園」が赤い枠で囲まれ、ロボットは「駅か公園と入力してね」と話している。",
+            "caption": "「えき」と答えた場合"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -531,6 +587,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/ask-answer.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/ask-answer-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/ask-answer-2.svg"
     }
   },
   "actors": {

@@ -308,8 +308,7 @@
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": "code.workspace"
+          ]
         }
       },
       {
@@ -330,6 +329,62 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "見本で確かめよう。「実習スタートを送る」の後で、「右向き矢印キー」のかたまりを5回クリックしてね。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b16"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "駅に触れたら「着きました」。止まったままでも、到着回数は1だ！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "ロボットが駅に触れて「着きました」と話し、到着回数は1。",
+            "caption": "触れた瞬間に1回だけ数える"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "ここが数えすぎを防ぐ大事なブロック。いったん外して、もう一度駅まで動かしてみよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b9"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "止まっているだけなのに、1秒ごとに増えていく！ 「離れるまで待つ」が必要なんだね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「ずっと」の中に「駅に触れたではないまで待つ」がない。駅に触れたまま3秒ほど待つと、到着回数は3になっている。",
+            "caption": "「離れるまで待つ」を外した場合"
+          }
         }
       },
       {
@@ -477,6 +532,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/touching.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/touching-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/touching-2.svg"
     }
   },
   "actors": {

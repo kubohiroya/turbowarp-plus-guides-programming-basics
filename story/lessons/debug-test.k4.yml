@@ -325,6 +325,62 @@
       },
       {
         "Pura.say": {
+          "text": "不具合をわざと再現しよう。「案内回数を0にする」を外へ出し、クリックのかたまりを2回、「実習スタートを送る」を1回動かしてね。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b2"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "始め直したのに、2のまま。これが「初期化されない」不具合だね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "「案内回数を0にする」がない開始時のスクリプトと、案内回数が2のまま残ったステージ。",
+            "caption": "初期化がないとき"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "外したブロックを、ここにつなぎ直そう。直したら、必ず同じ手順でもう一度試すよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b1"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "2回クリックしてから始め直すと、今度は0に戻った。同じ手順で比べたから、直ったと言えるね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「案内回数を0にする」が戻ったスクリプトと、案内回数が0になったステージ。",
+            "caption": "初期化を戻したとき"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -477,6 +533,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/debug-test.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/debug-test-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/debug-test-2.svg"
     }
   },
   "actors": {
