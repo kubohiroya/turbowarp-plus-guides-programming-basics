@@ -9,11 +9,30 @@ await fs.mkdir('story/lessons',{recursive:true});await fs.mkdir('docs/practice',
 const diagrams=await figures();
 execFileSync('python3',['scripts/projects.py'],{stdio:'inherit'});
 const title='プラとモコのScratch／TurboWarp Plusプログラミング入門';
-const course={version:1,id:'programming-basics',title,summary:'標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全16単元。アカウント不要。',lessons:[],extras:[{href:'en.html',label:'English overview'},{href:'connections.html',label:'次に学ぶ講座'}]};
-const prerequisites=[
- 'なし。スプライト・画面・保存は本単元で学ぶ','01：ブロックの接続と実行順','01–02：スプライト・旗・座標','01–02：実行順・座標','03–04：イベント・固定回数の繰り返し','02–03：位置と入力イベント','01、03：旗・クリックで処理を始める','04–07：繰り返し・比較・変数の初期化と更新','03：イベントとスプライト','07：変数と値、03：入力イベント','01、04：順序・重複した処理','11：定義・呼び出し','06–08：予想・条件と値の確認','03–09、11：入力・制御・データ・分担または部品化','14：自分で書いた計画','15：自分で作った作品'
-];
-const parts=['何もないところから','制御と状態','データと部品','自分の作品を作る'];
+const course={version:1,id:'programming-basics',title,summary:'標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全19単元。アカウント不要。',lessons:[],extras:[{href:'en.html',label:'English overview'},{href:'connections.html',label:'次に学ぶ講座'}]};
+const prerequisites={
+ 'first-project':'なし。スプライト・画面・保存は本単元で学ぶ',
+ 'coordinates':'01：ブロックの接続と実行順',
+ 'input-events':'01–02：スプライト・旗・座標',
+ 'repeat':'01–02：実行順・座標',
+ 'forever':'03–04：イベント・固定回数の繰り返し',
+ 'conditions':'02–03：位置と入力イベント',
+ 'variables':'01、03：旗・クリックで処理を始める',
+ 'logic-stop':'04–07：繰り返し・比較・変数の初期化と更新',
+ 'messages':'03：イベントとスプライト',
+ 'lists':'07：変数と値、03：入力イベント',
+ 'custom-blocks':'01、04：順序・重複した処理',
+ 'arguments':'11：定義・呼び出し',
+ 'debug-test':'06–08：予想・条件と値の確認',
+ 'touching':'05、07、08：ずっと・変数・条件の組み合わせ',
+ 'ask-answer':'03、06：クリックのイベント・条件分岐',
+ 'random-costume':'06、07：条件分岐・変数の設定',
+ 'plan':'03–09、11：入力・制御・データ・分担または部品化。ゲームやクイズなら14–16も参照',
+ 'build':'17：自分で書いた計画',
+ 'present':'18：自分で作った作品',
+};
+const parts=[['first-project','何もないところから'],['forever','制御と状態'],['messages','データと部品'],['touching','ゲームやクイズの部品'],['plan','自分の作品を作る']];
+const partOf=index=>parts.findLast(([first])=>data.findIndex(u=>u[0]===first)<=index)[1];
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const root='https://kubohiroya.github.io/turbowarp-plus-guides-programming-basics/';
 const editor=p=>'https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&screen=editor'+(p?'&project_url='+encodeURIComponent(root+p):'');
@@ -29,12 +48,27 @@ const extra={
  present:'<section><h2>試用と改善の記録</h2><p>以下の記録は自分の作品について記入する。個人名は不要。</p>'+field('trial','他者試用／自己テスト（条件）')+field('observed','起きたこと・気づいたこと')+field('improvement','変更点・根拠・同じ条件で比較した結果')+field('retest','通常・境界・再開始・再読込の結果')+field('explain','作品の目的・操作方法・自分の工夫・残った課題')+'</section>'
 };
 const rubric=Object.create(null);
-const cues=[
- ['feature',1,'palette.events'],['practice',1,'code.workspace'],['practice',3,'code.workspace'],['practice',1,'code.workspace'],
- ['practice',1,'editor.greenFlag'],['practice',1,'code.workspace'],['practice',1,'palette.variables'],['practice',1,'code.workspace'],
- ['feature',3,'sprite.list'],['practice',1,'palette.variables'],['feature',1,'code.workspace'],['feature',1,'code.workspace'],
- ['feature',3,'code.workspace'],['feature',1,'editor.stage'],['motivation',3,'editor.fileMenu'],['practice',1,'editor.fileMenu']
-];
+const cues={
+ 'first-project':['feature',1,'palette.events'],
+ 'coordinates':['practice',1,'code.workspace'],
+ 'input-events':['practice',3,'code.workspace'],
+ 'repeat':['practice',1,'code.workspace'],
+ 'forever':['practice',1,'editor.greenFlag'],
+ 'conditions':['practice',1,'code.workspace'],
+ 'variables':['practice',1,'palette.variables'],
+ 'logic-stop':['practice',1,'code.workspace'],
+ 'messages':['feature',3,'sprite.list'],
+ 'lists':['practice',1,'palette.variables'],
+ 'custom-blocks':['feature',1,'code.workspace'],
+ 'arguments':['feature',1,'code.workspace'],
+ 'debug-test':['feature',3,'code.workspace'],
+ 'touching':['practice',1,'code.workspace'],
+ 'ask-answer':['feature',1,'code.workspace'],
+ 'random-costume':['feature',1,'panel.costumes'],
+ 'plan':['feature',1,'editor.stage'],
+ 'build':['motivation',3,'editor.fileMenu'],
+ 'present':['practice',1,'editor.fileMenu'],
+};
 for(let i=0;i<data.length;i++){
  const [id,name,en,stage,minutes,term,definition,goal,question,action,modify,summary]=data[i];
  const info=details[id],diagram=diagrams[id],num=String(i+1).padStart(2,'0');
@@ -47,23 +81,23 @@ for(let i=0;i<data.length;i++){
   const speeches=info.dialogue[j].map((line,k)=>{
    const actor=k%2===0?'Moko':'Pura';
    const first=line.indexOf(term),styled=first>=0?[line.slice(0,first),{span:{style:'keyword',text:term}},line.slice(first+term.length)].filter(x=>x!==''):line;
-   return {[actor+'.say']:{text:styled,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec===cues[i][0]&&k===cues[i][1]?{point:cues[i][2]}:{}),...(sec==='feature'&&k===1?{figure:{asset:'lessonFigure',alt:diagram.alt,caption:diagram.title}}:{})}};
+   return {[actor+'.say']:{text:styled,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec===cues[id][0]&&k===cues[id][1]?{point:cues[id][2]}:{}),...(sec==='feature'&&k===1?{figure:{asset:'lessonFigure',alt:diagram.alt,caption:diagram.title}}:{})}};
   });
-  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[{'Pura.say':{text:i===13?'単元の「自分で組む実習」で制作計画を記録しよう。':i===15?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
+  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[{'Pura.say':{text:id==='plan'?'単元の「自分で組む実習」で制作計画を記録しよう。':id==='present'?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
  }
  rubric[id]=summary;
- const p={version:1,id,goal,part:parts[i<4?0:i<8?1:i<13?2:3],term,definition,practice:modify.length<=90?modify:goal,question,rubric:summary,project:'practice/'+id+'-example.sb3',page:'practice/'+id+'.html',requires:prerequisites[i],sequence:['予想・操作','結果を比較','記録・説明'],minutes,stage,titleEn:en};
+ const p={version:1,id,goal,part:partOf(i),term,definition,practice:modify.length<=90?modify:goal,question,rubric:summary,project:'practice/'+id+'-example.sb3',page:'practice/'+id+'.html',requires:prerequisites[id],sequence:['予想・操作','結果を比較','記録・説明'],minutes,stage,titleEn:en};
  await write('story/lessons/'+id+'.k4.yml',d);await write('story/lessons/'+id+'.presentation.json',p);
  course.lessons.push({id,source:'lessons/'+id+'.k4.yml',presentation:'lessons/'+id+'.presentation.json'});
  const nav='<nav><a href="../talk-lessons/index.html#chapter-'+num+'">単元へ戻る</a><a href="../index.html">講座トップ</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a></nav>';
- const practice=i===13?'<p class="hint">この単元では計画書を作る。下の制作計画の記録欄を利用する。</p>':i===15?'<p class="hint">ファイルから第15単元の自作SB3を開く。自作がない場合だけ、改善練習用の案内例を利用する。</p><div class="actions"><a class="primary" href="'+esc(editor())+'" target="_blank" rel="noopener">自作SB3を開くエディター</a><a href="'+esc(editor('practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">改善練習用の開始例</a><a download href="'+id+'-start.sb3">開始例SB3</a></div>':'<div class="actions"><a class="primary" href="'+esc(editor(i===0||i===14?null:'practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">'+(i===0||i===14?'新規作品を作る（エディター）':'開始作品を開く')+'</a>'+(i===0||i===14?'<a href="'+esc(editor('practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">コードが空の素材例</a>':'')+'<a download href="'+id+'-start.sb3">開始SB3を保存</a></div>';
- const completed=i===13?'<p>計画の解答は一つではありません。下の題材例は入力・処理・結果を考えるための参考です。<a href="'+esc(editor('practice/'+id+'-example.sb3'))+'" target="_blank" rel="noopener">動作を考えるための素材例</a>（完成課題ではない）</p>':'<p>一つの解答例です。自分で試してから確認し、変更内容と根拠を説明してください。</p><div class="actions"><a class="primary" target="_blank" rel="noopener" href="'+esc(editor('practice/'+id+'-example.sb3'))+'">'+(i===15?'改善された参考例を開く':'完成例を開く')+'</a><a href="'+id+'-example.sb3" download>参考SB3を保存</a></div>';
- const h=nav+'<h1>'+num+' '+esc(name)+'</h1><p>'+minutes+'分（目安）・'+esc(stage)+'</p><p>'+esc(goal)+'</p><section><h2>1. 予想する</h2><p>'+esc(question)+'</p><figure><a href="../work/'+diagram.file+'" target="_blank" rel="noopener"><img src="../work/'+diagram.file+'" alt="'+esc(diagram.alt)+'" width="560" height="445"></a><figcaption>'+esc(diagram.title)+' — 図を開くと拡大できます。</figcaption></figure><p><strong>'+esc(term)+'</strong>：'+esc(definition)+'</p></section><section><h2>2. '+(i===13?'計画する':'自分で組む')+'</h2><p class="hint">前提：'+esc(prerequisites[i])+'。'+(i>=13?'自作の計画・作品を優先します。':'前単元のファイルがなくても始められます。')+'</p>'+practice+'<ol>'+info.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol><details><summary>困ったときのヒント</summary><p>'+esc(info.hint)+'</p></details></section><section><h2>3. 結果を比べる</h2><p>最初に自分の予想を書き、操作して確かめた後で期待結果を確認してください。</p><table><thead><tr><th>試す条件</th><th>予想と実際</th></tr></thead><tbody>'+info.cases.map(([a,b],k)=>'<tr><th scope="row">'+esc(a)+'</th><td><label for="case-'+k+'">予想／実際</label><textarea id="case-'+k+'" data-label="'+esc(a)+'：予想／実際" class="record"></textarea><details><summary>期待する結果</summary>'+esc(b)+'</details></td></tr>').join('')+'</tbody></table><h3>'+(i===3||i===7||i===11?'統合課題':'自分で応用する')+'</h3><p>'+esc(info.challenge)+'</p><details><summary>'+(i===13?'計画の参考':'完成例（自分で試した後に）')+'</summary>'+completed+'</details></section>'+(extra[id]||'')+'<section><h2>4. 確認して記録する</h2>'+info.assessment.map((s,k)=>'<label><input type="checkbox" data-label="'+esc(s)+'"> '+esc(s)+'</label>').join('')+field('record','変更点・理由／自分の言葉で説明')+'<div class="actions"><button type="button" id="download-record" data-unit="'+id+'">学習記録をテキストで保存</button><span id="record-status" role="status"></span></div><p>このページの入力は自動保存されません。記録は端末に保存できます。'+(i===13?'計画書を次の単元で使います。':'作品は別にSB3として保存し、再度読み込んで確かめます。')+'</p></section><nav>'+(i?'<a href="'+data[i-1][0]+'.html">← 前の実習</a>':'')+(i+1<data.length?'<a href="'+data[i+1][0]+'.html">次の実習 →</a>':'<a href="../connections.html">次に学ぶ講座</a>')+'</nav><script src="../practice-record.js" defer></script>';
+ const practice=id==='plan'?'<p class="hint">この単元では計画書を作る。下の制作計画の記録欄を利用する。</p>':id==='present'?'<p class="hint">ファイルから第18単元の自作SB3を開く。自作がない場合だけ、改善練習用の案内例を利用する。</p><div class="actions"><a class="primary" href="'+esc(editor())+'" target="_blank" rel="noopener">自作SB3を開くエディター</a><a href="'+esc(editor('practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">改善練習用の開始例</a><a download href="'+id+'-start.sb3">開始例SB3</a></div>':'<div class="actions"><a class="primary" href="'+esc(editor(id==='first-project'||id==='build'?null:'practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">'+(id==='first-project'||id==='build'?'新規作品を作る（エディター）':'開始作品を開く')+'</a>'+(id==='first-project'||id==='build'?'<a href="'+esc(editor('practice/'+id+'-start.sb3'))+'" target="_blank" rel="noopener">コードが空の素材例</a>':'')+'<a download href="'+id+'-start.sb3">開始SB3を保存</a></div>';
+ const completed=id==='plan'?'<p>計画の解答は一つではありません。下の題材例は入力・処理・結果を考えるための参考です。<a href="'+esc(editor('practice/'+id+'-example.sb3'))+'" target="_blank" rel="noopener">動作を考えるための素材例</a>（完成課題ではない）</p>':'<p>一つの解答例です。自分で試してから確認し、変更内容と根拠を説明してください。</p><div class="actions"><a class="primary" target="_blank" rel="noopener" href="'+esc(editor('practice/'+id+'-example.sb3'))+'">'+(id==='present'?'改善された参考例を開く':'完成例を開く')+'</a><a href="'+id+'-example.sb3" download>参考SB3を保存</a></div>';
+ const h=nav+'<h1>'+num+' '+esc(name)+'</h1><p>'+minutes+'分（目安）・'+esc(stage)+'</p><p>'+esc(goal)+'</p><section><h2>1. 予想する</h2><p>'+esc(question)+'</p><figure><a href="../work/'+diagram.file+'" target="_blank" rel="noopener"><img src="../work/'+diagram.file+'" alt="'+esc(diagram.alt)+'" width="560" height="445"></a><figcaption>'+esc(diagram.title)+' — 図を開くと拡大できます。</figcaption></figure><p><strong>'+esc(term)+'</strong>：'+esc(definition)+'</p></section><section><h2>2. '+(id==='plan'?'計画する':'自分で組む')+'</h2><p class="hint">前提：'+esc(prerequisites[id])+'。'+(['plan','build','present'].includes(id)?'自作の計画・作品を優先します。':'前単元のファイルがなくても始められます。')+'</p>'+practice+'<ol>'+info.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol><details><summary>困ったときのヒント</summary><p>'+esc(info.hint)+'</p></details></section><section><h2>3. 結果を比べる</h2><p>最初に自分の予想を書き、操作して確かめた後で期待結果を確認してください。</p><table><thead><tr><th>試す条件</th><th>予想と実際</th></tr></thead><tbody>'+info.cases.map(([a,b],k)=>'<tr><th scope="row">'+esc(a)+'</th><td><label for="case-'+k+'">予想／実際</label><textarea id="case-'+k+'" data-label="'+esc(a)+'：予想／実際" class="record"></textarea><details><summary>期待する結果</summary>'+esc(b)+'</details></td></tr>').join('')+'</tbody></table><h3>'+(['repeat','logic-stop','arguments'].includes(id)?'統合課題':'自分で応用する')+'</h3><p>'+esc(info.challenge)+'</p><details><summary>'+(id==='plan'?'計画の参考':'完成例（自分で試した後に）')+'</summary>'+completed+'</details></section>'+(extra[id]||'')+'<section><h2>4. 確認して記録する</h2>'+info.assessment.map((s,k)=>'<label><input type="checkbox" data-label="'+esc(s)+'"> '+esc(s)+'</label>').join('')+field('record','変更点・理由／自分の言葉で説明')+'<div class="actions"><button type="button" id="download-record" data-unit="'+id+'">学習記録をテキストで保存</button><span id="record-status" role="status"></span></div><p>このページの入力は自動保存されません。記録は端末に保存できます。'+(id==='plan'?'計画書を次の単元で使います。':'作品は別にSB3として保存し、再度読み込んで確かめます。')+'</p></section><nav>'+(i?'<a href="'+data[i-1][0]+'.html">← 前の実習</a>':'')+(i+1<data.length?'<a href="'+data[i+1][0]+'.html">次の実習 →</a>':'<a href="../connections.html">次に学ぶ講座</a>')+'</nav><script src="../practice-record.js" defer></script>';
  await fs.writeFile('docs/practice/'+id+'.html',page(name,h,'ja','../'));
 }
 await fs.writeFile('docs/practice-record.js',`document.getElementById('download-record')?.addEventListener('click',()=>{const b=document.getElementById('download-record');const lines=[document.title,...Array.from(document.querySelectorAll('[data-label]'),e=>e.dataset.label+'\\n'+(e.type==='checkbox'?(e.checked?'確認済み':'未確認'):e.value))];const url=URL.createObjectURL(new Blob([lines.join('\\n\\n')+'\\n'],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=b.dataset.unit+'-record.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);document.getElementById('record-status').textContent='記録のダウンロードを開始しました。';});\n`);
 await write('story/course.json',course);
 await write('story/assessment-checks.json',rubric);
-await fs.writeFile('docs/en.html',page('Programming basics — Pura and Moko','<nav><a href="index.html">日本語</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">All courses</a></nav><h1>Scratch / TurboWarp Plus programming basics</h1><p>16 units. Estimated times; build, test and improve your own project using standard Scratch blocks; no account required. Detailed practice and dialogue are in Japanese.</p><table><thead><tr><th>#</th><th>Unit</th><th>Stage (JA)</th><th>Time</th></tr></thead><tbody>'+data.map(table).join('')+'</tbody></table>','en'));
-const guides=[['イベント','events','03・09の入力とメッセージ'],['状態設計','state-design','07・10の変数・リスト'],['アルゴリズムとデータ構造','algorithms','04・06・07・10の制御とデータ'],['関数','functions','11・12の定義と引数'],['再利用のための部品づくり','component-design','11・12・13の部品と確認（契約・スコープは専門講座で補う）'],['デバッグ','debugging','13の再現・修正・確認'],['プレイテスト','playtesting','16の試用と改善']];
+await fs.writeFile('docs/en.html',page('Programming basics — Pura and Moko','<nav><a href="index.html">日本語</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">All courses</a></nav><h1>Scratch / TurboWarp Plus programming basics</h1><p>19 units. Estimated times; build, test and improve your own project using standard Scratch blocks; no account required. Detailed practice and dialogue are in Japanese.</p><table><thead><tr><th>#</th><th>Unit</th><th>Stage (JA)</th><th>Time</th></tr></thead><tbody>'+data.map(table).join('')+'</tbody></table>','en'));
+const guides=[['イベント','events','03・09の入力とメッセージ'],['状態設計','state-design','07・10の変数・リスト'],['アルゴリズムとデータ構造','algorithms','04・06・07・10の制御とデータ'],['関数','functions','11・12の定義と引数'],['再利用のための部品づくり','component-design','11・12・13の部品と確認（契約・スコープは専門講座で補う）'],['デバッグ','debugging','13の再現・修正・確認、14の数えすぎの修正'],['プレイテスト','playtesting','19の試用と改善']];
 await fs.writeFile('docs/connections.html',page('次に学ぶ講座','<nav><a href="index.html">講座トップ</a><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html#recommended-learning-paths">全講座の学習経路・単元リンク</a></nav><h1>次に学ぶ講座</h1><p>全単元修了は必須ではありません。必要な単元から学びます。</p><section><h2>学習を始めるとき</h2><ul><li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/programming/">40分体験教材</a>（任意）</li><li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/">Plusエディター案内</a>（操作の参照）</li></ul></section><section><h2>専門講座</h2><ul>'+guides.map(([name,id,desc])=>'<li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-'+id+'/talk-lessons/">'+name+'</a>：'+desc+'</li>').join('')+'</ul></section>'));

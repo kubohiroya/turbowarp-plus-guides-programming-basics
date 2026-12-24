@@ -60,7 +60,7 @@ test('visible conversation entry and independent editing path',async()=>{
  const index=JSON.parse(await fs.readFile('docs/talk-lessons/index.json','utf8'));
  assert.ok(index.lessons.every(x=>x.launchHref.includes('screen=player')));
  const html=await fs.readFile('docs/talk-lessons/index.html','utf8');
- assert.equal((html.match(/class="practice-start"/g)||[]).length,16);
+ assert.equal((html.match(/class="practice-start"/g)||[]).length,units.length);
  for(const [id] of units){
   const practice=await fs.readFile('docs/practice/'+id+'.html','utf8');
   assert.ok(practice.includes('screen=editor'),id);
@@ -99,7 +99,7 @@ test('revised units have original dialogues, local SVGs, practice steps and indi
   // The same source SVG must be carried by the published conversation archive, not a remote-only dependency.
   assert.ok(Object.values(built).some(bytes=>createHash('sha256').update(bytes).digest('hex')===h)||strFromU8(built['project.json']).includes(source.toString('base64')),id+' conversation embedded figure bytes');
  }
- assert.equal(hashes.size,16);
+ assert.equal(hashes.size,units.length);
 });
 test('guarded empty list, duplicate entries, list length and clearing',async()=>{
  const v=await loaded('lists');try{
@@ -123,4 +123,37 @@ test('capstone samples represent separate artifacts and improvement',async()=>{
  assert.deepEqual(building,before);
  assert.notDeepEqual(before,after);
  assert.ok(JSON.stringify(after).includes('終了。旗で再開'));assert.ok(!JSON.stringify(before).includes('終了。旗で再開'));
+});
+test('touching: one arrival counts once, again after leaving, and resets',async()=>{
+ const v=await loaded('touching');try{
+  // The headless VM has no renderer, so stand in for the collision with the same sprite widths.
+  const [,robot,station]=v.runtime.targets;assert.equal(station.sprite.name,'駅');
+  robot.isTouchingObject=name=>name==='駅'&&Math.abs(robot.x-station.x)<46;
+  v.greenFlag();await step(v);
+  for(let i=0;i<4;i++)await key(v,'right arrow');assert.equal(value(v,'到着回数'),0);
+  await key(v,'right arrow');await step(v,1300);assert.equal(robot.x,30);assert.equal(value(v,'到着回数'),1);
+  await step(v,300);assert.equal(value(v,'到着回数'),1);
+  for(let i=0;i<3;i++)await key(v,'left arrow');await step(v,100);
+  for(let i=0;i<3;i++)await key(v,'right arrow');await step(v,100);assert.equal(value(v,'到着回数'),2);
+  v.greenFlag();await step(v);assert.equal(value(v,'到着回数'),0);assert.equal(robot.x,-120);
+ }finally{v.quit()}
+});
+test('ask-answer: known answers, blank and a different spelling',async()=>{
+ const v=await loaded('ask-answer');try{
+  let said='';v.runtime.on('SAY',(t,type,text)=>{if(text)said=text});
+  v.greenFlag();await step(v);
+  for(const [answer,expect] of [['駅','駅は右です'],['公園','公園は左です'],['','駅か公園と入力してね'],['えき','駅か公園と入力してね']]){
+   await click(v);v.runtime.emit('ANSWER',answer);await step(v,60);assert.equal(said,expect,answer);await step(v,2150);
+  }
+ }finally{v.quit()}
+});
+test('random-costume: number, costume and speech always agree',async()=>{
+ const names=['駅','公園','図書館'];const v=await loaded('random-costume');try{
+  const board=v.runtime.targets[2];assert.deepEqual(board.getCostumes().map(c=>c.name),names);
+  let said='';v.runtime.on('SAY',(t,type,text)=>{if(text)said=text});
+  v.greenFlag();await step(v);const seen=new Set();
+  const random=Math.random;
+  try{for(const r of [0,.4,.99]){Math.random=()=>r;await click(v,board);await step(v,60);const n=Number(value(v,'行き先番号'));seen.add(n);assert.equal(board.currentCostume,n-1);assert.equal(said,names[n-1]+'へ行こう');await step(v,1150);}}finally{Math.random=random}
+  assert.deepEqual([...seen],[1,2,3]);
+ }finally{v.quit()}
 });

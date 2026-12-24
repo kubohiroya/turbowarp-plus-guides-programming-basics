@@ -1,0 +1,544 @@
+{
+  "kamishibai": "4.0",
+  "stage": {
+    "width": 480,
+    "height": 360,
+    "mode": "short",
+    "fit": "contain"
+  },
+  "presentation": {
+    "layout": "chat",
+    "history": true,
+    "chatTitle": "プラとモコ",
+    "speakers": {
+      "Pura": {
+        "name": "プラ",
+        "side": "left"
+      },
+      "Moko": {
+        "name": "モコ",
+        "side": "right"
+      }
+    }
+  },
+  "inlineStyles": {
+    "keyword": {
+      "color": "#1d4ed8",
+      "fontWeight": "bold"
+    },
+    "important": {
+      "fontWeight": "bold"
+    }
+  },
+  "variables": {
+    "title": "乱数とコスチュームで変化をつける",
+    "summary": "行き先を乱数で選び、案内板の絵とセリフをそろえて変える。",
+    "motivation_title": "動機",
+    "feature_title": "機能",
+    "practice_title": "使い方",
+    "more_title": "補足"
+  },
+  "scenes": {
+    "motivation": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n1 ",
+                    {
+                      "variable": "motivation_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "毎回同じ行き先だと、すぐ覚えちゃうね。",
+          "waitFor": "advance",
+          "anchor": "motivationLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "演算の「1から3までの",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "」を使うと、そのたびに1、2、3のどれかが選ばれるよ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "次に何が出るか、当てられる？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "予想はできない。同じ数が続けて出ることもあるよ。",
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "feature"
+      }
+    ],
+    "feature": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n2 ",
+                    {
+                      "variable": "feature_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "案内板の絵も行き先に合わせたいな。",
+          "waitFor": "advance",
+          "anchor": "featureLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "スプライトは絵を何枚も持てる。その一枚一枚がコスチュームだよ。番号でも選べるんだ。",
+          "waitFor": "advance",
+          "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "panel.costumes",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "乱数を変数に一度だけ入れ、同じ番号で絵とセリフを選ぶ",
+            "caption": "選んだ番号を一度だけ残す"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            "じゃあ、絵でも",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "、セリフでも乱数を使えばいい？"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "別々に選ぶと、駅の絵で公園と言うかもしれない。選んだ",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "は一度だけ変数に入れて、両方で使おう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "practice"
+      }
+    ],
+    "practice": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n3 ",
+                    {
+                      "variable": "practice_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "10回押したけど、図書館が一度も出ない。作り方が間違ってる？",
+          "waitFor": "advance",
+          "anchor": "practiceLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "まだ分からないね。たまたま出ないこともある。まず",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "を外して、1、2、3を順に入れてみよう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "practiceLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "3を入れたら図書館の絵とセリフが出た！ 作りは合ってたんだ。",
+          "waitFor": "advance",
+          "anchor": "practiceLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "一つずつ確かめてから",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "に戻す。これなら、運に頼らずに全部を試せるね。"
+          ],
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "more"
+      }
+    ],
+    "more": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n4 ",
+                    {
+                      "variable": "more_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            {
+              "span": {
+                "style": "keyword",
+                "text": "乱数"
+              }
+            },
+            "に戻したら、駅、駅、図書館。絵とセリフはいつも合っているよ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "moreLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "毎回結果が変わる作品では、出た値と、値に合った動きかを分けて確かめよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "1から4までにしたら、4のときは何も言わなかった。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "範囲と用意した行き先の数がずれたんだね。増やすときは、絵、セリフ、範囲をそろえよう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      }
+    ]
+  },
+  "bubbleStyles": {
+    "pura": {
+      "fillColor": "#cfe2ff"
+    },
+    "moko": {
+      "fillColor": "#d3f1c8"
+    }
+  },
+  "textStyles": {
+    "heading": {
+      "background": "#343c78",
+      "color": "#ffffff",
+      "size": 115,
+      "align": "center"
+    }
+  },
+  "assets": {
+    "PuraExplain": {
+      "kind": "costume",
+      "target": "Pura",
+      "name": "PuraExplain"
+    },
+    "MokoThink": {
+      "kind": "costume",
+      "target": "Moko",
+      "name": "MokoThink"
+    },
+    "board": {
+      "kind": "backdrop",
+      "name": "board"
+    },
+    "Heading": {
+      "kind": "costume",
+      "target": "Heading",
+      "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/random-costume.svg"
+    }
+  },
+  "actors": {
+    "Pura": "PuraExplain",
+    "Moko": "MokoThink",
+    "Heading": "Heading"
+  },
+  "cover": {
+    "backdrop": "board"
+  },
+  "controls": {
+    "keymaps": {
+      "tutorial": {
+        "ArrowLeft": "history.previousAction",
+        "ArrowRight": "navigation.nextAction",
+        "ArrowUp": "history.previousScene",
+        "ArrowDown": "navigation.nextScene"
+      }
+    }
+  }
+}
