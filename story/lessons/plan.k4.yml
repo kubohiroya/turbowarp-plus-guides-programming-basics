@@ -325,6 +325,34 @@
       },
       {
         "Pura.say": {
+          "text": "計画に書く「入力→結果」は、これくらい小さくていい。このかたまりをクリックして確かめよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b5"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "入力はクリック、結果は一言話すこと。これなら、できたかどうかをすぐ調べられるね。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "「このスプライトが押されたとき」と「入力：クリック → 結果：案内と1秒言う」のスクリプト。ロボットがそのセリフを話している。",
+            "caption": "いちばん小さい入力と結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
           "text": "単元の「自分で組む実習」で制作計画を記録しよう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
@@ -468,6 +496,10 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/plan.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/plan-1.svg"
     }
   },
   "actors": {

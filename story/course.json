@@ -2,7 +2,7 @@
   "version": 1,
   "id": "programming-basics",
   "title": "プラとモコのScratch／TurboWarp Plusプログラミング入門",
-  "summary": "標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全16単元。アカウント不要。",
+  "summary": "標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全19単元。アカウント不要。",
   "lessons": [
     {
       "id": "first-project",
@@ -68,6 +68,21 @@
       "id": "debug-test",
       "source": "lessons/debug-test.k4.yml",
       "presentation": "lessons/debug-test.presentation.json"
+    },
+    {
+      "id": "touching",
+      "source": "lessons/touching.k4.yml",
+      "presentation": "lessons/touching.presentation.json"
+    },
+    {
+      "id": "ask-answer",
+      "source": "lessons/ask-answer.k4.yml",
+      "presentation": "lessons/ask-answer.presentation.json"
+    },
+    {
+      "id": "random-costume",
+      "source": "lessons/random-costume.k4.yml",
+      "presentation": "lessons/random-costume.presentation.json"
     },
     {
       "id": "plan",

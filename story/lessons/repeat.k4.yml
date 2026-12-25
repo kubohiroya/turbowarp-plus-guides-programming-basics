@@ -325,8 +325,7 @@
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": "code.workspace"
+          ]
         }
       },
       {
@@ -347,6 +346,63 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "回数を決めるのはここ。4を6に変えると、どこに着くかな？ 予想してから「実習スタートを送る」をクリックしよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b5",
+            "input": "TIMES"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "20歩を6回で120歩。-120から進んで、x=0に着いた！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "「6回繰り返す」に変わったブロックと、x=0にいるロボット。",
+            "caption": "6回に変えた後のブロックと結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "間違えやすいのが、待つ場所。「0.3秒待つ」をつかんで、繰り返しの下へ出してみよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "着く場所は同じ。でも途中で待たなくなって、一気に着いてから0.3秒待つんだ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「6回繰り返す」の中は「20歩動かす」だけになり、「0.3秒待つ」は繰り返しの下につながっている。ロボットは同じx=0にいる。",
+            "caption": "待つブロックを外に出した後"
+          }
         }
       },
       {
@@ -503,6 +559,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/repeat.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/repeat-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/repeat-2.svg"
     }
   },
   "actors": {

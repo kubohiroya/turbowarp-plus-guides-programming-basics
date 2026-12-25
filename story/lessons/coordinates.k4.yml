@@ -317,8 +317,7 @@
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": "code.workspace"
+          ]
         }
       },
       {
@@ -348,6 +347,63 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "位置を決めるのはこのブロック。xを100、yを60に変えて、「実習スタートを送る」をクリックしてみよう。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b1"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "(100, 60)に置かれてから右へ30歩。(130, 60)に着いた！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "「x座標を100、y座標を60にする」に変わったブロックと、ステージの右上寄りの(130, 60)にいるロボット。",
+            "caption": "位置を変えた後のブロックと結果"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "次は向き。90を0に変えたら、どちらへ30歩進むと思う？ 予想してからクリックしよう。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b2",
+            "input": "DIRECTION"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "今度は上へ進んで(100, 90)。xは変わらず、yだけが30増えたよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「0度に向ける」に変わったブロックと、(100, 90)にいるロボット。",
+            "caption": "向きを0度にした後のブロックと結果"
+          }
         }
       },
       {
@@ -495,6 +551,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/coordinates.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/coordinates-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/coordinates-2.svg"
     }
   },
   "actors": {

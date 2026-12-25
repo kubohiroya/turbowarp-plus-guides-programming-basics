@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "random-costume",
+  "goal": "行き先を乱数で選び、案内板の絵とセリフをそろえて変える。",
+  "part": "ゲームやクイズの部品",
+  "term": "乱数",
+  "definition": "決めた範囲の中から、そのつど選ばれる予測できない値。",
+  "practice": "乱数の代わりに1、2、3を順に入れて全部の行き先を確かめてから、乱数に戻して10回試す。",
+  "question": "絵とセリフで別々に乱数を使うと、行き先はいつも一致する？",
+  "rubric": "一度選んだ値を変数に残して使い、固定した値と乱数の両方で確かめる。",
+  "project": "practice/random-costume-example.sb3",
+  "page": "practice/random-costume.html",
+  "requires": "06、07：条件分岐・変数の設定",
+  "sequence": [
+    "予想・操作",
+    "結果を比較",
+    "記録・説明"
+  ],
+  "minutes": 35,
+  "stage": "基礎",
+  "titleEn": "Add variety with random costumes"
+}

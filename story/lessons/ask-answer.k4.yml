@@ -1,0 +1,618 @@
+{
+  "kamishibai": "4.0",
+  "stage": {
+    "width": 480,
+    "height": 360,
+    "mode": "short",
+    "fit": "contain"
+  },
+  "presentation": {
+    "layout": "chat",
+    "history": true,
+    "chatTitle": "プラとモコ",
+    "speakers": {
+      "Pura": {
+        "name": "プラ",
+        "side": "left"
+      },
+      "Moko": {
+        "name": "モコ",
+        "side": "right"
+      }
+    }
+  },
+  "inlineStyles": {
+    "keyword": {
+      "color": "#1d4ed8",
+      "fontWeight": "bold"
+    },
+    "important": {
+      "fontWeight": "bold"
+    }
+  },
+  "variables": {
+    "title": "質問して答えを使う",
+    "summary": "行き先を尋ね、入力された答えに合わせて案内を変える。",
+    "motivation_title": "動機",
+    "feature_title": "機能",
+    "practice_title": "使い方",
+    "more_title": "補足"
+  },
+  "scenes": {
+    "motivation": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n1 ",
+                    {
+                      "variable": "motivation_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "行き先が増えたら、行き先の数だけキーを決めないといけないのかな。",
+          "waitFor": "advance",
+          "anchor": "motivationLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "使う人に文字で",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "てもらう方法もあるよ。「調べる」の「聞いて待つ」を使おう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "聞いている間、ロボットはどうなるの？",
+          "waitFor": "advance",
+          "anchor": "motivationLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "そのスクリプトは",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "が届くまで待つ。入力して決定すると、続きに進むんだ。"
+          ],
+          "waitFor": "advance",
+          "anchor": "motivationLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "feature"
+      }
+    ],
+    "feature": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n2 ",
+                    {
+                      "variable": "feature_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "入れた文字は、どこに行くの？",
+          "waitFor": "advance",
+          "anchor": "featureLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "丸い「",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "」に入る。演算の「＝」で、答えと駅が同じか比べよう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine1",
+          "styles": [
+            "pura"
+          ],
+          "point": "code.workspace",
+          "figure": {
+            "asset": "lessonFigure",
+            "alt": "質問の答えを駅、公園と順に比べ、どちらでもなければ入力のしかたを伝える",
+            "caption": "答えを順に比べる"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": [
+            "次に別のことを聞いたら、前の",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "は残る？"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "新しい",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "に変わるよ。あとでも使いたい答えは、変数に入れて残そう。"
+          ],
+          "waitFor": "advance",
+          "anchor": "featureLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "practice"
+      }
+    ],
+    "practice": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n3 ",
+                    {
+                      "variable": "practice_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「駅」なら右、「公園」なら左と言えた。空のまま決定したら、何も言わなくなっちゃった。",
+          "waitFor": "advance",
+          "anchor": "practiceLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "使う人は、作った人が考えた",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "だけを入れるとは限らないね。"
+          ],
+          "waitFor": "advance",
+          "anchor": "practiceLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "どちらでもないときの「でなければ」に、入力のしかたを言わせるよ。",
+          "waitFor": "advance",
+          "anchor": "practiceLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "いいね。「えき」や、後ろに空白が付いた駅も試そう。同じに見えても、別の文字なら一致しない。",
+          "waitFor": "advance",
+          "anchor": "practiceLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "「実習スタートを送る」の後で「このスプライトが押されたとき」をクリックし、「ステージ」を開こう。下の入力欄に「駅」と入れて、右のチェックを押すよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b4"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "質問が出て、答えたら「駅は右です」と案内してくれた！",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "上の場面はロボットの質問と、下の入力欄に入れた「駅」。下の場面は「駅は右です」と話すロボット。",
+            "caption": "質問に「駅」と答える"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "次は、ひらがなで「えき」と答えてみよう。比べているのは、このブロックだよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b6"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "読み方は同じでも「駅」とは違う文字。だから最後の「駅か公園と入力してね」になったんだ。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「答え＝駅」と「答え＝公園」が赤い枠で囲まれ、ロボットは「駅か公園と入力してね」と話している。",
+            "caption": "「えき」と答えた場合"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "waitFor": "advance",
+          "anchor": "practiceLink",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "goto": "more"
+      }
+    ],
+    "more": [
+      {
+        "stage": "board"
+      },
+      {
+        "Pura.show": {
+          "skin": "PuraExplain",
+          "x": -85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Moko.show": {
+          "skin": "MokoThink",
+          "x": 85,
+          "y": -95,
+          "scale": 22
+        }
+      },
+      {
+        "Heading.show": {
+          "skin": "Heading",
+          "x": 0,
+          "y": 146,
+          "scale": 100
+        }
+      },
+      {
+        "Heading.setText": {
+          "style": "heading",
+          "text": {
+            "interpolate": {
+              "join": [
+                {
+                  "variable": "title"
+                },
+                {
+                  "join": [
+                    "\n4 ",
+                    {
+                      "variable": "more_title"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "「えき」も正解にしたいときは？",
+          "waitFor": "advance",
+          "anchor": "moreLine0",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": [
+            "「または」で比べる",
+            {
+              "span": {
+                "style": "keyword",
+                "text": "答え"
+              }
+            },
+            "を増やせるよ。全部の書き方を並べるより、質問で書き方を伝えるのも一つの手だね。"
+          ],
+          "waitFor": "advance",
+          "anchor": "moreLine1",
+          "styles": [
+            "pura"
+          ]
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "クイズの正解と不正解も、同じ形で作れるね。",
+          "waitFor": "advance",
+          "anchor": "moreLine2",
+          "styles": [
+            "moko"
+          ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "そう。名前や住所のような個人の情報は聞かず、作品に必要なことだけを聞こう。",
+          "waitFor": "advance",
+          "anchor": "moreLine3",
+          "styles": [
+            "pura"
+          ]
+        }
+      }
+    ]
+  },
+  "bubbleStyles": {
+    "pura": {
+      "fillColor": "#cfe2ff"
+    },
+    "moko": {
+      "fillColor": "#d3f1c8"
+    }
+  },
+  "textStyles": {
+    "heading": {
+      "background": "#343c78",
+      "color": "#ffffff",
+      "size": 115,
+      "align": "center"
+    }
+  },
+  "assets": {
+    "PuraExplain": {
+      "kind": "costume",
+      "target": "Pura",
+      "name": "PuraExplain"
+    },
+    "MokoThink": {
+      "kind": "costume",
+      "target": "Moko",
+      "name": "MokoThink"
+    },
+    "board": {
+      "kind": "backdrop",
+      "name": "board"
+    },
+    "Heading": {
+      "kind": "costume",
+      "target": "Heading",
+      "name": "Heading"
+    },
+    "lessonFigure": {
+      "kind": "image",
+      "file": "figures/ask-answer.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/ask-answer-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/ask-answer-2.svg"
+    }
+  },
+  "actors": {
+    "Pura": "PuraExplain",
+    "Moko": "MokoThink",
+    "Heading": "Heading"
+  },
+  "cover": {
+    "backdrop": "board"
+  },
+  "controls": {
+    "keymaps": {
+      "tutorial": {
+        "ArrowLeft": "history.previousAction",
+        "ArrowRight": "navigation.nextAction",
+        "ArrowUp": "history.previousScene",
+        "ArrowDown": "navigation.nextScene"
+      }
+    }
+  }
+}

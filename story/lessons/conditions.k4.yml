@@ -299,8 +299,7 @@
           "anchor": "practiceLine1",
           "styles": [
             "pura"
-          ],
-          "point": "code.workspace"
+          ]
         }
       },
       {
@@ -321,6 +320,63 @@
           "styles": [
             "pura"
           ]
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "「実習スタートを送る」で出発点に置いたら、「このスプライトが押されたとき」をクリックしよう。xは-120だよ。",
+          "waitFor": "advance",
+          "anchor": "guide1Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b9"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "-120は0より大きくない。だから「でなければ」のほうの「中央・西側です」になった。",
+          "waitFor": "advance",
+          "anchor": "guide1Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult1",
+            "alt": "x=-120にいるロボットが「中央・西側です」と話している。",
+            "caption": "条件が偽のとき"
+          }
+        }
+      },
+      {
+        "Pura.say": {
+          "text": "条件が真になる場所も試そう。出発点のxを-120から60に変えて、「実習スタートを送る」「このスプライトが押されたとき」の順にクリックするよ。",
+          "waitFor": "advance",
+          "anchor": "guide2Ask",
+          "styles": [
+            "pura"
+          ],
+          "point": {
+            "block": "b1",
+            "input": "X"
+          }
+        }
+      },
+      {
+        "Moko.say": {
+          "text": "60は0より大きいから真。「東側です」に変わった！ 条件のブロックは変えていないのにね。",
+          "waitFor": "advance",
+          "anchor": "guide2Result",
+          "styles": [
+            "moko"
+          ],
+          "figure": {
+            "asset": "guideResult2",
+            "alt": "「x座標を60、y座標を0にする」に変わったブロックと、x=60で「東側です」と話すロボット。",
+            "caption": "出発点を変えた後のブロックと結果"
+          }
         }
       },
       {
@@ -468,6 +524,14 @@
     "lessonFigure": {
       "kind": "image",
       "file": "figures/conditions.svg"
+    },
+    "guideResult1": {
+      "kind": "image",
+      "file": "figures/guide/conditions-1.svg"
+    },
+    "guideResult2": {
+      "kind": "image",
+      "file": "figures/guide/conditions-2.svg"
     }
   },
   "actors": {
