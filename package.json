@@ -2,6 +2,7 @@
   "name": "turbowarp-plus-guides-programming-basics",
   "private": true,
   "scripts": {
+    "check:chapter-scroll": "npm --prefix test/browser run check",
     "build": "node scripts/materials.mjs && pura-guides prepare && pura-guides build && node scripts/finish.mjs",
     "figures:guide": "node scripts/render-guide-figures.mjs",
     "test": "node --test test/*.mjs"
