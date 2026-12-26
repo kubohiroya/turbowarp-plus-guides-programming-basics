@@ -2,14 +2,14 @@
   "name": "turbowarp-plus-guides-programming-basics",
   "private": true,
   "scripts": {
-    "check:chapter-scroll": "npm --prefix test/browser run check",
+    "check:chapter-scroll": "pura-guides check:chapter-scroll --require-multiple",
     "build": "node scripts/materials.mjs && pura-guides prepare && pura-guides build && node scripts/finish.mjs",
     "figures:guide": "node scripts/render-guide-figures.mjs",
     "test": "node --test test/*.mjs"
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.126",
-    "@kubohiroya/turbowarp-plus-guides-template": "0.5.2"
+    "@kubohiroya/turbowarp-plus-guides-template": "0.8.0"
   },
   "devDependencies": {
     "playwright": "1.64.1",
