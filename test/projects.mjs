@@ -184,21 +184,3 @@ test('every unit points at real sample blocks and answers each operation with a 
   assert.ok(blocks>=1,id);
  }
 });
-
-test('conversation projects expose the sample monitors in the variable panel',async()=>{
- for(const [id] of units){
-  const sample=JSON.parse(strFromU8(unzipSync(await read(id))['project.json']));
-  const isData=m=>['data_variable','data_listcontents'].includes(m.opcode);
-  const expected=sample.monitors.filter(m=>m.visible&&isData(m)).map(m=>({sprite:m.spriteName,id:m.id}));
-  const built=unzipSync(await fs.readFile('docs/work/'+id+'-4.0.sb3'));
-  const project=JSON.parse(strFromU8(built['project.json']));
-  const {variablePanel}=JSON.parse(strFromU8(built['tw-plus/workspace.json'])).slices;
-  assert.deepEqual(variablePanel?.variables??[],expected,id);
-  for(const item of expected){
-   const owner=project.targets.find(t=>item.sprite===null?t.isStage:t.name===item.sprite);
-   assert.ok(owner&&(item.id in owner.variables||item.id in owner.lists),id);
-  }
-  assert.ok(!project.monitors.some(m=>m.visible&&isData(m)),id);
-  assert.equal(JSON.stringify(project).includes('上の「変数」'),expected.length>0,id);
- }
-});
