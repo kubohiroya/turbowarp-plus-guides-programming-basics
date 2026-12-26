@@ -11,6 +11,7 @@
     "@kubohiroya/turbowarp-plus-guides-template": "0.5.2"
   },
   "devDependencies": {
+    "playwright": "1.64.1",
     "scratch-render-fonts": "github:TurboWarp/scratch-render-fonts#7b6768fc6dfef6b343a06f992587b74807043961"
   }
 }
