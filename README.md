@@ -13,7 +13,7 @@
 
 ## 開発
 
-Node.js 24、Python 3.12。共通テンプレート（版は package.json を参照）、紙芝居App 4.0.126と公式ベースのSHA-256を固定。各版の更新は明示的に実施。
+Node.js 24、Python 3.12。共通テンプレート（版は package.json を参照）、紙芝居App 4.0.136と公式ベースのSHA-256を固定。各版の更新は明示的に実施。
 
 ```sh
 npm ci --legacy-peer-deps --ignore-scripts
