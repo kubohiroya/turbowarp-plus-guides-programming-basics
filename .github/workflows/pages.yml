@@ -26,6 +26,7 @@ jobs:
         run: git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
       - run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
       - run: npm run build
+      - run: npm run check:locales
       - run: npm test
       - run: npx --no-install playwright install --with-deps --only-shell chromium
       - name: Check headings after following expanded chapter links

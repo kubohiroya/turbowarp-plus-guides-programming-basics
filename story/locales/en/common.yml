@@ -1,0 +1,42 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+- ja: プラとモコ
+  en: Pura and Moko
+- ja: プラ
+  en: Pura
+- ja: モコ
+  en: Moko
+- ja: 動機
+  en: Motivation
+- ja: 機能
+  en: What it does
+- ja: 使い方
+  en: Try it
+- ja: 補足
+  en: More
+- ja: 何もないところから
+  en: Starting from nothing
+- ja: 制御と状態
+  en: Control and state
+- ja: データと部品
+  en: Data and blocks
+- ja: ゲームやクイズの部品
+  en: Parts for games and quizzes
+- ja: 自分の作品を作る
+  en: Build your project
+- ja: 入門
+  en: Beginner
+- ja: 基礎
+  en: Basic
+- ja: 実践
+  en: Project
+- ja: 予想・操作
+  en: Predict and try
+- ja: 結果を比較
+  en: Compare the results
+- ja: 記録・説明
+  en: Record and explain
+- ja: 背景
+  en: backdrop
+- ja: 案内ロボット
+  en: guide robot

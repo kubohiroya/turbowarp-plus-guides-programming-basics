@@ -1,0 +1,91 @@
+strings:
+- ja: 自分の作品を計画する
+  en: Plan your project
+- ja: 自分が作りたい対話的な作品の計画を考え、計画書を残す。
+  en: Think of an interactive project that you want to make, and write a plan.
+- ja: 設計
+  en: design
+- ja: 作りたいものを小さく分け、入力・処理・結果や完成条件を決めること。
+  en: Split what you want to make into small parts, and decide the input, the steps, the result and when it's done.
+- ja: 完成条件、通常・境界・再開始の予想結果を各1つ記録する。
+  en: Write down when it's done, and one expected result each for the usual case, the boundary and a restart.
+- ja: 誰が何を操作すると、何が起きる？
+  en: Who does what, and what happens then?
+- ja: 使う人・目的・入力・処理・結果・完成条件を記した計画書を残す。
+  en: Write a plan with the user, the purpose, the input, the steps, the result and when it's done.
+- ja: 03–09、11：入力・制御・データ・分担または部品化。ゲームやクイズなら14–16も参照
+  en: '03–09 and 11: input, control, data, and sharing work or making blocks. For a game or a quiz, see 14–16 too'
+- ja: 入力：クリック → 結果：案内
+  en: 'Input: click → Result: guide'
+lines:
+  motivationLine0:
+    ja: 自分の作品を作りたいけど、何から始めよう。
+    en: I want to make my own project, but where do I begin?
+  motivationLine1:
+    ja: いきなりプログラムを組まずに、使う人、入力、処理、結果を小さく決めよう。
+    en: Don't start coding right away. Decide the user, the input, the steps and the result, and keep them small.
+  motivationLine2:
+    ja: クイズなら、答えを選ぶと正解かどうか分かるものかな。
+    en: 'For a quiz: you choose an answer and see if it''s right.'
+  motivationLine3:
+    ja: 案内なら場所を選ぶ、ゲームなら目標まで移動する。題材は自由だよ。
+    en: For a guide you choose a place, and in a game you move to a goal. The subject is up to you.
+  featureLine0:
+    ja: 全部の機能を一度に作らなくてもいい？
+    en: Do I have to make every feature at once?
+  featureLine1:
+    ja: まず入力一つでステージに反応が出る最小の形を決める。次に必要なデータと制御、担当を考える。
+    en: First decide the smallest version, where one input gives a reaction on the stage. Then think about the data, the control and who does what.
+    figure:
+      alt:
+        ja: クイズの例。最小の機能とテスト条件を先に決める
+        en: A quiz as an example. Deciding the smallest feature and the test conditions first
+      caption:
+        ja: 計画：入力 → 処理 → 結果
+        en: 'Plan: input → steps → result'
+  featureLine2:
+    ja: 得点や回数は変数、同じ処理なら部品？
+    en: Scores and counts are variables, and repeated steps are blocks?
+  featureLine3:
+    ja: そう。メッセージによる分担か、定義ブロックによる共通化を必要に応じて選ぶ。
+    en: 'Yes. Choose what you need: share the work with messages, or group it with a define block.'
+  practiceLine0:
+    ja: クイズなら答えを押す、正誤を判定する、結果を表示する、だね。
+    en: 'For a quiz: press an answer, check if it''s right, show the result.'
+  practiceLine1:
+    ja: その3つを計画記録欄に書いてみよう。案内やゲームでも同じ考え方で書ける。
+    en: Write those three in the box for your plan. A guide or a game can be written in the same way.
+  practiceLine2:
+    ja: 完成したかは何で決めたらいい？
+    en: How do I decide when it's done?
+  practiceLine3:
+    ja: 期待する反応、境界となる場面、旗での初期化を具体的に書こう。
+    en: Write down exactly the reaction you expect, what happens at the boundary, and what the flag resets.
+  guide1Ask:
+    ja: 計画に書く「入力→結果」は、これくらい小さくていい。このかたまりをクリックして確かめよう。
+    en: The "input → result" in your plan can be as small as this. Click this script and see.
+  guide1Result:
+    ja: 入力はクリック、結果は一言話すこと。これなら、できたかどうかをすぐ調べられるね。
+    en: The input is a click, and the result is one message. I can see right away whether it works.
+    figure:
+      alt:
+        ja: 「このスプライトが押されたとき」と「入力：クリック → 結果：案内と1秒言う」のスクリプト。ロボットがそのセリフを話している。
+        en: 'A script with "when this sprite clicked" and "say Input: click → Result: guide for 1 seconds". The robot is saying those words.'
+      caption:
+        ja: いちばん小さい入力と結果
+        en: The smallest input and result
+  practiceLink:
+    ja: 単元の「自分で組む実習」で制作計画を記録しよう。
+    en: Write your plan in "Build it yourself" in the unit.
+  moreLine0:
+    ja: 通常と境界と再開始のテストを先に決めた。
+    en: I decided the tests for the usual case, the boundary and a restart first.
+  moreLine1:
+    ja: 計画を保存する。必要最小限の機能と余裕があれば追加する機能を分けてね。
+    en: Save the plan. Keep the features you need apart from the ones you'll add if there's time.
+  moreLine2:
+    ja: 今日はコードを書かなくてもいいの？
+    en: Is it OK not to write any code today?
+  moreLine3:
+    ja: この単元の成果物は計画書。次で計画に沿って動く作品を作るよ。
+    en: The result of this unit is the plan. Next you'll make a project that follows it.

@@ -1,0 +1,35 @@
+strings:
+- ja: 触れている間と、触れた瞬間
+  en: While touching and the first touch
+- ja: 駅に触れてから離れるまでの時間。ずっと調べると何度も増え、離れるまで待つと1回だけ増える
+  en: The time from touching the station to leaving it. Checking all the time counts many times. Waiting until it leaves counts only once
+- ja: 開始作品を開く。右向き・左向き矢印キーでロボットが30ずつ動くことを確かめる。旗のスクリプトは到着回数を0にして、x=-120、y=0へ戻す。
+  en: Open the starter project. Check that the right and left arrow keys move the robot by 30. The flag script sets arrivals to 0 and goes back to x = -120, y = 0.
+- ja: 旗のスクリプトの最後に「ずっと」をつなぐ。中に「もし 駅に触れた なら 到着回数を1ずつ変える」を入れ、右キーを5回押して駅で止まる。回数の増え方を記録する。
+  en: Join "forever" to the end of the flag script. Put "if touching station? then change arrivals by 1" in it, press the right key 5 times and stop at the station. Write down how the number grows.
+- ja: 「ずっと」の中を「駅に触れた まで待つ」「到着回数を1ずつ変える」「着きました と1秒言う」「駅に触れた ではない まで待つ」の順に作り直す。
+  en: 'Rebuild the inside of "forever" in this order: "wait until touching station?", "change arrivals by 1", "say We''re here for 1 seconds", "wait until not touching station?".'
+- ja: 旗を押し、駅で止まる、離れて戻る、旗で再開始する、の3つを試して回数を比べる。
+  en: 'Press the flag and try three things: stopping at the station, leaving and coming back, and restarting with the flag. Compare the numbers.'
+- ja: 直す前：駅に触れたまま2秒待つ
+  en: 'Before the change: touch the station for 2 seconds'
+- ja: 2回以上に増え続ける（増える速さは環境で変わる）
+  en: Keeps growing to 2 or more (the speed depends on your computer)
+- ja: 直した後：右キー5回で駅に着き、2秒待つ
+  en: 'After the change: arrive with 5 right keys and wait 2 seconds'
+- ja: 直した後：左キー3回で離れ、右キー3回で戻る
+  en: 'After the change: leave with 3 left keys and come back with 3 right keys'
+- ja: 旗を押す
+  en: Press the flag
+- ja: 0、出発点へ戻る
+  en: 0, back at the start
+- ja: 「まで待つ」は「制御」、「…に触れた」は「調べる」にある。離れるのを待つには、「演算」の「ではない」の中に「駅に触れた」を入れる。
+  en: '"wait until" is in Control and "touching …?" is in Sensing. To wait until it leaves, put "touching station?" inside "not" from Operators.'
+- ja: 到着回数が3になったら「案内終了」と言って終わるようにする。第8単元の終了条件を使おう。
+  en: When arrivals reaches 3, say "Guide finished" and end. Use the end condition from unit 8.
+- ja: 「触れている間」と「触れた瞬間」の違いを説明できる。
+  en: I can explain the difference between "while touching" and "the moment it touches".
+- ja: 止まったままでも1回だけ数える順番を組める。
+  en: I can build the order that counts only once even when it stays there.
+- ja: 離れて戻った場合と再開始を試し、回数を説明できる。
+  en: I can test leaving and coming back and a restart, and explain the number.

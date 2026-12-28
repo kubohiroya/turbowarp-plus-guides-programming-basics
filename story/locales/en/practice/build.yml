@@ -1,0 +1,35 @@
+strings:
+- ja: 最小版から制作版へ
+  en: From smallest to full version
+- ja: 機能を一つ足すごとに実行・確認・保存
+  en: Run, check and save each time you add a feature
+- ja: 第17単元で保存した計画を手元に、新規作品（またはコードが空の素材例）を開く。入力1つ→反応1つの最小版を作成し、別名保存する。
+  en: With the plan from unit 17 beside you, open a new project (or the sample sprites with no code). Make the smallest version, one input → one reaction, and save it under another name.
+- ja: 必要な変数と旗の初期化を追加し、通常操作で値を確認する。目的に応じて条件や繰り返しを加える。追加は1機能ずつ、動くか確認する。
+  en: Add the variables you need and the reset with the flag, and check the values with the usual steps. Add conditions or repeats if they fit your purpose. Add one feature at a time and check that it works.
+- ja: メッセージで担当を分けるか、定義ブロックで部品化するかを自分の題材に合わせて選択し、選択理由を記録する。
+  en: 'Choose what fits your subject: share the work with messages, or make a block with define. Write down why.'
+- ja: 計画の通常・境界・再開始を実行し、期待との差を確認。必要なら最小修正し、制作版SB3を保存する。
+  en: Test the usual case, the boundary and a restart from your plan, and look for differences from what you expected. Make the smallest fix if you need one, and save the SB3 of your full version.
+- ja: 最小版の入力
+  en: Input in the smallest version
+- ja: 一つの反応が起きる
+  en: One reaction happens
+- ja: 計画した通常・境界操作
+  en: Usual and boundary steps from your plan
+- ja: 期待値と比較し記録する
+  en: Compare with the expected values and write it down
+- ja: 再開始
+  en: Restart
+- ja: 計画に沿った初期状態に戻る
+  en: Goes back to the starting state in your plan
+- ja: 動かない場合は最後に正常だった版と比較。初めから全機能を入れない。ロボットの完成例には変数と繰り返しと引数があるが、題材の必要に応じて選択する。
+  en: If it doesn't work, compare it with the last version that did. Don't put in every feature at the start. The finished robot sample has variables, a repeat and an argument, but choose what your subject needs.
+- ja: 最小版と制作版の変更点を1つ示し、その追加前後でテスト結果を比較する。
+  en: Show one difference between the smallest version and the full version, and compare the test results before and after you added it.
+- ja: 自分の計画に沿った最小版と機能追加版を作れる。
+  en: I can make the smallest version from my plan and a version with more features.
+- ja: 入力・必要な制御・変数と初期化・分担または部品化を自ら選択できる。
+  en: I can choose the input, the control, the variables with their reset, and sharing the work or making blocks by myself.
+- ja: 通常・境界・再開始を試し、制作版SB3を保存できる。
+  en: I can test the usual case, the boundary and a restart, and save the SB3 of my full version.

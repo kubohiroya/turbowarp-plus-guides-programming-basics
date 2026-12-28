@@ -1,0 +1,161 @@
+strings:
+- ja: 乱数とコスチュームで変化をつける
+  en: Add variety with random costumes
+- ja: 行き先を乱数で選び、案内板の絵とセリフをそろえて変える。
+  en: Pick a place at random, and change the sign's picture and words together.
+- ja: 乱数
+  en: random number
+- ja: 決めた範囲の中から、そのつど選ばれる予測できない値。
+  en: A value picked from a range each time, which you can't predict.
+- ja: 乱数の代わりに1、2、3を順に入れて全部の行き先を確かめてから、乱数に戻して10回試す。
+  en: Put in 1, 2 and 3 in turn to check every place, then go back to the random number and try 10 times.
+- ja: 絵とセリフで別々に乱数を使うと、行き先はいつも一致する？
+  en: If the picture and the words each use their own random number, do the places always match?
+- ja: 一度選んだ値を変数に残して使い、固定した値と乱数の両方で確かめる。
+  en: Keep the value you picked in a variable, and check with both fixed and random values.
+- ja: 06、07：条件分岐・変数の設定
+  en: '06 and 07: conditions and setting a variable'
+- ja: 行き先番号
+  en: place number
+- ja: 案内板
+  en: sign
+- ja: 駅
+  en: station
+- ja: 駅へ行こう
+  en: Let's go to the station
+- ja: 公園へ行こう
+  en: Let's go to the park
+- ja: 図書館へ行こう
+  en: Let's go to the library
+- ja: 公園
+  en: park
+- ja: 図書館
+  en: library
+lines:
+  motivationLine0:
+    ja: 毎回同じ行き先だと、すぐ覚えちゃうね。
+    en: If it's the same place every time, I'll soon know it by heart.
+  motivationLine1:
+    ja: 演算の「1から3までの乱数」を使うと、そのたびに1、2、3のどれかが選ばれるよ。
+    en:
+    - '"pick random 1 to 3" in Operators gives you a '
+    - span:
+        style: keyword
+        text: random number
+    - ': 1, 2 or 3 each time.'
+  motivationLine2:
+    ja: 次に何が出るか、当てられる？
+    en: Can I guess what comes next?
+  motivationLine3:
+    ja: 予想はできない。同じ数が続けて出ることもあるよ。
+    en: You can't predict it. The same number can come up twice in a row, too.
+  featureLine0:
+    ja: 案内板の絵も行き先に合わせたいな。
+    en: I want the sign's picture to match the place.
+  featureLine1:
+    ja: スプライトは絵を何枚も持てる。その一枚一枚がコスチュームだよ。番号でも選べるんだ。
+    en: A sprite can have several pictures. Each one is a costume. You can choose it by number, too.
+    figure:
+      alt:
+        ja: 乱数を変数に一度だけ入れ、同じ番号で絵とセリフを選ぶ
+        en: Putting a random number in a variable once, and choosing the picture and the words by the same number
+      caption:
+        ja: 選んだ番号を一度だけ残す
+        en: Pick a number once and keep it
+  featureLine2:
+    ja: じゃあ、絵でも乱数、セリフでも乱数を使えばいい？
+    en:
+    - 'So do I use a '
+    - span:
+        style: keyword
+        text: random number
+    - ' for the picture and another random number for the words?'
+  featureLine3:
+    ja: 別々に選ぶと、駅の絵で公園と言うかもしれない。選んだ乱数は一度だけ変数に入れて、両方で使おう。
+    en:
+    - 'If you pick them separately, it might say park with the station picture. Put the '
+    - span:
+        style: keyword
+        text: random number
+    - ' in a variable once, and use it for both.'
+  practiceLine0:
+    ja: 10回押したけど、図書館が一度も出ない。作り方が間違ってる？
+    en: I clicked 10 times, but the library never came up. Did I build it wrong?
+  practiceLine1:
+    ja: まだ分からないね。たまたま出ないこともある。まず乱数を外して、1、2、3を順に入れてみよう。
+    en:
+    - 'We can''t tell yet. It may just be chance. Take out the '
+    - span:
+        style: keyword
+        text: random number
+    - ' first and put in 1, 2 and 3 in turn.'
+  practiceLine2:
+    ja: 3を入れたら図書館の絵とセリフが出た！ 作りは合ってたんだ。
+    en: With 3, the library picture and words came up! So I built it right.
+  practiceLine3:
+    ja: 一つずつ確かめてから乱数に戻す。これなら、運に頼らずに全部を試せるね。
+    en:
+    - 'Check them one by one, then put the '
+    - span:
+        style: keyword
+        text: random number
+    - ' back. That way you can test everything without relying on luck.'
+  guide1Ask:
+    ja: 案内板のコードだよ。「実習スタートを送る」の後で、「このスプライトが押されたとき」を何度かクリックしよう。番号はここで決まるよ。上の「変数」を押して「行き先番号」を見てね。
+    en: This is the sign's code. After "broadcast Start practice", click "when this sprite clicked" a few times. The number is picked here. Press "Variables" at the top and look at "place number".
+  guide1Result:
+    ja: 押すたびに変わった！ 番号が2なら、絵もセリフも公園だ。
+    en: It changed as I clicked! When the number is 2, the picture and the words are both the park.
+    figure:
+      alt:
+        ja: 行き先番号が3で図書館の絵とセリフ、行き先番号が1で駅の絵とセリフになっている。
+        en: With place number 3, the picture and the words are the library. With place number 1, they're the station.
+      caption:
+        ja: 番号・絵・セリフがそろう
+        en: The number, the picture and the words match
+  guide2Ask:
+    ja: 全部の絵を確かめるには、運に任せないこと。乱数を外して、ここに2と書いてみよう。
+    en: To check every picture, don't leave it to luck. Take out the random number and write 2 here.
+  guide2Result:
+    ja: 何度押しても公園。1、2、3と書き換えれば、全部を順番に確かめられるね。
+    en: It's the park every time I click. If I change it to 1, 2 and 3, I can check them all in turn.
+    figure:
+      alt:
+        ja: 「行き先番号を2にする」に変わったブロックと、公園の絵で「公園へ行こう」と話す案内板。
+        en: The block now says "set place number to 2", and the sign has the park picture and is saying "Let's go to the park".
+      caption:
+        ja: 確かめるために番号を固定した後
+        en: After fixing the number for a check
+  guide3Ask:
+    ja: 間違えやすいのは絵のほう。変数の代わりに、ここへも乱数を入れると、どうなると思う？
+    en: The easy mistake is with the picture. What happens if you put a random number here too, instead of the variable?
+  guide3Result:
+    ja: 番号は1で「駅へ行こう」なのに、絵は図書館。乱数を二回使うと、別々の数になるんだ。
+    en: The number is 1 and it says "Let's go to the station", but the picture is the library. Two random numbers are two different numbers.
+    figure:
+      alt:
+        ja: 「行き先番号を1から3までの乱数にする」と「コスチュームを1から3までの乱数にする」が赤い枠。番号は1で「駅へ行こう」と話しているが、絵は図書館。
+        en: '"set place number to pick random 1 to 3" and "switch costume to pick random 1 to 3" have red frames. The number is 1 and it''s saying "Let''s go to the station", but the picture is the library.'
+      caption:
+        ja: 乱数を二回使った場合
+        en: Using a random number twice
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 乱数に戻したら、駅、駅、図書館。絵とセリフはいつも合っているよ。
+    en:
+    - 'With the '
+    - span:
+        style: keyword
+        text: random number
+    - ' back, I got station, station, library. The picture and the words always match.'
+  moreLine1:
+    ja: 毎回結果が変わる作品では、出た値と、値に合った動きかを分けて確かめよう。
+    en: When the result changes every time, check the number that came up and whether the action fits it separately.
+  moreLine2:
+    ja: 1から4までにしたら、4のときは何も言わなかった。
+    en: I made it 1 to 4, and with 4 it said nothing.
+  moreLine3:
+    ja: 範囲と用意した行き先の数がずれたんだね。増やすときは、絵、セリフ、範囲をそろえよう。
+    en: The range doesn't match the number of places you made. When you add one, change the picture, the words and the range together.

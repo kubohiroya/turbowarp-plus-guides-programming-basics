@@ -1,0 +1,27 @@
+strings:
+- ja: 条件が真か偽か
+  en: Is the condition true or false?
+- ja: x座標が0より大きい時だけ東側
+  en: It's the east side only when the x position is greater than 0
+- ja: 開始作品のクリック用スクリプトを作る。制御から「もし…なら、でなければ」を置く。
+  en: Make a click script in the starter project. Put in "if … then, else" from Control.
+- ja: 演算の六角形「… > …」に動きの丸い「x座標」を入れ、右側に0を入力する。
+  en: Put the round "x position" from Motion in the six-sided "… > …" from Operators, and type 0 on the right.
+- ja: 真側に「東側です」、偽側に「中央・西側です」を1秒言う。旗で初期化後、座標欄でx=-50、0、50を設定する。各回クリックして確認する。
+  en: Say "East side" on the true side and "Center or west side" on the false side, 1 second each. After the flag, set x = -50, 0 and 50 in the coordinates box. Click and check each time.
+- ja: 比較を『<』に変え、発話を条件に合う文へ変更して3条件をやり直す。
+  en: Change the comparison to "<", change the messages to fit, and test the three cases again.
+- ja: 真、東側です
+  en: True, "East side"
+- ja: 偽、中央・西側です
+  en: False, "Center or west side"
+- ja: 丸い値ブロックは比較の入力欄、六角形の結果は制御の条件欄。中央は厳密に0を入力する。
+  en: Round value blocks go in the boxes of the comparison. The six-sided result goes in the slot of the control block. For the center, type exactly 0.
+- ja: y座標でも上側・下側の案内を作り、0も確認する。
+  en: Make messages for the upper and lower side with the y coordinate too, and check 0.
+- ja: 値を返すブロックと条件を返すブロックを区別できる。
+  en: I can tell a block that returns a value from one that returns true or false.
+- ja: 真・偽・境界を予想して試せる。
+  en: I can predict and test true, false and the boundary.
+- ja: 比較を変えた場合にどちらの分岐が動くか説明できる。
+  en: I can explain which branch runs when the comparison changes.

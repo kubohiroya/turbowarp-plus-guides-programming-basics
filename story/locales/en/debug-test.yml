@@ -1,0 +1,109 @@
+strings:
+- ja: 予想と違う動きを調べる
+  en: Debug and test
+- ja: 案内回数が再開始で0にならない不具合を直す。
+  en: Fix the bug that keeps guide count from going back to 0 on a restart.
+- ja: デバッグ
+  en: debugging
+- ja: 不具合を再現し、原因を調べ、修正して再確認すること。
+  en: Reproduce a bug, find its cause, fix it and check again.
+- ja: 通常の1回、境界の0回、複数回、再開始の全てを修正後に試す。
+  en: 'After the fix, test them all: 1 click, the boundary of 0 clicks, several clicks and a restart.'
+- ja: 何回操作してから再開始すれば不具合が見つかる？
+  en: How many clicks before the restart will show the bug?
+- ja: 原因の推定と最小修正、通常・境界・再開始の比較を記録する。
+  en: Write down the likely cause and the smallest fix, and compare the usual case, the boundary and a restart.
+- ja: 06–08：予想・条件と値の確認
+  en: '06–08: predicting, and checking conditions and values'
+- ja: 案内回数
+  en: guide count
+lines:
+  motivationLine0:
+    ja: 旗を押したのに回数が2のまま。困ったな。
+    en: I pressed the flag, but the count is still 2. What now?
+  motivationLine1:
+    ja: すぐにコードを変えず、どんな順序なら同じ現象が起こるか調べよう。
+    en: Don't change the code yet. Find out which steps make the same thing happen.
+  motivationLine2:
+    ja: 旗、クリック2回、旗。もう一度同じ結果だ。
+    en: Flag, 2 clicks, flag. The same result again.
+  motivationLine3:
+    ja: その手順と期待した値、実際の値を記録しよう。
+    en: Write down those steps, the value you expected and the value you got.
+  featureLine0:
+    ja: 回数はクリックで増えている。でも次の旗で戻らない。
+    en: The count grows with the clicks. But the next flag doesn't reset it.
+  featureLine1:
+    ja: クリック側と旗側、どこから調べると原因に近づけるだろう？
+    en: 'The click script or the flag script: which one brings you closer to the cause?'
+    figure:
+      alt:
+        ja: 旗で初期化されない不具合を再現・推定・再テスト
+        en: Reproducing the bug where the flag doesn't reset the count, finding the cause and testing again
+      caption:
+        ja: 予想と実際を比較して修正
+        en: Compare, then fix
+  featureLine2:
+    ja: 旗で位置は戻るけれど、回数は変わらない。
+    en: The flag puts the position back, but the count doesn't change.
+  featureLine3:
+    ja: いい観察だ。変数表示とコードを照らし合わせ、必要な箇所だけ変えよう。
+    en: You looked well. Compare the variable display with the code, and change only the place that needs it.
+  practiceLine0:
+    ja: 旗側のコードに何が足りないのか分かった気がする。
+    en: I think I know what's missing in the flag script.
+  practiceLine1:
+    ja: ヒントを必要な時だけ開いて、自分で修正してみよう。
+    en: Open the hint only if you need it, and try to fix it yourself.
+  practiceLine2:
+    ja: 修正後、同じ再現手順で回数が0になることを確かめたよ。
+    en: After the fix, I checked with the same steps that the count goes to 0.
+  practiceLine3:
+    ja: それで終わりにせず、0回や1回、複数回操作でも以前の正常な動きが壊れていないか確かめよう。
+    en: Don't stop there. Check 0, 1 and several clicks too, to see that what worked before still works.
+  guide1Ask:
+    ja: 不具合をわざと再現しよう。「案内回数を0にする」を外へ出し、クリックのかたまりを2回、「実習スタートを送る」を1回動かしてね。上の「変数」を押して「案内回数」を見てね。
+    en: Let's make the bug on purpose. Pull "set guide count to 0" out, run the click script 2 times and "broadcast Start practice" once. Press "Variables" at the top and look at "guide count".
+  guide1Result:
+    ja: 始め直したのに、2のまま。これが「初期化されない」不具合だね。
+    en: 'I started again, but it''s still 2. This is the bug: the count isn''t reset.'
+    figure:
+      alt:
+        ja: 「案内回数を0にする」がない開始時のスクリプトと、案内回数が2のまま残ったステージ。
+        en: The start script without "set guide count to 0", and the stage where guide count is still 2.
+      caption:
+        ja: 初期化がないとき
+        en: Without the reset
+  guide2Ask:
+    ja: 外したブロックを、ここにつなぎ直そう。直したら、必ず同じ手順でもう一度試すよ。
+    en: Now join the block you took off here again. After a fix, always test with the same steps.
+  guide2Result:
+    ja: 2回クリックしてから始め直すと、今度は0に戻った。同じ手順で比べたから、直ったと言えるね。
+    en: I clicked twice and started again, and this time it went back to 0. I used the same steps, so I can say it's fixed.
+    figure:
+      alt:
+        ja: 「案内回数を0にする」が戻ったスクリプトと、案内回数が0になったステージ。
+        en: The script with "set guide count to 0" back in it, and the stage where guide count is 0.
+      caption:
+        ja: 初期化を戻したとき
+        en: With the reset back in place
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 修正前は2、修正後は0。違いを記録したよ。
+    en: Before the fix it was 2, and after it 0. I wrote down the difference.
+  moreLine1:
+    ja: 再現、原因の推定、最小修正、再テストという手順がデバッグだ。
+    en:
+    - 'Reproduce, find the likely cause, make the smallest fix, test again. That''s '
+    - span:
+        style: keyword
+        text: debugging
+    - .
+  moreLine2:
+    ja: 次の自作作品でも、予想と違う時にはこの順に試すね。
+    en: In my own project, I'll also go in this order when something is different from what I expected.
+  moreLine3:
+    ja: うまく動く時も、どう確認したかを残すと後で役立つよ。
+    en: When it works, also write down how you checked. It will help you later.

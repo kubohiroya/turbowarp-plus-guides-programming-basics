@@ -1,0 +1,10 @@
+# 講座の題名と概要、手書きのページの名前。英語のページは pages/ に置きます。
+title:
+  ja: プラとモコのScratch／TurboWarp Plusプログラミング入門
+  en: Scratch / TurboWarp Plus Programming Basics with Pura and Moko
+summary:
+  ja: 標準Scratchブロックで小さな作品を自分で組み立て、試して改善する全19単元。アカウント不要。
+  en: 'Build small projects yourself with standard Scratch blocks, then test and improve them: 19 units, no account needed.'
+strings:
+- ja: 次に学ぶ講座
+  en: Courses to take next

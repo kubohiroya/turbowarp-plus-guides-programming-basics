@@ -1,0 +1,31 @@
+strings:
+- ja: 位置と向き
+  en: Position and direction
+- ja: x・yの座標と右・上の方向を比較
+  en: Comparing the x and y coordinates with the directions right and up
+- ja: 開始SB3を開き、旗から30歩動くことを2回確かめる。コード領域のスプライトを選ぶ。
+  en: Open the starter SB3 and check twice that the flag moves the robot 30 steps. Choose the sprite in the code area.
+- ja: 動きの「x座標を…、y座標を…にする」（x=-120、y=0）、「90度に向ける」を既存の30歩の前につなぐ。
+  en: 'Join "go to x: … y: …" from Motion (x = -120, y = 0) and "point in direction 90" in front of the 30 steps.'
+- ja: 旗を押して座標欄を読む。ステージ上で移動させたり、座標欄に別の値を入れたりしてから旗を押す。
+  en: Press the flag and read the coordinates. Move the sprite on the stage or type other values in the coordinates boxes, then press the flag.
+- ja: 開始位置(100,60)・向き0度の組へ変更し、旗の後の座標を予想して比較する。
+  en: Change to the start (100,60) and direction 0. Predict the coordinates after the flag, then compare.
+- ja: (-120,0)、右、30歩
+  en: (-120,0), right, 30 steps
+- ja: 別の位置へ動かして再開始
+  en: Move it elsewhere and restart
+- ja: 再び(-90,0)
+  en: (-90,0) again
+- ja: (100,60)、上、30歩
+  en: (100,60), up, 30 steps
+- ja: 図のx・y軸を指でたどる。方向を変更する欄と座標欄の違いに注目する。
+  en: Follow the x and y axes in the figure with your finger. Notice that the box for the direction and the boxes for the coordinates are different.
+- ja: 出発点を(-60,-40)、向きを-90度にする。30歩後の座標を説明する。
+  en: Set the start to (-60,-40) and the direction to -90. Explain the coordinates after 30 steps.
+- ja: 位置と向きを別々に設定できる。
+  en: I can set the position and the direction separately.
+- ja: 2種類の出発点と向きで到着位置を予想し確認できる。
+  en: I can predict and check where the robot arrives for two different starts and directions.
+- ja: 旗で同じ出発条件に戻す理由を説明できる。
+  en: I can explain why the flag goes back to the same starting conditions.

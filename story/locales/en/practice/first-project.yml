@@ -1,0 +1,35 @@
+strings:
+- ja: 同じ命令、違う順番
+  en: Same commands, different order
+- ja: 旗から始まる2つの命令の順を入れ替える
+  en: Swapping the order of two commands that start from the flag
+- ja: 新規作品を開く。スプライト一覧でネコなど1体を選択し、コードのタブを開く。案内ロボットを使いたい場合は開始SB3を選んでもよい（コードは空）。
+  en: Open a new project. Choose one sprite in the sprite list, such as the cat, and open the Code tab. If you want to use the guide robot, you can choose the starter SB3 instead (it has no code).
+- ja: イベント（黄色）から「緑の旗が押されたとき」をコード領域へドラッグ。見た目（紫）から「こんにちは と2秒言う」、動き（青）から「10歩動かす」を順につなぎ、数値欄を30にする。
+  en: Drag "when green flag clicked" from Events (yellow) to the code area. Join "say Hello for 2 seconds" from Looks (purple) and "move 10 steps" from Motion (blue) in this order, and change the number to 30.
+- ja: 旗を押し、発話が消えてから進むことを観察する。停止して、同じ位置にスプライトを戻し、下の2命令を外して逆順につなぐ。
+  en: Press the flag and see that it moves after the words disappear. Stop, put the sprite back in the same place, take off the two commands and join them in reverse order.
+- ja: ファイルメニューからコンピューターへ保存。保存したSB3を開き直して旗で再現する。
+  en: Save to your computer from the File menu. Open the saved SB3 again and repeat the result with the flag.
+- ja: 旗→発話→移動
+  en: Flag → talk → move
+- ja: 約2秒話し、その後30歩進む
+  en: It talks for about 2 seconds, then moves 30 steps
+- ja: 順番を逆にする
+  en: Reverse the order
+- ja: 30歩進んでから約2秒話す
+  en: It moves 30 steps, then talks for about 2 seconds
+- ja: SB3を開き直す
+  en: Open the SB3 again
+- ja: 保存した順番で動く
+  en: It runs in the order you saved
+- ja: イベントの帽子を一番上に置き、ブロックの出っ張りとくぼみが合うまで近づける。旗の前後で変わったことを順に言葉にする。
+  en: Put the event hat at the top and bring the blocks close until the bump and the notch fit. Say in order what changed after you pressed the flag.
+- ja: 発話を自分の案内文に、歩数を15などに変え、先に動く版と先に話す版を説明する。
+  en: Change the words to your own message and the steps to another number, such as 15. Explain the version that moves first and the one that talks first.
+- ja: 旗から2命令がつながったスクリプトを自分で組める。
+  en: I can build a script with two commands joined to the flag.
+- ja: 同じ命令でも順序によって結果が違うことを観察して説明できる。
+  en: I can see and explain that the same commands give different results in a different order.
+- ja: 保存したSB3を自分で読み込み、再実行できる。
+  en: I can open my saved SB3 and run it again.

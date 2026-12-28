@@ -1,0 +1,27 @@
+strings:
+- ja: 答えを順に比べる
+  en: Compare the answer in order
+- ja: 質問の答えを駅、公園と順に比べ、どちらでもなければ入力のしかたを伝える
+  en: Comparing the answer with station, then park, and explaining how to type it if it's neither
+- ja: 開始作品のロボットに、クリックしたときのスクリプトを作る。「調べる」の「…と聞いて待つ」をつなぎ、質問を「駅と公園、どちらへ行く？」にする。
+  en: 'Make a click script for the robot in the starter project. Join "ask … and wait" from Sensing and set the question to "Station or park: which one?".'
+- ja: その下に「もし…なら、でなければ」を置く。条件に「答え ＝ 駅」を入れ、真なら「駅は右です」と2秒言う。
+  en: Put "if … then, else" below it. Use "answer = station" as the condition, and say "The station is on the right" for 2 seconds if it's true.
+- ja: 「でなければ」の中にもう一つ「もし…なら、でなければ」を入れる。「答え ＝ 公園」なら「公園は左です」、どちらでもなければ「駅か公園と入力してね」と2秒言う。
+  en: Put one more "if … then, else" inside "else". Say "The park is on the left" if "answer = park", and "Please type station or park" if it's neither, 2 seconds each.
+- ja: クリックするたびに、駅、公園、空欄、「えき」を1つずつ入れて、予想と比べる。
+  en: Click and type station, park, nothing and "the station", one each time. Compare with what you predicted.
+- ja: 空欄のまま決定
+  en: Confirm with nothing typed
+- ja: えき
+  en: the station
+- ja: 「答え」は「調べる」、「＝」は「演算」にある。比べる言葉の前後に空白が入っていないか確かめる。
+  en: '"answer" is in Sensing and "=" is in Operators. Check that there are no spaces before or after the word you compare with.'
+- ja: 答えが「駅」か「えき」のどちらでも同じ案内になるようにする。またはクイズを1問作り、正解と不正解で反応を変える。
+  en: Give the same message for "station" and for "the station". Or make one quiz question and react differently to a right and a wrong answer.
+- ja: 質問、答え、比較のつながりを説明できる。
+  en: I can explain how the question, the answer and the comparison are connected.
+- ja: 想定した答えごとに案内を変えられる。
+  en: I can change the message for each answer that I expect.
+- ja: 空欄や表記の違いを試し、使う人に伝わる案内を付けられる。
+  en: I can try an empty answer and other spellings, and add a message that helps people.

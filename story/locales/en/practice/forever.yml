@@ -1,0 +1,33 @@
+strings:
+- ja: 回数指定とずっと
+  en: A set count and forever
+- ja: 指定回数の後で終わるのか、停止まで続くのか
+  en: Whether it ends after a set count or goes on until it's stopped
+- ja: 開始SB3を旗で実行し、駅と公園を各1秒言って終わることを確認。
+  en: Run the starter SB3 with the flag. Check that it says the station and the park for 1 second each and ends.
+- ja: 制御の「ずっと」を旗の下に置き、2つの時間付き発話を内側につなぐ。3周以上続くことを観察する。
+  en: Put "forever" from Control below the flag and join the two timed say blocks inside it. See that it goes on for 3 rounds or more.
+- ja: 止めるボタンを押してから再度旗を押す。各発話の秒数を2にして表示時間を比較する。
+  en: Press the stop button, then press the flag again. Change both messages to 2 seconds and compare the display time.
+- ja: 開始作品
+  en: Starter project
+- ja: 2つの発話で終わる
+  en: Ends after two messages
+- ja: ずっと版
+  en: The forever version
+- ja: 3周目も表示する
+  en: Still shows them in the 3rd round
+- ja: 停止→旗
+  en: Stop → flag
+- ja: 停止後は切り替わらず、旗で最初から
+  en: No switching after the stop. The flag starts from the beginning
+- ja: ずっとの下には後続命令をつなげない形になっている。発話は必ず内側に置く。
+  en: The shape of forever lets nothing join below it. Always put the messages inside.
+- ja: クリックしたとき別のスプライトが一度あいさつする処理を加える。案内の継続と入力イベントを区別する。
+  en: Add a script that makes another sprite say hello once when it's clicked. Tell the messages that keep going from the input event.
+- ja: 指定回数とずっとの違いを実行して説明できる。
+  en: I can run a set count and forever, and explain the difference.
+- ja: 表示時間を変えて結果を比較できる。
+  en: I can change the display time and compare the results.
+- ja: 停止と再開始を確認できる。
+  en: I can check stopping and restarting.

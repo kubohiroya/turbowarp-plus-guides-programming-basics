@@ -1,0 +1,35 @@
+strings:
+- ja: 送る側と受け取る側
+  en: Sender and receiver
+- ja: 同じ名前のメッセージを選んで処理を分担
+  en: Sharing the work by choosing a message with the same name
+- ja: 開始作品にはロボットと案内板の2体がある。スプライト一覧でロボットを選ぶ。クリック帽子にイベントの『メッセージを送る』を接続し、新規メッセージ『案内』を作る。
+  en: The starter project has two sprites, the robot and the sign. Choose the robot in the sprite list. Join "broadcast" from Events to a click hat and make a new message "guide".
+- ja: 案内板を選択し『案内を受け取ったとき』→『駅は右です と2秒言う』を組む。旗後にロボットを押す。
+  en: Choose the sign and build "when I receive guide" → "say The station is on the right for 2 seconds". Press the flag, then click the robot.
+- ja: 送信側で別の新規メッセージ『公園』を作って選ぶ（既存名の一括変更はしない）。受信側は『案内』のままで再実行する。
+  en: On the sending side, make another new message "park" and choose it (don't rename the old one). Keep "guide" on the receiving side and run it again.
+- ja: 案内板でも『公園』を選択、発話を公園案内に変更して実行する。
+  en: Choose "park" on the sign too, change its words to a message about the park, and run it.
+- ja: 送信=案内、受信=案内
+  en: Send = guide, receive = guide
+- ja: 案内板が発話
+  en: The sign talks
+- ja: 送信=公園、受信=案内
+  en: Send = park, receive = guide
+- ja: 新しい発話は起きない
+  en: No new message
+- ja: 送信=公園、受信=公園
+  en: Send = park, receive = park
+- ja: 案内板が再び発話
+  en: The sign talks again
+- ja: コード領域で選択中のスプライト名を確認。直前の発話が消えてから次のテストを行う。
+  en: Check the name of the sprite you've chosen in the code area. Wait until the last words disappear before the next test.
+- ja: 受信側をもう1体用意し、同じ合図で別の反応を起こす。
+  en: Add one more receiver and make it react to the same signal in another way.
+- ja: 異なるスプライトに送信・受信処理を組める。
+  en: I can build the sending and the receiving script in different sprites.
+- ja: 一致・不一致を意図的に作り効果を説明できる。
+  en: I can make the names match or differ on purpose and explain the effect.
+- ja: スプライトごとの役割を説明できる。
+  en: I can explain the job of each sprite.

@@ -1,0 +1,35 @@
+strings:
+- ja: 少し進んで案内
+  en: step and guide
+- ja: こちらです
+  en: This way
+- ja: 引数：入力による動作の違い
+  en: 'Arguments: input changes the move'
+- ja: 20、50、0、負の距離を同じ定義で使う
+  en: Using 20, 50, 0 and a negative distance with the same definition
+- ja: 開始作品の定義と呼び出しを確認。新しいブロック『進む』を作成し、「引数を追加（数値または文字列）」を選び名前を距離とする。
+  en: Look at the definition and the calls in the starter project. Make a new block "move forward", choose "Add an input (number or text)" and name it distance.
+- ja: 作った定義の入力を動きの歩数欄へドラッグし、定義の下には移動だけを置く。
+  en: Drag the input from the new definition into the steps box in Motion. Put only the move under the definition.
+- ja: 旗で位置(-120,0)と向き90度を設定後『進む 20』。クリックでは『進む 50』。余分な旧呼び出しは外す。
+  en: Under the flag, set the position (-120,0) and the direction 90, then "move forward 20". Under the click, "move forward 50". Take off the old calls.
+- ja: 旗の呼び出しを0、-20に順に変え、毎回旗から試す。次にクリックの呼び出しを変更し、同じ定義のまま別の距離を試す。
+  en: Change the call under the flag to 0 and then to -20, and start from the flag each time. Then change the call under the click, and try other distances with the same definition.
+- ja: 旗20、クリック50
+  en: Flag 20, click 50
+- ja: x=-100、-50
+  en: x = -100, -50
+- ja: 旗の入力0
+  en: 0 in the flag call
+- ja: 旗の入力-20
+  en: -20 in the flag call
+- ja: 距離の丸い入力は定義からドラッグする。呼び出す側には実際に渡す数値を入れる。
+  en: Drag the round distance input from the definition. In the call, type the number that you really want to give.
+- ja: 統合課題③：旗で案内回数を0にし、クリックで1増やして『進む 20』、右キーで『進む 50』を呼ぶ。余裕があれば3回未満の条件を加える。
+  en: 'Combined task 3: the flag sets guide count to 0, a click adds 1 and calls "move forward 20", and the right key calls "move forward 50". If you have time, add the condition of fewer than 3 guides.'
+- ja: 引数を持つ定義と2種類の呼び出しを組める。
+  en: I can build a definition with an argument and two different calls.
+- ja: 0・負の値を含め、入力による動作の違いを予測できる。
+  en: I can predict how the input changes the movement, including 0 and negative values.
+- ja: 引数と変数、命令と値を返すブロックを区別できる。
+  en: I can tell arguments from variables, and commands from blocks that return a value.

@@ -1,0 +1,131 @@
+strings:
+- ja: 動き続ける処理と停止
+  en: Keep running and stop
+- ja: 案内表示を交互に更新し、停止と再開始を確かめる。
+  en: Switch between two messages again and again, and check stopping and restarting.
+- ja: ずっと
+  en: forever
+- ja: 停止されるまで同じ処理を繰り返す制御ブロック。
+  en: A control block that repeats the same commands until it is stopped.
+- ja: 1秒を2秒に変え、赤い停止ボタンを押し、もう一度旗で再開する。
+  en: Change 1 second to 2 seconds, press the red stop button, and start again with the flag.
+- ja: 回数を指定しなければ、いつ案内が終わる？
+  en: If you don't give a count, when do the messages end?
+- ja: 指定回数とずっとを区別し、表示時間・停止・再開始を確認する。
+  en: Tell a set count from forever, and check the display time, stopping and restarting.
+- ja: 03–04：イベント・固定回数の繰り返し
+  en: '03–04: events and repeating a set number of times'
+- ja: 駅はこちら
+  en: Station this way
+- ja: 公園はこちら
+  en: Park this way
+lines:
+  motivationLine0:
+    ja: 駅と公園の案内を繰り返したいけど、何回にするか分からない。
+    en: I want to repeat the station and park messages, but I don't know how many times.
+  motivationLine1:
+    ja: 回数ではなく、止められるまで続ける『ずっと』があるよ。
+    en:
+    - 'There''s '
+    - span:
+        style: keyword
+        text: forever
+    - . It has no count and goes on until it's stopped.
+  motivationLine2:
+    ja: ずっとならいつか終わる？
+    en:
+    - 'Does '
+    - span:
+        style: keyword
+        text: forever
+    - ' end some day?'
+  motivationLine3:
+    ja: 自分から回数で終わらない。停止操作で止めることができる。
+    en: It never ends by a count. You can stop it with the stop button.
+  featureLine0:
+    ja: 『駅はこちら』と『公園はこちら』を入れればいいの？
+    en: Do I put in "Station this way" and "Park this way"?
+  featureLine1:
+    ja: 時間付き発話を入れて、読む時間を確保しよう。
+    en: Use the say blocks with a time, so that people can read them.
+    figure:
+      alt:
+        ja: 指定回数の後で終わるのか、停止まで続くのか
+        en: Whether it ends after a set count or goes on until it's stopped
+      caption:
+        ja: 回数指定とずっと
+        en: A set count and forever
+  featureLine2:
+    ja: 時間なしならどうなる？
+    en: What if there's no time?
+  featureLine3:
+    ja: 続けて更新されるので、表示の区別が難しくなる。待つ時間は見る人のためにも大事だ。
+    en: They change one after another, so it's hard to tell them apart. Waiting matters for the people who read, too.
+  practiceLine0:
+    ja: 二つの発話をずっとの内側に入れたよ。
+    en:
+    - 'I put both messages inside '
+    - span:
+        style: keyword
+        text: forever
+    - .
+  practiceLine1:
+    ja: 旗で開始し、数回の切り替えを見てから赤い停止ボタンで止めよう。
+    en: Start with the flag, watch it switch a few times, and stop it with the red button.
+  practiceLine2:
+    ja: 旗をもう一度押したら最初から始まった。
+    en: I pressed the flag again, and it began from the start.
+  practiceLine3:
+    ja: ずっとが終わったのではなく、実行を止めて再び開始したんだ。
+    en:
+    - 'The '
+    - span:
+        style: keyword
+        text: forever
+    - ' didn''t end. You stopped the project and started it again.'
+  guide1Ask:
+    ja: 「実習スタートを送る」をクリックして、しばらく見ていよう。止めるときは、動いている「ずっと」をクリックするよ。
+    en: Click "broadcast Start practice" and watch for a while. To stop it, click the running "forever".
+  guide1Result:
+    ja: 駅、公園、駅、公園……。止めるまで、ずっと続くね。
+    en: Station, park, station, park... It goes on until I stop it.
+    figure:
+      alt:
+        ja: 上の場面は「駅はこちら」、下の場面は「公園はこちら」と話すロボット。
+        en: The robot says "Station this way" in the upper scene and "Park this way" in the lower scene.
+      caption:
+        ja: ずっとの中を順に繰り返す
+        en: Repeating what's inside forever
+  guide2Ask:
+    ja: では、この「公園はこちら」を「ずっと」の外へ出して、下につないでみて。
+    en: Now take this "Park this way" out of the "forever" and try to join it below.
+  guide2Result:
+    ja: あれ、下にはつながらない。「ずっと」は終わらないから、次の命令がないんだね。
+    en: Oh, it won't join below. "forever" never ends, so there's no next command.
+    figure:
+      alt:
+        ja: 「ずっと」の中には「駅はこちらと1秒言う」だけが残り、「公園はこちらと1秒言う」は離れて置かれている。ずっとの下側には次をつなぐ出っぱりがない。
+        en: Only "say Station this way for 1 seconds" is left inside "forever", and "say Park this way for 1 seconds" is lying apart. The bottom of forever has no bump for a next block.
+      caption:
+        ja: 「ずっと」の下にはつながらない
+        en: Nothing joins below "forever"
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 2秒に変えると切り替わる回数が少なくなった。
+    en: With 2 seconds, it switches less often.
+  moreLine1:
+    ja: 指定回数の場合は回数で終わる、ずっとの場合は停止するまで続く。
+    en:
+    - 'A set count ends by the count. A '
+    - span:
+        style: keyword
+        text: forever
+    - ' goes on until it''s stopped.'
+  moreLine2:
+    ja: じゃあ操作を受けるスクリプトは別のままなんだね。
+    en: So the scripts that take my input stay separate.
+  moreLine3:
+    ja: 旗からの継続動作と別のイベントが独立していることも試してみよう。
+    en: 'Try that too: what the flag keeps running and other events don''t depend on each other.'

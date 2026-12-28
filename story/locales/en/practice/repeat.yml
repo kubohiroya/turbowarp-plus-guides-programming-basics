@@ -1,0 +1,35 @@
+strings:
+- ja: 4回の繰り返し
+  en: Repeating 4 times
+- ja: 20歩と0.3秒待つを4回。動作と到着点を比較
+  en: Move 20 steps and wait 0.3 seconds, 4 times. Comparing the action and where it arrives
+- ja: 開始SB3の4組の移動・待機を実行。最終xと待つ回数を記録する。
+  en: Run the 4 pairs of move and wait in the starter SB3. Write down the last x and the number of waits.
+- ja: 最初の「20歩動かす」「0.3秒待つ」を残し、重複3組を外す。制御の「4回繰り返す」を入れ、残した2命令を内側につなぐ。初期位置と向きを外側に残す。
+  en: Keep the first "move 20 steps" and "wait 0.3 seconds" and take off the other 3 pairs. Add "repeat 4" from Control and put the two commands inside it. Keep the start position and direction outside.
+- ja: 旗を押し、同じ最終位置と4回の動きを確認。回数を2、6と変え、毎回旗で同じ出発点にする。
+  en: Press the flag and check for the same final position and 4 moves. Change the count to 2 and 6, and use the flag to begin from the same start each time.
+- ja: 演算の掛け算ブロックで20×4を計算欄に入れた1回の移動と比較し、途中の待ち方が異なることを説明する。
+  en: Compare with one move whose steps box holds the multiply block 20 × 4. Explain that the waiting on the way is different.
+- ja: 20歩×4回
+  en: 20 steps × 4
+- ja: x=-40、4回待つ
+  en: x = -40, waits 4 times
+- ja: 20歩×2回
+  en: 20 steps × 2
+- ja: x=-80、2回待つ
+  en: x = -80, waits 2 times
+- ja: 4回分を一度に動く
+  en: All 4 moves at once
+- ja: x=-40、途中の待ちがない
+  en: x = -40, no waiting on the way
+- ja: 初期位置と向きは繰り返しの外。繰り返す処理だけが内側。
+  en: The start position and direction go outside the repeat. Only what you repeat goes inside.
+- ja: 統合課題①：キー入力で20歩ずつ3回進み、旗で初期位置に戻す。03の別スクリプトと04の繰り返しの組み合わせを自分で作る。
+  en: 'Combined task 1: a key moves the robot 20 steps, 3 times, and the flag goes back to the start. Combine the separate scripts of 03 with the repeat of 04 by yourself.'
+- ja: 展開した命令と繰り返しで同じ到着位置になることを確認できる。
+  en: I can check that the long version and the repeat arrive at the same place.
+- ja: 内側と外側の命令の違いを説明できる。
+  en: I can explain the difference between commands inside and outside.
+- ja: キーと繰り返しを組み合わせた小作品を作れる。
+  en: I can make a small project that combines a key and a repeat.

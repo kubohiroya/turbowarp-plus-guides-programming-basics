@@ -1,0 +1,149 @@
+strings:
+- ja: 質問して答えを使う
+  en: Ask and use an answer
+- ja: 行き先を尋ね、入力された答えに合わせて案内を変える。
+  en: Ask where to go, and change the message to fit the answer.
+- ja: 答え
+  en: answer
+- ja: 「聞いて待つ」で入力された文字を持つブロック。次に入力すると新しい値に変わる。
+  en: A block that holds the text typed for "ask and wait". The next input replaces it with a new value.
+- ja: 「公園」の分岐と、どちらでもない場合の案内を加える。空欄や「えき」も試す。
+  en: Add the branch for "park" and a message for neither one. Try an empty answer and "the station" too.
+- ja: 「駅」でも「公園」でもない答えを入れると、ロボットは何と言う？
+  en: If you type something that is neither "station" nor "park", what does the robot say?
+- ja: 答えごとの案内と、想定外の答えへの案内を試し、比べ方の限界を説明する。
+  en: Try the message for each answer and for unexpected answers, and explain the limits of the comparison.
+- ja: 03、06：クリックのイベント・条件分岐
+  en: '03 and 06: click events and conditions'
+- ja: 駅と公園、どちらへ行く？
+  en: 'Station or park: which one?'
+- ja: 駅
+  en: station
+- ja: 駅は右です
+  en: The station is on the right
+- ja: 公園
+  en: park
+- ja: 公園は左です
+  en: The park is on the left
+- ja: 駅か公園と入力してね
+  en: Please type station or park
+lines:
+  motivationLine0:
+    ja: 行き先が増えたら、行き先の数だけキーを決めないといけないのかな。
+    en: If there are more places to go, do I need a key for each one?
+  motivationLine1:
+    ja: 使う人に文字で答えてもらう方法もあるよ。「調べる」の「聞いて待つ」を使おう。
+    en:
+    - 'People can also type their '
+    - span:
+        style: keyword
+        text: answer
+    - . Use "ask and wait" in Sensing.
+  motivationLine2:
+    ja: 聞いている間、ロボットはどうなるの？
+    en: What does the robot do while it's asking?
+  motivationLine3:
+    ja: そのスクリプトは答えが届くまで待つ。入力して決定すると、続きに進むんだ。
+    en:
+    - 'That script waits for the '
+    - span:
+        style: keyword
+        text: answer
+    - . When you type it and confirm, the script goes on.
+  featureLine0:
+    ja: 入れた文字は、どこに行くの？
+    en: Where does the text I type go?
+  featureLine1:
+    ja: 丸い「答え」に入る。演算の「＝」で、答えと駅が同じか比べよう。
+    en:
+    - It goes into the round "
+    - span:
+        style: keyword
+        text: answer
+    - '". Use "=" from Operators to compare it with station.'
+    figure:
+      alt:
+        ja: 質問の答えを駅、公園と順に比べ、どちらでもなければ入力のしかたを伝える
+        en: Comparing the answer with station, then park, and explaining how to type it if it's neither
+      caption:
+        ja: 答えを順に比べる
+        en: Compare the answer in order
+  featureLine2:
+    ja: 次に別のことを聞いたら、前の答えは残る？
+    en:
+    - 'If I ask something else next, does the old '
+    - span:
+        style: keyword
+        text: answer
+    - ' stay?'
+  featureLine3:
+    ja: 新しい答えに変わるよ。あとでも使いたい答えは、変数に入れて残そう。
+    en:
+    - 'It changes to the new '
+    - span:
+        style: keyword
+        text: answer
+    - . If you need the old one later, keep it in a variable.
+  practiceLine0:
+    ja: 「駅」なら右、「公園」なら左と言えた。空のまま決定したら、何も言わなくなっちゃった。
+    en: It said right for "station" and left for "park". But when I confirmed with nothing typed, it said nothing.
+  practiceLine1:
+    ja: 使う人は、作った人が考えた答えだけを入れるとは限らないね。
+    en:
+    - 'People don''t always type only the '
+    - span:
+        style: keyword
+        text: answers
+    - ' you thought of.'
+  practiceLine2:
+    ja: どちらでもないときの「でなければ」に、入力のしかたを言わせるよ。
+    en: For neither one, I'll make "else" say how to type it.
+  practiceLine3:
+    ja: いいね。「えき」や、後ろに空白が付いた駅も試そう。同じに見えても、別の文字なら一致しない。
+    en: Good. Try "the station", and station with a space after it. They look like the same place, but different text doesn't match.
+  guide1Ask:
+    ja: 「実習スタートを送る」の後で「このスプライトが押されたとき」をクリックし、「ステージ」を開こう。下の入力欄に「駅」と入れて、右のチェックを押すよ。
+    en: After "broadcast Start practice", click "when this sprite clicked" and open "Stage". Type "station" in the box at the bottom and press the check mark on the right.
+  guide1Result:
+    ja: 質問が出て、答えたら「駅は右です」と案内してくれた！
+    en: It asked me, and when I answered, it said "The station is on the right"!
+    figure:
+      alt:
+        ja: 上の場面はロボットの質問と、下の入力欄に入れた「駅」。下の場面は「駅は右です」と話すロボット。
+        en: In the upper scene, the robot's question and "station" typed in the box at the bottom. In the lower scene, the robot is saying "The station is on the right".
+      caption:
+        ja: 質問に「駅」と答える
+        en: Answering "station"
+  guide2Ask:
+    ja: 次は、ひらがなで「えき」と答えてみよう。比べているのは、このブロックだよ。
+    en: Next, answer "the station". This is the block that compares.
+  guide2Result:
+    ja: 読み方は同じでも「駅」とは違う文字。だから最後の「駅か公園と入力してね」になったんだ。
+    en: It means the same place, but the text is different from "station". So it ended up at "Please type station or park".
+    figure:
+      alt:
+        ja: 「答え＝駅」と「答え＝公園」が赤い枠で囲まれ、ロボットは「駅か公園と入力してね」と話している。
+        en: '"answer = station" and "answer = park" have red frames, and the robot is saying "Please type station or park".'
+      caption:
+        ja: 「えき」と答えた場合
+        en: When you answer "the station"
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 「えき」も正解にしたいときは？
+    en: What if I want "the station" to be right too?
+  moreLine1:
+    ja: 「または」で比べる答えを増やせるよ。全部の書き方を並べるより、質問で書き方を伝えるのも一つの手だね。
+    en:
+    - 'You can use "or" to compare with more '
+    - span:
+        style: keyword
+        text: answers
+    - . Instead of listing every spelling, you can also say in the question how to type it.
+  moreLine2:
+    ja: クイズの正解と不正解も、同じ形で作れるね。
+    en: I can make right and wrong answers for a quiz in the same way.
+  moreLine3:
+    ja: そう。名前や住所のような個人の情報は聞かず、作品に必要なことだけを聞こう。
+    en: Yes. Don't ask for personal information such as names and addresses. Ask only what the project needs.

@@ -1,0 +1,39 @@
+strings:
+- ja: クリックで案内
+  en: Click me for a guide
+- ja: 終了
+  en: Finished
+- ja: 試用の前後を記録する
+  en: Before and after the trial
+- ja: 同じ条件で比較し、改善版を別名保存
+  en: Comparing under the same conditions, and saving the improved version under another name
+- ja: 第18単元で保存した自作作品を開く。別の人に説明なしで操作してもらう、または条件を変えて自己テストする。氏名などの個人情報は記録しない。
+  en: Open your own project that you saved in unit 18. Let someone use it without an explanation, or test it yourself under other conditions. Don't write down names or other personal information.
+- ja: 迷った場所・起きたこと・期待した反応を記録。元のSB3は残してコピーを1箇所以上変更する。
+  en: Write down where they got lost, what happened and what they expected. Keep the old SB3 and change one or more places in a copy.
+- ja: 同じ条件で再試用し、通常・境界・再開始もテストする。改善の効果と残った課題を区別して記録する。
+  en: Try it again under the same conditions, and test the usual case, the boundary and a restart too. Write down what got better and what's still a problem separately.
+- ja: 改善版を別名保存し開き直す。目的・操作方法・変えた点・根拠を短く説明し、記録とSB3を手元に残す。
+  en: Save the improved version under another name and open it again. Explain briefly the purpose, the controls, what you changed and why. Keep your notes and the SB3.
+- ja: 改善前の試用
+  en: Trial before the improvement
+- ja: 実際の迷い・問題を記録
+  en: Write down the real problems and where people got lost
+- ja: 改善後に同じ条件
+  en: Same conditions after the improvement
+- ja: 変化を比較。改善しなければその事実も記録
+  en: Compare the change. If it isn't better, write that down too
+- ja: 別名保存して再読込
+  en: Save under another name and open again
+- ja: 再開、通常・境界の動作を確認
+  en: Check a restart, the usual case and the boundary
+- ja: 例：終了しても操作が分からない→終了時のメッセージを追加→同じ試用で迷いが減ったか観察する。自作作品の観察を優先し、例をそのまま写さない。
+  en: 'Example: people don''t know what to do after the end → add a message at the end → see in the same trial whether fewer people get lost. What you see in your own project comes first, so don''t just copy the example.'
+- ja: 残った課題を一つ挙げ、次に調べる単元や専門講座を選んで理由を書く。
+  en: Name one problem that's left. Choose the unit or course to look at next, and write why.
+- ja: 他者試用と自己テストを区別し、改善の根拠を書ける。
+  en: I can tell a trial by someone else from my own test, and write the reasons for the improvement.
+- ja: 改善前後のSB3と比較結果を残し、再テストを行える。
+  en: I can keep the SB3s and the comparison from before and after, and test again.
+- ja: 完成版を再読込して、目的・操作・工夫を説明できる。
+  en: I can open the finished version again and explain the purpose, the controls and my own ideas.

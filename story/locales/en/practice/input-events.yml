@@ -1,0 +1,31 @@
+strings:
+- ja: 入力ごとに別スクリプト
+  en: A script for each input
+- ja: 右・左・クリックが異なる役割のスクリプトを始める
+  en: Right, left and click each start a script with its own job
+- ja: 開始SB3の旗のスクリプトは位置と向きの初期化。残しておく。
+  en: The flag script in the starter SB3 sets the position and direction. Keep it.
+- ja: イベントから「右向き矢印キーが押されたとき」を別の場所に置き、動きの「x座標を30ずつ変える」をつなぐ。左キー用も作り-30にする。
+  en: Put "when right arrow key pressed" from Events in another place and join "change x by 30" from Motion. Make one for the left key too, with -30.
+- ja: ステージにフォーカスを移し、短く押して動きの方向と座標を観察する。長押しは別の試行として記録する。
+  en: Click the stage so that it gets your keys. Press briefly and watch the direction and the coordinates. Write down holding a key as a separate test.
+- ja: 「このスプライトが押されたとき」に「案内します と1秒言う」をつなぐ。タッチ端末ではクリック課題はタップで試し、矢印キー課題はPCで行う。
+  en: Join "say I can guide you for 1 seconds" to "when this sprite clicked". On a touch device, tap for the click task, and do the arrow key task on a computer.
+- ja: 旗→右1回
+  en: Flag → right once
+- ja: 次に左1回
+  en: Then left once
+- ja: ロボットをクリック
+  en: Click the robot
+- ja: 案内の発話が出る
+  en: The message appears
+- ja: 旗・右・左・クリックの帽子が4つ、互いにつながらずに置かれているか。
+  en: Are there four hats (flag, right, left and click), and are they not joined to each other?
+- ja: 上向き矢印でyを30変える処理を足す。旗・右・上・クリックがどう分担するか説明する。
+  en: Add a script that changes y by 30 with the up arrow. Explain how the flag, right, up and click share the work.
+- ja: キーとクリックを別々のイベントから始められる。
+  en: I can start scripts with a key and with a click as separate events.
+- ja: 入力ごとに対応する処理を説明できる。
+  en: I can explain which script answers each input.
+- ja: 現在位置からの変化と開始時の設定を区別できる。
+  en: I can tell a change from the current place from a setting at the start.

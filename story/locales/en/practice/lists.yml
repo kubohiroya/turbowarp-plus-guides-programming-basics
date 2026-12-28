@@ -1,0 +1,35 @@
+strings:
+- ja: 順番・項目番号・長さ
+  en: Order, item number and length
+- ja: 駅を2回、公園を1回追加すると重複して3項目
+  en: Adding station twice and park once gives 3 items, with the same value twice
+- ja: リストを作る→訪問記録（すべてのスプライト用）を作り、表示のチェックを入れる。旗に『訪問記録のすべてを削除する』をつなぐ。
+  en: Choose Make a List, make visits (for all sprites) and turn on the check mark that displays it. Join "delete all of visits" to the flag.
+- ja: クリックに『駅を訪問記録に追加する』と、リストの『訪問記録の1番目』を時間付き発話の丸い入力欄に入れた命令をつなぐ。追加後なら1番目がある。
+  en: Join "add station to visits" to a click, and then a timed say block with "item 1 of visits" in its round box. After adding, item 1 exists.
+- ja: 右キーで公園を追加する別スクリプトを作る。旗→駅→駅→公園と入力して一覧、1番目、長さを観察する。
+  en: Make a separate script that adds park with the right key. Enter flag → station → station → park, and watch the list, item 1 and the length.
+- ja: 発展：空でも読み出せるボタンを作る時は『訪問記録の長さ > 0』なら1番目を言う、でなければ『記録なし』と言う。旗後の空の場合も試す。
+  en: 'Advanced: for a button that also works when the list is empty, say item 1 if "length of visits > 0", else say "No records". Try it when it''s empty after the flag too.'
+- ja: 旗直後
+  en: Right after the flag
+- ja: 空、長さ0
+  en: Empty, length 0
+- ja: 駅を2回入力
+  en: Enter station twice
+- ja: 駅・駅、長さ2、1番目は駅
+  en: station, station; length 2; item 1 is station
+- ja: 公園を追加→旗
+  en: Add park → flag
+- ja: 駅・駅・公園、長さ3→0
+  en: station, station, park; length 3 → 0
+- ja: リストの番号は1から始まる。新しい値が末尾に追加されても1番目の値は変わらない。
+  en: List numbers start at 1. Item 1 stays the same when a new value goes in at the end.
+- ja: 長さが0のときには『記録なし』を示し、1件以上なら最後の項目を表示してみる。
+  en: Show "No records" when the length is 0, and the last item when there's 1 or more.
+- ja: 空・1件・重複・複数件をリスト表示で確認できる。
+  en: I can check an empty list, 1 item, the same item twice and several items on the screen.
+- ja: 番号と長さを区別して、1番目の取り出しを説明できる。
+  en: I can tell the number from the length and explain how to take item 1.
+- ja: 旗で消去し、空を考慮した読み出しを説明できる。
+  en: I can explain deleting with the flag, and reading that allows for an empty list.
