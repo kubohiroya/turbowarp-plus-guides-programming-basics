@@ -1,0 +1,35 @@
+strings:
+- ja: 重複した処理を一つに
+  en: One place for repeated steps
+- ja: 定義を1箇所変えると2箇所の呼び出しに反映
+  en: Changing one definition changes both calls
+- ja: 開始作品は旗とクリックに同じ移動・発話がある。旗→クリックで位置・発話を記録する。
+  en: The starter project has the same move and message under the flag and the click. Run flag → click, and write down the position and the message.
+- ja: ブロック定義から『ブロックを作る』。少し進んで案内という名前にして、定義の下に30歩・こちらです1秒を組む。
+  en: Choose "Make a Block" in My Blocks. Name it step and guide, and build 30 steps and "This way" for 1 second under the definition.
+- ja: 旗の位置・向き設定の後とクリックの下の重複処理を外し、代わりに新しい呼び出しブロックを1つずつ入れる。旗→クリックを比較する。
+  en: Take off the repeated commands after the position and direction under the flag, and under the click. Put in one new call block each. Compare flag → click.
+- ja: 定義だけを50歩に変える。再び旗→クリックを試し両方に反映されたことを確認する。
+  en: Change only the definition to 50 steps. Try flag → click again and check that both changed.
+- ja: 重複版の旗→クリック
+  en: Repeated version, flag → click
+- ja: x=-90、-60、各回発話
+  en: x = -90, -60, with a message each time
+- ja: 定義にまとめた版
+  en: Version with a definition
+- ja: 同じ位置と発話
+  en: Same positions and messages
+- ja: 定義内を50に変更
+  en: 50 in the definition
+- ja: x=-70、-20、各回発話
+  en: x = -70, -20, with a message each time
+- ja: 『定義』は帽子ブロック。呼び出しは上下につながる命令ブロック。旗・クリックの下の重複が残らないようにする。
+  en: '"define" is a hat block. A call is a command block that joins above and below. Don''t leave the repeated commands under the flag and the click.'
+- ja: 案内の発話内容を1箇所変更し、両方の呼び出しに反映されることを説明する。
+  en: Change the words of the message in one place, and explain why both calls change.
+- ja: 重複を特定して定義にまとめ、2箇所から呼び出せる。
+  en: I can find repeated commands, put them in a definition and call it from two places.
+- ja: 変更前後の動作が同じと確認できる。
+  en: I can check that the behavior is the same before and after the change.
+- ja: 定義を変更した時の影響と、必要に応じた部品化を説明できる。
+  en: I can explain the effect of changing the definition, and when to make a block.

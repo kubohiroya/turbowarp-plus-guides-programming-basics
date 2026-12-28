@@ -1,0 +1,35 @@
+strings:
+- ja: 終了条件と更新条件
+  en: Conditions for ending and updating
+- ja: または／かつの違い、終了後の更新防止
+  en: The difference between or and and, and preventing updates after the end
+- ja: 基本：開始SB3の旗の初期化を残す。制御の「…まで繰り返す」に『案内回数 = 3』を入れ、中に0.2秒待つ、後に「案内終了」と言うを置く。旗から2回・3回のクリックを比較する。
+  en: 'Basic: keep the reset under the flag in the starter SB3. Put "guide count = 3" in "repeat until …" from Control, a 0.2-second wait inside, and "say Guide finished" after it. From the flag, compare 2 clicks and 3 clicks.'
+- ja: 応用：スペースキーの帽子から中止を1にする。繰り返しの条件を『案内回数 = 3 または 中止 = 1』に組み替える。毎回旗で0に戻し、途中の中止を試す。
+  en: 'Applied: set stopped to 1 under the Space key hat. Change the loop condition to "guide count = 3 or stopped = 1". Go back to 0 with the flag each time and try stopping halfway.'
+- ja: 発展：クリックの増加を『案内回数 < 3 かつ ではない(中止 = 1)』のもし…ならに入れる。終了後も別スクリプトが始まれるため、ここで更新を防ぐ。
+  en: 'Advanced: put the change on click inside "if" with "guide count < 3 and not (stopped = 1)". Separate scripts can still start after the end, so this is where you prevent the update.'
+- ja: 論理図を使って真・偽の組み合わせを確認し、2回で中止・3回達成・終了後のクリック・旗による再開を試して記録する。
+  en: Use the logic figure to check the true and false combinations. Try and write down stopping at 2, reaching 3, clicking after the end, and restarting with the flag.
+- ja: 2回、スペース
+  en: 2 clicks, Space
+- ja: 中止=1、案内終了、回数2
+  en: stopped = 1, Guide finished, count 2
+- ja: 3回達成
+  en: Reach 3
+- ja: 案内終了、回数3
+  en: Guide finished, count 3
+- ja: 終了後にクリック、旗で再開
+  en: Click after the end, then restart with the flag
+- ja: 回数不変、旗で0
+  en: The count doesn't change. The flag makes it 0
+- ja: 初めから全部組まない。まず回数だけの条件、次に中止、最後にクリックの更新条件を付ける。基本版では4回目に進むことが不具合の手掛かり。
+  en: Don't build it all at once. Start with the condition for the count, then add stopping, and last the condition for updating on a click. In the basic version, going on to a 4th is a clue to the bug.
+- ja: 統合課題②：案内を2回で終了する版に調整し、中止、終了後の再操作、再開の期待値表を自分で作る。発展までは任意だが、自作の更新防止条件を試せると次の講座に役立つ。
+  en: 'Combined task 2: change it to end after 2 guides, and make your own table of expected values for stopping, clicking after the end and restarting. The advanced step is optional, but making your own guard will help in the next courses.'
+- ja: 基本：条件付きの繰り返しを終了させ、境界を試せる。
+  en: 'Basic: I can end a loop with a condition and test the boundary.'
+- ja: 応用：または・かつ・ではないを使い分け、達成と中止を比較できる。
+  en: 'Applied: I can use or, and, and not, and compare reaching the count with stopping.'
+- ja: 発展：独立イベントに更新防止条件を加え、再開始を確認できる。
+  en: 'Advanced: I can add a guard to a separate event and check restarting.'

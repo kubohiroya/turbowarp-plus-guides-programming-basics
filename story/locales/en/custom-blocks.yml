@@ -1,0 +1,106 @@
+strings:
+- ja: まとまった処理に名前をつける
+  en: Name a reusable block
+- ja: 何度も使う案内動作を一つの定義にまとめる。
+  en: Put a guide action that you use many times into one definition.
+- ja: 定義ブロック
+  en: define block
+- ja: 命令のまとまりに名前をつけて呼び出せるScratchのブロック。
+  en: A Scratch block that gives a group of commands a name, so that you can call it.
+- ja: 定義の30を50に変更し、どちらから呼んでも移動量が変わるか確かめる。
+  en: Change 30 in the definition to 50, and check that the distance changes from either call.
+- ja: 定義側の移動量を変えたら、呼び出す2箇所に影響する？
+  en: If you change the distance in the definition, does it affect both places that call it?
+- ja: 重複した命令をまとめ、同じ結果と1箇所の変更を説明する。
+  en: Group repeated commands, and explain that the result is the same and that one change is enough.
+- ja: 01、04：順序・重複した処理
+  en: '01 and 04: order and repeated steps'
+- ja: 少し進んで案内
+  en: step and guide
+- ja: こちらです
+  en: This way
+lines:
+  motivationLine0:
+    ja: 旗でもクリックでも、30歩進んで案内する同じコードを書いたよ。
+    en: 'I wrote the same code for the flag and for the click: move 30 steps and guide.'
+  motivationLine1:
+    ja: 今度は同じまとまりを何度も書かずに名前を付けて、必要な所から呼び出してみよう。
+    en: This time, don't write the same group again and again. Give it a name and call it where you need it.
+  motivationLine2:
+    ja: 名前を付けると、その動きがすぐ起こる？
+    en: Does it run as soon as I name it?
+  motivationLine3:
+    ja: 定義だけでは始まらない。呼び出す命令が実行されたときに中身を実行する。
+    en: The definition alone doesn't start. What's inside runs when a block that calls it runs.
+  featureLine0:
+    ja: ブロック定義の『ブロックを作る』で名前を入力するのね。
+    en: I type the name in "Make a Block" in My Blocks.
+  featureLine1:
+    ja: 『少し進んで案内』にし、定義の帽子の下に30歩と発話をつなごう。
+    en: Call it "step and guide", and join the 30 steps and the message under its define hat.
+    figure:
+      alt:
+        ja: 定義を1箇所変えると2箇所の呼び出しに反映
+        en: Changing one definition changes both calls
+      caption:
+        ja: 重複した処理を一つに
+        en: One place for repeated steps
+  featureLine2:
+    ja: 旗とクリックの下に同じ呼び出しを置く。
+    en: I put the same call under the flag and under the click.
+  featureLine3:
+    ja: 呼び出し途中で定義に移り、終わったら呼び出した側の次の命令に戻る。
+    en: At the call, it goes to the definition. When that's done, it goes back to the next command after the call.
+  practiceLine0:
+    ja: 最初のコードで到着位置を記録したよ。
+    en: I wrote down where the first code arrived.
+  practiceLine1:
+    ja: 今は呼び出しだけに置き換え、旗の出発位置を同じにして比較してみよう。
+    en: Now replace it with only the calls. Keep the same start for the flag and compare.
+  practiceLine2:
+    ja: 旗もクリックも同じ結果。定義を50歩にしたら？
+    en: The flag and the click give the same results. What if the definition says 50 steps?
+  practiceLine3:
+    ja: 変更場所は定義の1箇所。両方の呼び出しに反映されるはず。
+    en: You change one place, the definition. Both calls should follow.
+  guide1Ask:
+    ja: 自分で作ったブロックの中身は、この定義にあるよ。呼び出しているのは何か所か、数えてみよう。
+    en: What's inside the block you made is in this definition. Count how many places call it.
+  guide1Result:
+    ja: 二か所あった。「実習スタートを受け取ったとき」と「このスプライトが押されたとき」だ。
+    en: 'There were two: "when I receive Start practice" and "when this sprite clicked".'
+    figure:
+      alt:
+        ja: 「定義 少し進んで案内」と、旗のスクリプト、クリックのスクリプトにある「少し進んで案内」二か所が赤い枠で囲まれている。
+        en: '"define step and guide", and red frames around the two "step and guide" blocks in the flag script and the click script.'
+      caption:
+        ja: 一つの定義と二か所の呼び出し
+        en: One definition and two calls
+  guide2Ask:
+    ja: では、定義の中の30を60に変えよう。直すのは、この一か所だけ。
+    en: Now change 30 to 60 in the definition. This is the only place to change.
+  guide2Result:
+    ja: 旗の代わりの帽子からも、クリックからも、60歩になった。一か所直せば、両方に効くんだね。
+    en: Now it's 60 steps from the hat that stands in for the flag and from the click. One change works for both.
+    figure:
+      alt:
+        ja: 「定義 少し進んで案内」の中が「60歩動かす」に変わっている。二つの呼び出しを1回ずつ動かしたロボットはx=0にいる。
+        en: '"define step and guide" now has "move 60 steps". After running each of the two calls once, the robot is at x = 0.'
+      caption:
+        ja: 定義を一か所直した後のブロックと結果
+        en: The blocks after changing one place in the definition, and the result
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 二つの呼び出しで50歩ずつ進んだよ。
+    en: Both calls moved 50 steps each.
+  moreLine1:
+    ja: 重複を見つけて、名前を付けると変更が楽になる。
+    en: Find what's repeated and name it, and changes become easier.
+  moreLine2:
+    ja: でも命令が一つだけでも部品にした方がいい？
+    en: Should I make a block even for a single command?
+  moreLine3:
+    ja: 必要な時にまとめよう。次は同じ部品に違う距離を指定するよ。
+    en: Group them when you need to. Next, we'll give the same block different distances.

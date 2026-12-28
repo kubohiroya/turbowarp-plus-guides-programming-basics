@@ -1,0 +1,130 @@
+strings:
+- ja: 複数の値を順に記録する
+  en: Record ordered values
+- ja: 訪問場所の記録を作り、最初の記録を読む。
+  en: Record the places you visited, and read the first record.
+- ja: リスト
+  en: list
+- ja: 複数の値を順番付きで保持するデータ。
+  en: Data that keeps several values in numbered order.
+- ja: 右キーで「公園」を追加する処理を足す。空、1件、3件、再開始でリストを確認。
+  en: Add a script that adds "park" with the right key. Check the list when it's empty, with 1 item, with 3 items and after a restart.
+- ja: 同じ場所を2回追加すると何件になる？
+  en: If you add the same place twice, how many items are there?
+- ja: 空・重複・複数項目の順番と長さを説明し、全削除を確認する。
+  en: Explain the order and length with no items, the same item twice and several items, and check deleting all.
+- ja: 07：変数と値、03：入力イベント
+  en: '07: variables and values, 03: input events'
+- ja: 訪問記録
+  en: visits
+- ja: 駅
+  en: station
+- ja: 公園
+  en: park
+- ja: 記録なし
+  en: No records
+lines:
+  motivationLine0:
+    ja: 案内回数だけじゃなく、訪れた場所全部を覚えたい。
+    en: I want to remember every place I visited, not only the count.
+  motivationLine1:
+    ja: 変数は一つの値。複数の値を順序付きで持つならリストを使おう。
+    en:
+    - 'A variable is one value. To keep several values in order, use a '
+    - span:
+        style: keyword
+        text: list
+    - .
+  motivationLine2:
+    ja: 同じ駅を二回訪ねることもあるよ。
+    en: I might visit the same station twice.
+  motivationLine3:
+    ja: 同じ文字列も別の項目として入る。最初の項目は番号1。
+    en: The same text goes in as separate items. The first item is number 1.
+  featureLine0:
+    ja: 空のリストから1番目を取り出したら？
+    en:
+    - 'What if I take item 1 from an empty '
+    - span:
+        style: keyword
+        text: list
+    - '?'
+  featureLine1:
+    ja: 項目がないので、先に長さが0か調べる。入っていれば番号で取り出せるよ。
+    en: There's no item, so check first whether the length is 0. If something is in it, you can take it by number.
+    figure:
+      alt:
+        ja: 駅を2回、公園を1回追加すると重複して3項目
+        en: Adding station twice and park once gives 3 items, with the same value twice
+      caption:
+        ja: 順番・項目番号・長さ
+        en: Order, item number and length
+  featureLine2:
+    ja: リストには駅や公園という文字列を入れられるんだね。
+    en:
+    - 'The '
+    - span:
+        style: keyword
+        text: list
+    - ' can hold text such as station and park.'
+  featureLine3:
+    ja: 個々の値と、順番と、長さを区別しよう。
+    en: Tell the values, their order and the length apart.
+  practiceLine0:
+    ja: 旗で全部消して、クリックで駅を追加したよ。
+    en: The flag deletes everything, and a click adds station.
+  practiceLine1:
+    ja: 追加の後なら1番目は存在する。リスト表示で確認してから読み取ろう。
+    en:
+    - 'After adding, item 1 exists. Check the '
+    - span:
+        style: keyword
+        text: list
+    - ' on the screen, then read it.'
+  practiceLine2:
+    ja: 右キーで公園を追加すると順番はどうなる？
+    en: If the right key adds park, what's the order?
+  practiceLine3:
+    ja: 末尾に追加される。駅、駅、公園なら1番目は駅、件数は3。
+    en: It goes to the end. With station, station, park, item 1 is station and the length is 3.
+  guide1Ask:
+    ja: 「実習スタートを送る」の後で、「このスプライトが押されたとき」を2回、次に「右向き矢印キー」のかたまりを1回クリックしよう。毎回セリフが消えるまで待ってね。上の「変数」を押して「訪問記録」を見てね。
+    en: After "broadcast Start practice", click "when this sprite clicked" 2 times, then the "right arrow key" script once. Wait each time until the words disappear. Press "Variables" at the top and look at "visits".
+  guide1Result:
+    ja: 駅、駅、公園の順に3つ入った。同じ「駅」でも、別の項目として残るんだ。
+    en: 'Three went in: station, station, park. The same "station" stays as separate items.'
+    figure:
+      alt:
+        ja: 訪問記録のリストに、1番目が駅、2番目が駅、3番目が公園と並んでいる。長さは3。
+        en: In the list visits, item 1 is station, item 2 is station and item 3 is park. The length is 3.
+      caption:
+        ja: 追加した順に並んだリスト
+        en: A list in the order you added
+  guide2Ask:
+    ja: スペースキーのかたまりは、記録の1番目を話すよ。この番号を3に変えて、クリックしてみよう。
+    en: The space key script says item 1 of the records. Change this number to 3 and click it.
+  guide2Result:
+    ja: 3番目の「公園」になった。番号は、中身ではなく並んだ場所を指しているんだね。
+    en: Now it's item 3, "park". The number points to the place in the order, not to what's in it.
+    figure:
+      alt:
+        ja: スペースキーのスクリプトの「訪問記録の3番目」が赤い枠で囲まれ、ロボットが「公園」と話している。
+        en: '"item 3 of visits" in the space key script has a red frame, and the robot is saying "park".'
+      caption:
+        ja: 3番目を話すように変えた後
+        en: After changing it to say item 3
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 最後に旗を押したら空になった。
+    en: At the end I pressed the flag, and it was empty.
+  moreLine1:
+    ja: 新たな試行で記録を消すのも初期化。
+    en: Deleting the records for a new try is a reset too.
+  moreLine2:
+    ja: 空の時と、同じ値を2回入れた時を比較したよ。
+    en: I compared the empty list with one that has the same value twice.
+  moreLine3:
+    ja: 項目番号と件数を説明して、次は処理そのものをまとめよう。
+    en: Explain the item number and the length. Next we'll group the commands themselves.

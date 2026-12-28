@@ -1,0 +1,113 @@
+strings:
+- ja: 触れたかを調べる
+  en: Detect touching sprites
+- ja: ロボットが駅に着いたことを知らせ、到着回数を1回ずつ数える。
+  en: Say that the robot has reached the station, and count each arrival once.
+- ja: 当たり判定
+  en: collision check
+- ja: スプライトが別のスプライトや端などに触れているかを調べること。
+  en: Checking whether a sprite is touching another sprite, the edge and so on.
+- ja: 触れるまで待つ→1回数える→離れるまで待つ、の順に直し、通過・停止・往復で比べる。
+  en: Change it to wait until it touches → count once → wait until it leaves. Compare passing by, stopping, and going back and forth.
+- ja: 駅に触れている間ずっと調べると、到着回数はいくつになる？
+  en: If you check all the time while it's touching the station, what will arrivals be?
+- ja: 触れている間の数えすぎを説明し、1回の到着を1回だけ数える作品に直す。
+  en: Explain why it counts too much while touching, and fix it to count each arrival only once.
+- ja: 05、07、08：ずっと・変数・条件の組み合わせ
+  en: '05, 07 and 08: combining forever, variables and conditions'
+- ja: 到着回数
+  en: arrivals
+- ja: 駅
+  en: station
+- ja: 着きました
+  en: We're here
+lines:
+  motivationLine0:
+    ja: キーでロボットを駅まで動かせた。でも、着いても何も起きないね。
+    en: I moved the robot to the station with the keys. But nothing happens when it arrives.
+  motivationLine1:
+    ja: 駅に着いたことを、作品が自分で気づけるようにしよう。
+    en: Let's make the project notice the arrival by itself.
+  motivationLine2:
+    ja: x座標が60になったら、と比べればいい？
+    en: Could I check whether x is 60?
+  motivationLine3:
+    ja: 駅を動かしたら数も直すことになるね。相手に触れたかを調べる当たり判定を使おう。
+    en:
+    - 'Then you''d have to change the number if you move the station. Use a '
+    - span:
+        style: keyword
+        text: collision check
+    - ', which finds out whether it''s touching something.'
+  featureLine0:
+    ja: 「調べる」の中に、六角形の「…に触れた」があったよ。
+    en: In Sensing there's a six-sided "touching …?".
+  featureLine1:
+    ja: 真か偽を返すから、「もし」にも「まで待つ」にも入れられる。相手は駅を選ぼう。
+    en: It returns true or false, so it fits in "if" and in "wait until". Choose station for it.
+    figure:
+      alt:
+        ja: 駅に触れてから離れるまでの時間。ずっと調べると何度も増え、離れるまで待つと1回だけ増える
+        en: The time from touching the station to leaving it. Checking all the time counts many times. Waiting until it leaves counts only once
+      caption:
+        ja: 触れている間と、触れた瞬間
+        en: While touching and the first touch
+  featureLine2:
+    ja: 「ずっと」の中で、触れたら到着回数を1増やすね。
+    en: Inside "forever", if it's touching, I change arrivals by 1.
+  featureLine3:
+    ja: ずっと調べると、触れている間は何度も真になる。何回増えるか予想してから試そう。
+    en: If you check all the time, it's true again and again while they touch. Predict how much it grows, then try.
+  practiceLine0:
+    ja: 駅で止まったら、到着回数がどんどん増えちゃった！
+    en: I stopped at the station, and arrivals went up and up!
+  practiceLine1:
+    ja: 着いた瞬間だけ数えたいね。触れるまで待って、1回数える。その次は？
+    en: You want to count only the moment it arrives. Wait until it touches, count once. And then?
+  practiceLine2:
+    ja: 駅から離れるまで待つ。離れたら、また最初に戻って待つんだ。
+    en: Wait until it leaves the station. When it has left, go back to the top and wait again.
+  practiceLine3:
+    ja: そのとおり。「ではない」と組み合わせれば、離れるまで待てるよ。
+    en: Exactly. Combine it with "not", and you can wait until it leaves.
+  guide1Ask:
+    ja: 見本で確かめよう。「実習スタートを送る」の後で、「右向き矢印キー」のかたまりを5回クリックしてね。上の「変数」を押して「到着回数」を見てね。
+    en: Try it in the sample. After "broadcast Start practice", click the "right arrow key" script 5 times. Press "Variables" at the top and look at "arrivals".
+  guide1Result:
+    ja: 駅に触れたら「着きました」。止まったままでも、到着回数は1だ！
+    en: When it touched the station it said "We're here". It's still there, but arrivals is 1!
+    figure:
+      alt:
+        ja: ロボットが駅に触れて「着きました」と話し、到着回数は1。
+        en: The robot is touching the station and saying "We're here", and arrivals is 1.
+      caption:
+        ja: 触れた瞬間に1回だけ数える
+        en: Counting only once, at the moment it touches
+  guide2Ask:
+    ja: ここが数えすぎを防ぐ大事なブロック。いったん外して、もう一度駅まで動かしてみよう。
+    en: This is the important block that prevents counting too much. Take it off for now and move to the station again.
+  guide2Result:
+    ja: 止まっているだけなのに、1秒ごとに増えていく！ 「離れるまで待つ」が必要なんだね。
+    en: It only stands there, but the number goes up every second! We need the wait until it leaves.
+    figure:
+      alt:
+        ja: 「ずっと」の中に「駅に触れたではないまで待つ」がない。駅に触れたまま3秒ほど待つと、到着回数は3になっている。
+        en: '"forever" has no "wait until not touching station?". After about 3 seconds of touching the station, arrivals is 3.'
+      caption:
+        ja: 「離れるまで待つ」を外した場合
+        en: Without the wait until it leaves
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 止まっていても1回。離れて戻ったら2回になった！
+    en: Just 1, even when it stays there. It left and came back, and it was 2!
+  moreLine1:
+    ja: 触れているかと、触れた瞬間は別のことだと分かったね。
+    en: Touching, and the moment it starts to touch, are different things.
+  moreLine2:
+    ja: ゲームの得点が増えすぎるときも、同じところを調べられそう。
+    en: If the score in a game grows too much, I could check the same place.
+  moreLine3:
+    ja: うん。何を1回と数えるのかを先に決めよう。端やマウスポインターに触れたかも調べられるよ。
+    en: Yes. Decide first what counts as once. You can check for the edge and the mouse pointer too.

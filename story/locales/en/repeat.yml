@@ -1,0 +1,122 @@
+strings:
+- ja: 同じ動きを繰り返す
+  en: Repeat a sequence
+- ja: ロボットが決められた歩数で進む処理を短く書く。
+  en: Write a short script that moves the robot a set number of steps.
+- ja: 繰り返し
+  en: repeat
+- ja: 同じ命令のまとまりを指定した回数だけ実行する。
+  en: Run the same group of commands a set number of times.
+- ja: 回数を2、6に変え、出発点からの移動量を予想し確認する。
+  en: Change the count to 2 and to 6. Predict the distance from the start, then check it.
+- ja: 20歩を4回繰り返すと、合計何歩？
+  en: If you repeat 20 steps 4 times, how many steps is that in all?
+- ja: 展開版と繰り返し版を比較し、回数×移動量を説明する。
+  en: Compare the long version with the repeat version, and explain count × distance.
+- ja: 01–02：実行順・座標
+  en: '01–02: the order of steps and coordinates'
+lines:
+  motivationLine0:
+    ja: 20歩進んで少し待つ、を4回書いたらコードが長いね。
+    en: Move 20 steps and wait a little. Writing that 4 times makes long code.
+  motivationLine1:
+    ja: 同じまとまりを指定回数だけ行う繰り返しにまとめよう。
+    en:
+    - 'Use '
+    - span:
+        style: keyword
+        text: repeat
+    - ' to run the same group a set number of times.'
+  motivationLine2:
+    ja: 20歩が4回だから、80歩進むかな。
+    en: 4 times 20 steps, so it moves 80 steps?
+  motivationLine3:
+    ja: そう。合計移動量は1回の移動量×回数で考えられる。
+    en: Right. The total distance is the distance of one move × the count.
+  featureLine0:
+    ja: 繰り返しブロックに空いたところがあるね。
+    en:
+    - 'The '
+    - span:
+        style: keyword
+        text: repeat
+    - ' block has an open space.'
+  featureLine1:
+    ja: そこに動く命令と待つ命令を両方入れる。中の命令を1回のまとまりとして数えるよ。
+    en: Put both the move and the wait in it. The commands inside count as one group.
+    figure:
+      alt:
+        ja: 20歩と0.3秒待つを4回。動作と到着点を比較
+        en: Move 20 steps and wait 0.3 seconds, 4 times. Comparing the action and where it arrives
+      caption:
+        ja: 4回の繰り返し
+        en: Repeating 4 times
+  featureLine2:
+    ja: 待つも中に入れる？
+    en: Does the wait go inside too?
+  featureLine3:
+    ja: 入れた場合は毎回待つ。外なら繰り返しが終わってから1回待つ。
+    en:
+    - 'Inside, it waits every time. Outside, it waits once after the '
+    - span:
+        style: keyword
+        text: repeat
+    - ' ends.'
+  practiceLine0:
+    ja: 最初の長いコードを動かして、到着位置を記録したよ。
+    en: I ran the long code and wrote down where it arrived.
+  practiceLine1:
+    ja: 次に「4回繰り返す」を用いて同じ動きを作る。開始位置は変えないで比べてね。
+    en: Next, make the same move with "repeat 4". Keep the same start so that you can compare.
+  practiceLine2:
+    ja: -120から80進んで-40、同じ結果になった。
+    en: 80 from -120 is -40. The same result!
+  practiceLine3:
+    ja: 演算の掛け算ブロックは値を返すので、動く歩数欄に入れることもできる。ただし待つ回数は変わるよ。
+    en: The multiply block in Operators returns a value, so it can go in the steps box too. But then the number of waits changes.
+  guide1Ask:
+    ja: 回数を決めるのはここ。4を6に変えると、どこに着くかな？ 予想してから「実習スタートを送る」をクリックしよう。
+    en: This is where you set the count. Where will it arrive if you change 4 to 6? Predict, then click "broadcast Start practice".
+  guide1Result:
+    ja: 20歩を6回で120歩。-120から進んで、x=0に着いた！
+    en: 6 times 20 steps is 120. From -120 it reached x = 0!
+    figure:
+      alt:
+        ja: 「6回繰り返す」に変わったブロックと、x=0にいるロボット。
+        en: The block now says "repeat 6", and the robot is at x = 0.
+      caption:
+        ja: 6回に変えた後のブロックと結果
+        en: The blocks after changing the count to 6, and the result
+  guide2Ask:
+    ja: 間違えやすいのが、待つ場所。「0.3秒待つ」をつかんで、繰り返しの下へ出してみよう。
+    en: The easy mistake is where to put the wait. Take hold of "wait 0.3 seconds" and move it below the repeat.
+  guide2Result:
+    ja: 着く場所は同じ。でも途中で待たなくなって、一気に着いてから0.3秒待つんだ。
+    en: It arrives at the same place. But it doesn't wait on the way. It gets there at once and then waits 0.3 seconds.
+    figure:
+      alt:
+        ja: 「6回繰り返す」の中は「20歩動かす」だけになり、「0.3秒待つ」は繰り返しの下につながっている。ロボットは同じx=0にいる。
+        en: Only "move 20 steps" is left inside "repeat 6", and "wait 0.3 seconds" is joined below the repeat. The robot is at the same x = 0.
+      caption:
+        ja: 待つブロックを外に出した後
+        en: After moving the wait outside
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 一度に80歩動くのと20歩ずつ4回では、途中の様子が違うね。
+    en: 80 steps at once and 4 times 20 steps look different on the way.
+  moreLine1:
+    ja: 同じ到着点でも動作の過程は異なる。2回や6回に変えて確認しよう。
+    en: They arrive at the same place, but the way there is different. Try 2 and 6 as well.
+  moreLine2:
+    ja: 前の単元のキーでも同じ動きを始められるかな。
+    en: Could a key from the last unit start the same move?
+  moreLine3:
+    ja: 統合課題で試そう。旗で出発点を整え、キーで繰り返しを始める。
+    en:
+    - 'Try it in the combined task. The flag sets the start, and a key starts the '
+    - span:
+        style: keyword
+        text: repeat
+    - .

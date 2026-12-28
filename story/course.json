@@ -102,10 +102,6 @@
   ],
   "extras": [
     {
-      "href": "en.html",
-      "label": "English overview"
-    },
-    {
       "href": "connections.html",
       "label": "次に学ぶ講座"
     }

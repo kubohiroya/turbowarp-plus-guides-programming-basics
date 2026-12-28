@@ -1,0 +1,164 @@
+# 実習ページに共通する言葉。
+strings:
+- ja: 確認済み
+  en: checked
+- ja: 未確認
+  en: not checked
+- ja: 記録のダウンロードを開始しました。
+  en: The download of your record has started.
+- ja: <h3>案内</h3>
+  en: <h3>Guide</h3>
+- ja: クリック → 場所を選択 → 案内を表示。回数・初期化、終了条件。
+  en: Click → choose a place → show the message. A count with its reset, and an end condition.
+- ja: クイズ
+  en: Quiz
+- ja: 答えを選ぶ → 正誤を比較 → 得点と説明。0点・上限・再開始。
+  en: Choose an answer → check if it's right → score and explanation. A score of 0, the maximum, and a restart.
+- ja: ミニゲーム
+  en: Mini game
+- ja: キーで移動 → 条件を判定 → 到着を知らせる。回数や進行状態。
+  en: Move with the keys → check a condition → say that you arrived. A count or the progress.
+- ja: 対話する物語
+  en: Interactive story
+- ja: 登場人物をクリック → 選択に応じた処理 → 発話。次の場面をメッセージで知らせる。
+  en: Click a character → act on the choice → speak. A message announces the next scene.
+- ja: 制作計画（この単元の成果物）
+  en: Your plan (the result of this unit)
+- ja: この単元はコード制作を終えることが目標ではありません。
+  en: You don't have to finish any code in this unit.
+- ja: 使う人・目的
+  en: User and purpose
+- ja: 入力 → 処理 → 結果
+  en: Input → steps → result
+- ja: 必要な値と初期値・分担または部品化
+  en: Values you need with their starting values, and shared work or blocks
+- ja: 最小版の機能／後で追加する機能
+  en: Features of the smallest version / features to add later
+- ja: 通常・境界・再開始の期待結果
+  en: Expected results for the usual case, the boundary and a restart
+- ja: 制作の中間記録
+  en: Notes while you build
+- ja: 最小版・機能追加版・制作版を区別して保存する。リストやすべての制御ブロックを必ず使う必要はない。
+  en: Save the smallest version, the versions with more features and the full version separately. You don't have to use a list or every control block.
+- ja: 最初に動いた機能・確認結果
+  en: The first feature that worked, and how you checked it
+- ja: 追加した機能とテスト結果
+  en: Features you added, and the test results
+- ja: 選んだ分担・部品化と理由
+  en: How you shared the work or made blocks, and why
+- ja: 計画の通常・境界・再開始と実測
+  en: The usual case, the boundary and a restart from your plan, and what really happened
+- ja: 試用と改善の記録
+  en: Notes on the trial and the improvement
+- ja: 以下の記録は自分の作品について記入する。個人名は不要。
+  en: Write about your own project below. Don't write names.
+- ja: 他者試用／自己テスト（条件）
+  en: Trial by someone else / your own test (conditions)
+- ja: 起きたこと・気づいたこと
+  en: What happened and what you noticed
+- ja: 変更点・根拠・同じ条件で比較した結果
+  en: What you changed, why, and the comparison under the same conditions
+- ja: 通常・境界・再開始・再読込の結果
+  en: Results for the usual case, the boundary, a restart and opening it again
+- ja: 作品の目的・操作方法・自分の工夫・残った課題
+  en: The purpose, the controls, your own ideas and what's left to do
+- ja: 単元へ戻る
+  en: Back to the unit
+- ja: 講座トップ
+  en: Course top
+- ja: 全講座一覧
+  en: All courses (Japanese)
+- ja: この単元では計画書を作る。下の制作計画の記録欄を利用する。
+  en: In this unit you write a plan. Use the boxes for your plan below.
+- ja: ファイルから第18単元の自作SB3を開く。自作がない場合だけ、改善練習用の案内例を利用する。
+  en: Open your own SB3 from unit 18 with the File menu. Use the guide sample for practicing improvements only if you don't have your own project.
+- ja: 自作SB3を開くエディター
+  en: Editor for opening your own SB3
+- ja: 改善練習用の開始例
+  en: Starter sample for practicing improvements
+- ja: 開始例SB3
+  en: Starter sample SB3
+- ja: 新規作品を作る（エディター）
+  en: Make a new project (editor)
+- ja: 開始作品を開く
+  en: Open the starter project
+- ja: コードが空の素材例
+  en: Sample sprites with no code
+- ja: 開始SB3を保存
+  en: Save the starter SB3
+- ja: 計画の解答は一つではありません。下の題材例は入力・処理・結果を考えるための参考です。
+  en: 'There isn''t just one right plan. The examples below help you think about the input, the steps and the result. '
+- ja: 動作を考えるための素材例
+  en: Sample for thinking about the behavior
+- ja: （完成課題ではない）
+  en: ' (it isn''t a finished answer)'
+- ja: 一つの解答例です。自分で試してから確認し、変更内容と根拠を説明してください。
+  en: This is one possible answer. Try it yourself first, then compare, and explain what you changed and why.
+- ja: 改善された参考例を開く
+  en: Open the improved sample
+- ja: 完成例を開く
+  en: Open the finished sample
+- ja: 参考SB3を保存
+  en: Save the sample SB3
+- ja: 分（目安）・
+  en: ' minutes (estimate) · '
+- ja: 1. 予想する
+  en: 1. Predict
+- ja: ' — 図を開くと拡大できます。'
+  en: ' — Open the figure to enlarge it.'
+- ja: ：
+  en: ': '
+- ja: 計画する
+  en: Plan
+- ja: 自分で組む
+  en: Build it yourself
+- ja: 前提：
+  en: 'What you need: '
+- ja: 。
+  en: '. '
+- ja: 自作の計画・作品を優先します。
+  en: Your own plan or project comes first.
+- ja: 前単元のファイルがなくても始められます。
+  en: You can start without the file from the last unit.
+- ja: 困ったときのヒント
+  en: Hint if you get stuck
+- ja: 3. 結果を比べる
+  en: 3. Compare the results
+- ja: 最初に自分の予想を書き、操作して確かめた後で期待結果を確認してください。
+  en: Write your prediction first and try it. Then look at the expected result.
+- ja: 試す条件
+  en: What to try
+- ja: 予想と実際
+  en: Prediction and result
+- ja: 予想／実際
+  en: Prediction / result
+- ja: ：予想／実際
+  en: ': prediction / result'
+- ja: 期待する結果
+  en: Expected result
+- ja: 統合課題
+  en: Combined task
+- ja: 自分で応用する
+  en: Use it in your own way
+- ja: 計画の参考
+  en: Help with your plan
+- ja: 完成例（自分で試した後に）
+  en: Finished sample (after you try it yourself)
+- ja: 4. 確認して記録する
+  en: 4. Check and record
+- ja: 変更点・理由／自分の言葉で説明
+  en: What you changed and why / explain in your own words
+- ja: 学習記録をテキストで保存
+  en: Save your learning record as text
+- ja: このページの入力は自動保存されません。記録は端末に保存できます。
+  en: 'What you type on this page isn''t saved automatically. You can save the record on your device. '
+- ja: 計画書を次の単元で使います。
+  en: You'll use the plan in the next unit.
+- ja: 作品は別にSB3として保存し、再度読み込んで確かめます。
+  en: Save your project separately as an SB3, and open it again to check.
+- ja: ← 前の実習
+  en: ← Previous practice
+- ja: 次の実習 →
+  en: Next practice →
+- ja: 次に学ぶ講座
+  en: Courses to take next

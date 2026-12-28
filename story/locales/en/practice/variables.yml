@@ -1,0 +1,35 @@
+strings:
+- ja: 設定と更新
+  en: Setting and updating
+- ja: 現在の値を読む、0で初期化する、1ずつ増やす
+  en: Reading the current value, resetting it to 0 and adding 1 at a time
+- ja: 変数カテゴリで『変数を作る』を選び、案内回数という名前を付ける。スプライト間で共有する『すべてのスプライト用』を選ぶ。表示のチェックを入れる。
+  en: Choose "Make a Variable" in Variables and name it guide count. Choose "For all sprites", so that sprites can share it. Turn on the check mark that displays it.
+- ja: 旗の位置初期化に「案内回数を0にする」を追加。別のクリック帽子の下に「案内回数を1ずつ変える」をつなぐ。
+  en: Add "set guide count to 0" to the flag script that sets the position. Join "change guide count by 1" under a separate click hat.
+- ja: 旗→0回、1回、続けて3回まで、旗を再度押す。表示を記録する。
+  en: Press the flag, then click 0 times, once, and on to 3 times. Press the flag again. Write down the display.
+- ja: 増加量を2にして旗後2回クリック。さらに『2にする』に置き換え、同じ操作で結果を比較する。必要なら変数の丸いブロックを発話の入力に入れて読む。
+  en: Change by 2, press the flag and click twice. Then replace it with "set to 2" and compare the result of the same steps. If you like, put the round variable block in a say block to read it.
+- ja: 初回の旗、クリック1回
+  en: First flag, 1 click
+- ja: 0、1
+  en: 0, 1
+- ja: 合計3回、旗
+  en: 3 clicks in all, then the flag
+- ja: 3、0
+  en: 3, 0
+- ja: 増加量2と設定値2を比較（2クリック）
+  en: Compare change by 2 with set to 2 (2 clicks)
+- ja: 増加なら4、設定なら2
+  en: 4 with change, 2 with set
+- ja: 変数名を全ブロックで一致させる。0にする命令はクリックではなく旗の下。
+  en: Use the same variable name in every block. The command that sets 0 goes under the flag, not under the click.
+- ja: 別の変数『案内先』を作って『駅』など文字列を設定し発話に使う。数を増やす変数と役割の違いを言葉にする。
+  en: Make another variable "destination", set it to text such as "station" and use it in a message. Say how its job differs from the variable that counts.
+- ja: 変数を作り、設定・更新・読み取りを区別できる。
+  en: I can make a variable and tell setting, updating and reading apart.
+- ja: 0・1・複数回操作・再開始の値を記録できる。
+  en: I can write down the value for 0, 1 and several clicks and after a restart.
+- ja: 数値と文字列を必要に応じて使い分けられる。
+  en: I can use numbers and text where each one fits.

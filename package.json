@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "check:chapter-scroll": "pura-guides check:chapter-scroll --require-multiple",
+    "check:locales": "pura-guides check:locales",
     "build": "node scripts/materials.mjs && pura-guides prepare && pura-guides build && node scripts/finish.mjs",
     "figures:guide": "node scripts/render-guide-figures.mjs",
     "check:variable-panel": "pura-guides check:variable-panel --hint 上の「変数」 --expect-visible 8",
@@ -10,7 +11,7 @@
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.136",
-    "@kubohiroya/turbowarp-plus-guides-template": "0.10.0"
+    "@kubohiroya/turbowarp-plus-guides-template": "0.13.1"
   },
   "devDependencies": {
     "playwright": "1.64.1",

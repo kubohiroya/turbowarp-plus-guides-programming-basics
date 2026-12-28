@@ -1,0 +1,575 @@
+# 図の中の言葉。diagrams は scripts/figures.mjs の図、results は npm run figures:guide の図です。
+diagrams:
+- ja: 進む (20)
+  en: move forward (20)
+- ja: 進む (50)
+  en: move forward (50)
+- ja: 進む (-20)
+  en: move forward (-20)
+- ja: 定義 進む (距離)
+  en: define move forward (distance)
+- ja: (距離) 歩 動かす
+  en: move (distance) steps
+- ja: 距離は呼び出すたびに渡された値
+  en: distance is the value given in each call
+- ja: 聞いて待つ → 答え
+  en: ask and wait → answer
+- ja: 答え = 駅 ?
+  en: answer = station ?
+- ja: はい
+  en: 'yes'
+- ja: いいえ
+  en: 'no'
+- ja: 答え = 公園 ?
+  en: answer = park ?
+- ja: 駅は右です
+  en: The station is on the right
+- ja: 公園は左です
+  en: The park is on the left
+- ja: 駅か公園と入力してね
+  en: Please type station or park
+- ja: 空欄や「えき」は、右下の案内になる
+  en: Nothing typed or "the station" leads to the lower right
+- ja: 入力と反応
+  en: Input and reaction
+- ja: 値と初期化
+  en: Values and reset
+- ja: 条件・分担
+  en: Conditions, jobs
+- ja: 各段階：実行 → 比較 → 保存
+  en: 'At each step: run → compare → save'
+- ja: 制作版SB3
+  en: SB3 of the full version
+- ja: 通常・境界・再開始を試す
+  en: Test the usual case, boundary and restart
+- ja: クリック
+  en: Click
+- ja: 偽
+  en: 'false'
+- ja: 真
+  en: 'true'
+- ja: x=-50 または 0
+  en: x = -50 or 0
+- ja: 中央・西側です
+  en: Center or west side
+- ja: 東側です
+  en: East side
+- ja: 右へ30歩 → (-90,0)
+  en: 30 steps right → (-90,0)
+- ja: 向き：90度＝右、0度＝上
+  en: 'Direction: 90 = right, 0 = up'
+- ja: 旗の処理
+  en: Flag script
+- ja: クリックの処理
+  en: Click script
+- ja: 少し進んで案内
+  en: step and guide
+- ja: 定義 少し進んで案内
+  en: define step and guide
+- ja: 30歩動かす
+  en: move 30 steps
+- ja: こちらです と言う
+  en: say This way
+- ja: 呼び出し側は共通の定義を使う
+  en: Both calls use the same definition
+- ja: 旗 → クリック2回 → 旗
+  en: Flag → 2 clicks → flag
+- ja: 期待：回数0
+  en: 'Expected: count 0'
+- ja: 実際：回数2
+  en: 'Actual: count 2'
+- ja: 原因の推定 → 最小修正
+  en: Likely cause → smallest fix
+- ja: 同じ手順＋0・1・複数回で再テスト
+  en: 'Test again: same steps, then 0, 1 and several clicks'
+- ja: 話してから動く
+  en: Talk, then move
+- ja: 動いてから話す
+  en: Move, then talk
+- ja: 緑旗が押されたとき
+  en: when green flag clicked
+- ja: こんにちは と2秒言う
+  en: say Hello for 2 seconds
+- ja: 先に発話、次に移動
+  en: Talks first, then moves
+- ja: 先に移動、次に発話
+  en: Moves first, then talks
+- ja: 4回繰り返す
+  en: repeat 4
+- ja: 終了
+  en: End
+- ja: ずっと
+  en: forever
+- ja: 駅 → 公園
+  en: station → park
+- ja: 駅 → 公園 → …
+  en: station → park → …
+- ja: 赤い停止ボタン
+  en: Red stop button
+- ja: 動作を止める
+  en: stops it
+- ja: 帽子ブロックは互いにつながない
+  en: Don't join the hat blocks to each other
+- ja: 右キーのイベント
+  en: right key event
+- ja: xを30増やす
+  en: add 30 to x
+- ja: 左キーのイベント
+  en: left key event
+- ja: xを30減らす
+  en: take 30 from x
+- ja: クリックのイベント
+  en: click event
+- ja: 案内を言う
+  en: say the message
+- ja: 旗 → 初期位置（-120, 0）へ戻る
+  en: Flag → back to the start (-120, 0)
+- ja: 項目番号
+  en: Item number
+- ja: 値
+  en: Value
+- ja: 駅
+  en: station
+- ja: 公園
+  en: park
+- ja: 長さ = 3　　1番目 = 駅
+  en: length = 3, item 1 = station
+- ja: 旗 → すべて削除 → 長さ 0
+  en: Flag → delete all → length 0
+- ja: 回数=3
+  en: count = 3
+- ja: 中止=1
+  en: stopped = 1
+- ja: または
+  en: or
+- ja: かつ
+  en: and
+- ja: 終了：回数=3 または 中止=1
+  en: 'End: count = 3 or stopped = 1'
+- ja: 更新：回数<3 かつ 中止=1ではない
+  en: 'Update: count < 3 and not stopped = 1'
+- ja: 案内ロボット
+  en: guide robot
+- ja: 案内板
+  en: sign
+- ja: 「案内」を送る
+  en: broadcast guide
+- ja: 「案内」を受け取る
+  en: when I receive guide
+- ja: 合図
+  en: signal
+- ja: 別名の合図なら反応しない
+  en: 'Other names: no reaction'
+- ja: 答えを押す
+  en: Press an answer
+- ja: 正誤を判定
+  en: Right or wrong?
+- ja: 結果を表示
+  en: Show the result
+- ja: 必要なデータ：得点（初期値0）
+  en: 'Data needed: score (starts at 0)'
+- ja: 部品または案内担当を決める
+  en: Decide on blocks or who guides
+- ja: 通常：正解・不正解／境界：0点
+  en: 'Usual: right, wrong / Boundary: score 0'
+- ja: 再開始：得点0、最初の問題
+  en: 'Restart: score 0, first question'
+- ja: 改善前のSB3
+  en: SB3 before
+- ja: 終了後の操作が不明
+  en: Unclear what to do next
+- ja: 改善後のSB3
+  en: SB3 after
+- ja: 旗で再開と表示
+  en: Says how to restart
+- ja: 試用：迷った点
+  en: 'Trial: where they got lost'
+- ja: 観察結果を記録
+  en: Write down what you saw
+- ja: 同じ条件で再試用
+  en: Try again, same conditions
+- ja: 効果・残った課題
+  en: What's better, what's left
+- ja: 前後のSB3と記録を残す
+  en: Keep both SB3s and your notes
+- ja: 改善版を開き直して確認
+  en: Open the improved version again and check
+- ja: 1から3までの
+  en: pick random
+- ja: 乱数
+  en: 1 to 3
+- ja: 行き先番号
+  en: place number
+- ja: 例：2
+  en: 'Example: 2'
+- ja: 公園の絵
+  en: park picture
+- ja: 公園へ行こう
+  en: Let's go to the park
+- ja: 番号
+  en: Number
+- ja: 絵
+  en: Picture
+- ja: セリフ
+  en: Words
+- ja: 駅へ行こう
+  en: Let's go to the station
+- ja: 図書館
+  en: library
+- ja: 図書館へ行こう
+  en: Let's go to the library
+- ja: 絵とセリフで別々に選ぶと、食い違うことがある
+  en: If you pick them separately, the picture and the words can differ
+- ja: 同じ命令を4組
+  en: The same pair 4 times
+- ja: 繰り返しでまとめる
+  en: Grouped with repeat
+- ja: 20歩→待つ
+  en: 20 steps → wait
+- ja: 20歩動かす
+  en: move 20 steps
+- ja: 0.3秒待つ
+  en: wait 0.3 seconds
+- ja: 駅に触れてから離れるまで
+  en: From touching the station to leaving it
+- ja: 触れている
+  en: touching
+- ja: ずっと調べる
+  en: Check always
+- ja: 数えすぎ
+  en: Too many
+- ja: 離れるまで待つ
+  en: wait until it leaves
+- ja: 1回
+  en: once
+- ja: 右へ進むほど時間がたつ
+  en: Time goes from left to right
+- ja: 操作
+  en: Action
+- ja: 設定/更新
+  en: Set / update
+- ja: 回数
+  en: Count
+- ja: 旗
+  en: Flag
+- ja: 0にする
+  en: set to 0
+- ja: 1ずつ変える
+  en: change by 1
+- ja: 「1にする」は毎回1。「1ずつ変える」は加算。
+  en: '"set to 1" is always 1. "change by 1" adds 1.'
+- ja: 同じ命令、違う順番
+  en: Same commands, different order
+- ja: 旗から始まる2つの命令の順を入れ替える
+  en: Swapping the order of two commands that start from the flag
+- ja: 位置と向き
+  en: Position and direction
+- ja: x・yの座標と右・上の方向を比較
+  en: Comparing the x and y coordinates with the directions right and up
+- ja: 入力ごとに別スクリプト
+  en: A script for each input
+- ja: 右・左・クリックが異なる役割のスクリプトを始める
+  en: Right, left and click each start a script with its own job
+- ja: 4回の繰り返し
+  en: Repeating 4 times
+- ja: 20歩と0.3秒待つを4回。動作と到着点を比較
+  en: Move 20 steps and wait 0.3 seconds, 4 times. Comparing the action and where it arrives
+- ja: 回数指定とずっと
+  en: A set count and forever
+- ja: 指定回数の後で終わるのか、停止まで続くのか
+  en: Whether it ends after a set count or goes on until it's stopped
+- ja: 条件が真か偽か
+  en: Is the condition true or false?
+- ja: x座標が0より大きい時だけ東側
+  en: It's the east side only when the x position is greater than 0
+- ja: 設定と更新
+  en: Setting and updating
+- ja: 現在の値を読む、0で初期化する、1ずつ増やす
+  en: Reading the current value, resetting it to 0 and adding 1 at a time
+- ja: 終了条件と更新条件
+  en: Conditions for ending and updating
+- ja: または／かつの違い、終了後の更新防止
+  en: The difference between or and and, and preventing updates after the end
+- ja: 送る側と受け取る側
+  en: Sender and receiver
+- ja: 同じ名前のメッセージを選んで処理を分担
+  en: Sharing the work by choosing a message with the same name
+- ja: 順番・項目番号・長さ
+  en: Order, item number and length
+- ja: 駅を2回、公園を1回追加すると重複して3項目
+  en: Adding station twice and park once gives 3 items, with the same value twice
+- ja: 重複した処理を一つに
+  en: One place for repeated steps
+- ja: 定義を1箇所変えると2箇所の呼び出しに反映
+  en: Changing one definition changes both calls
+- ja: 引数：入力による動作の違い
+  en: 'Arguments: input changes the move'
+- ja: 20、50、0、負の距離を同じ定義で使う
+  en: Using 20, 50, 0 and a negative distance with the same definition
+- ja: 予想と実際を比較して修正
+  en: Compare, then fix
+- ja: 旗で初期化されない不具合を再現・推定・再テスト
+  en: Reproducing the bug where the flag doesn't reset the count, finding the cause and testing again
+- ja: 触れている間と、触れた瞬間
+  en: While touching and the first touch
+- ja: 駅に触れてから離れるまでの時間。ずっと調べると何度も増え、離れるまで待つと1回だけ増える
+  en: The time from touching the station to leaving it. Checking all the time counts many times. Waiting until it leaves counts only once
+- ja: 答えを順に比べる
+  en: Compare the answer in order
+- ja: 質問の答えを駅、公園と順に比べ、どちらでもなければ入力のしかたを伝える
+  en: Comparing the answer with station, then park, and explaining how to type it if it's neither
+- ja: 選んだ番号を一度だけ残す
+  en: Pick a number once and keep it
+- ja: 乱数を変数に一度だけ入れ、同じ番号で絵とセリフを選ぶ
+  en: Putting a random number in a variable once, and choosing the picture and the words by the same number
+- ja: 計画：入力 → 処理 → 結果
+  en: 'Plan: input → steps → result'
+- ja: クイズの例。最小の機能とテスト条件を先に決める
+  en: A quiz as an example. Deciding the smallest feature and the test conditions first
+- ja: 最小版から制作版へ
+  en: From smallest to full version
+- ja: 機能を一つ足すごとに実行・確認・保存
+  en: Run, check and save each time you add a feature
+- ja: 試用の前後を記録する
+  en: Before and after the trial
+- ja: 同じ条件で比較し、改善版を別名保存
+  en: Comparing under the same conditions, and saving the improved version under another name
+results:
+- ja: 案内ロボットのコード
+  en: Code of the guide robot
+- ja: 案内板のコード
+  en: Code of the sign
+- ja: '長さ '
+  en: 'length '
+- ja: 話してから、動く
+  en: Talk, then move
+- ja: 上の場面では出発点のロボットが「こんにちは」と話し、下の場面ではセリフが消えて30歩右へ動いている。
+  en: In the upper scene the robot says "Hello" at the start. In the lower scene the words are gone and it has moved 30 steps to the right.
+- ja: ① 話している間
+  en: 1. While talking
+- ja: ② 話し終わった後
+  en: 2. After talking
+- ja: 入れ替えた後のブロックと結果
+  en: The blocks after the swap, and the result
+- ja: 「30歩動かす」が帽子のすぐ下、「こんにちはと2秒言う」がその下にある。ロボットは30歩右へ動いた場所で「こんにちは」と話している。
+  en: '"move 30 steps" is right under the hat, with "say Hello for 2 seconds" below it. The robot is saying "Hello" 30 steps to the right.'
+- ja: 同じ出発点から試した結果
+  en: Result from the same start
+- ja: 位置を変えた後のブロックと結果
+  en: The blocks after changing the position, and the result
+- ja: 「x座標を100、y座標を60にする」に変わったブロックと、ステージの右上寄りの(130, 60)にいるロボット。
+  en: 'The block now says "go to x: 100 y: 60", and the robot is at (130, 60), toward the upper right of the stage.'
+- ja: x が 130、y が 60
+  en: x is 130, y is 60
+- ja: 向きを0度にした後のブロックと結果
+  en: The blocks after setting the direction to 0, and the result
+- ja: 「0度に向ける」に変わったブロックと、(100, 90)にいるロボット。
+  en: The block now says "point in direction 0", and the robot is at (100, 90).
+- ja: x が 100、y が 90
+  en: x is 100, y is 90
+- ja: 右キーのスクリプトを1回動かした結果
+  en: Result of running the right key script once
+- ja: 上の場面はx=-120、下の場面はx=-90にいるロボット。
+  en: The robot is at x = -120 in the upper scene and at x = -90 in the lower scene.
+- ja: ① x は -120
+  en: 1. x is -120
+- ja: ② x は -90
+  en: 2. x is -90
+- ja: 右だけを60にした後のブロックと結果
+  en: The blocks after changing only right to 60, and the result
+- ja: 右向き矢印の「x座標を60ずつ変える」と、左向き矢印の「x座標を-30ずつ変える」。右と左を1回ずつ動かしたロボットはx=-90にいる。
+  en: The right arrow has "change x by 60" and the left arrow has "change x by -30". After one right and one left, the robot is at x = -90.
+- ja: 右1回・左1回で x は -90
+  en: '1 right, 1 left: x is -90'
+- ja: 6回に変えた後のブロックと結果
+  en: The blocks after changing the count to 6, and the result
+- ja: 「6回繰り返す」に変わったブロックと、x=0にいるロボット。
+  en: The block now says "repeat 6", and the robot is at x = 0.
+- ja: x が 0
+  en: x is 0
+- ja: 待つブロックを外に出した後
+  en: After moving the wait outside
+- ja: 「6回繰り返す」の中は「20歩動かす」だけになり、「0.3秒待つ」は繰り返しの下につながっている。ロボットは同じx=0にいる。
+  en: Only "move 20 steps" is left inside "repeat 6", and "wait 0.3 seconds" is joined below the repeat. The robot is at the same x = 0.
+- ja: 着く場所は同じ x が 0
+  en: 'Same place: x is 0'
+- ja: ずっとの中を順に繰り返す
+  en: Repeating what's inside forever
+- ja: 上の場面は「駅はこちら」、下の場面は「公園はこちら」と話すロボット。
+  en: The robot says "Station this way" in the upper scene and "Park this way" in the lower scene.
+- ja: ① 駅の案内
+  en: 1. Station message
+- ja: ② 公園の案内 → ①へ戻る
+  en: 2. Park message → back to 1
+- ja: 「ずっと」の下にはつながらない
+  en: Nothing joins below "forever"
+- ja: 「ずっと」の中には「駅はこちらと1秒言う」だけが残り、「公園はこちらと1秒言う」は離れて置かれている。ずっとの下側には次をつなぐ出っぱりがない。
+  en: Only "say Station this way for 1 seconds" is left inside "forever", and "say Park this way for 1 seconds" is lying apart. The bottom of forever has no bump for a next block.
+- ja: 条件が偽のとき
+  en: When the condition is false
+- ja: x=-120にいるロボットが「中央・西側です」と話している。
+  en: The robot at x = -120 is saying "Center or west side".
+- ja: -120 ＞ 0 は偽
+  en: -120 > 0 is false
+- ja: 出発点を変えた後のブロックと結果
+  en: The blocks after changing the start, and the result
+- ja: 「x座標を60、y座標を0にする」に変わったブロックと、x=60で「東側です」と話すロボット。
+  en: 'The block now says "go to x: 60 y: 0", and the robot at x = 60 is saying "East side".'
+- ja: 60 ＞ 0 は真
+  en: 60 > 0 is true
+- ja: 「ずつ変える」を3回動かした結果
+  en: Result of running "change by" 3 times
+- ja: 単体の完成例で、ステージ左上に案内回数が3と表示されている。
+  en: In the sample project on its own, guide count shows 3 at the upper left of the stage.
+- ja: クリック3回の後
+  en: After 3 clicks
+- ja: 「にする」と「ずつ変える」の違い
+  en: The difference between "set" and "change"
+- ja: 「案内回数を0にする」と「案内回数を1ずつ変える」のブロック。ステージの案内回数は3から0に戻っている。
+  en: The blocks "set guide count to 0" and "change guide count by 1". Guide count on the stage has gone from 3 back to 0.
+- ja: もう一度始めた後
+  en: After starting again
+- ja: 回数の条件で終わる
+  en: Ending by the count
+- ja: 案内回数が3、中止が0で、ロボットが「案内終了」と話している。
+  en: Guide count is 3 and stopped is 0, and the robot is saying "Guide finished".
+- ja: 案内回数 = 3 が真
+  en: guide count = 3 is true
+- ja: 中止の条件で終わる
+  en: Ending by stopping
+- ja: 案内回数が0、中止が1で、ロボットが「案内終了」と話している。
+  en: Guide count is 0 and stopped is 1, and the robot is saying "Guide finished".
+- ja: 中止 = 1 が真
+  en: stopped = 1 is true
+- ja: 5回にするために直す二か所
+  en: The two places to change for 5 guides
+- ja: 終わる条件の「案内回数＝5」と、数える条件の「案内回数＜5」が赤い枠で囲まれている。
+  en: '"guide count = 5" in the end condition and "guide count < 5" in the counting condition have red frames.'
+- ja: 二か所とも5にした結果
+  en: Result with both set to 5
+- ja: 案内ロボットが送り、案内板が話す
+  en: The guide robot sends and the sign talks
+- ja: 右上の案内板が「駅は右です」と話し、左のロボットは話していない。
+  en: The sign at the upper right is saying "The station is on the right". The robot on the left isn't talking.
+- ja: 話すのは受け取った案内板
+  en: The sign that received it talks
+- ja: 送る側と受け取る側
+  en: Sender and receiver
+- ja: 上は案内ロボットの「案内を送る」、下は案内板の「案内を受け取ったとき」。どちらもメッセージ名は「案内」。
+  en: '"broadcast guide" of the guide robot is above and "when I receive guide" of the sign is below. The message name is "guide" in both.'
+- ja: 追加した順に並んだリスト
+  en: A list in the order you added
+- ja: 訪問記録のリストに、1番目が駅、2番目が駅、3番目が公園と並んでいる。長さは3。
+  en: In the list visits, item 1 is station, item 2 is station and item 3 is park. The length is 3.
+- ja: 2回と1回の後
+  en: After 2 clicks and 1 key
+- ja: 3番目を話すように変えた後
+  en: After changing it to say item 3
+- ja: スペースキーのスクリプトの「訪問記録の3番目」が赤い枠で囲まれ、ロボットが「公園」と話している。
+  en: '"item 3 of visits" in the space key script has a red frame, and the robot is saying "park".'
+- ja: 3番目は公園
+  en: Item 3 is park
+- ja: 一つの定義と二か所の呼び出し
+  en: One definition and two calls
+- ja: 「定義 少し進んで案内」と、旗のスクリプト、クリックのスクリプトにある「少し進んで案内」二か所が赤い枠で囲まれている。
+  en: '"define step and guide", and red frames around the two "step and guide" blocks in the flag script and the click script.'
+- ja: 定義を一か所直した後のブロックと結果
+  en: The blocks after changing one place in the definition, and the result
+- ja: 「定義 少し進んで案内」の中が「60歩動かす」に変わっている。二つの呼び出しを1回ずつ動かしたロボットはx=0にいる。
+  en: '"define step and guide" now has "move 60 steps". After running each of the two calls once, the robot is at x = 0.'
+- ja: 60歩を2回で x は 0
+  en: '60 steps twice: x is 0'
+- ja: 渡す値を変えた後のブロックと結果
+  en: The blocks after changing the value you give, and the result
+- ja: 旗のスクリプトは「進む80」、クリックのスクリプトは「進む50」。ロボットはx=-40にいる。
+  en: The flag script has "move forward 80" and the click script has "move forward 50". The robot is at x = -40.
+- ja: -120 から 80歩
+  en: 80 steps from -120
+- ja: 「距離」を使わない定義にした場合
+  en: A definition that doesn't use "distance"
+- ja: 「定義 進む 距離」の中が「30歩動かす」になっている。20を渡したロボットはx=-90にいる。
+  en: '"define move forward distance" has "move 30 steps" inside. The robot was given 20 but is at x = -90.'
+- ja: 20を渡しても30歩
+  en: Given 20, moves 30 steps
+- ja: 初期化がないとき
+  en: Without the reset
+- ja: 「案内回数を0にする」がない開始時のスクリプトと、案内回数が2のまま残ったステージ。
+  en: The start script without "set guide count to 0", and the stage where guide count is still 2.
+- ja: 始め直しても2のまま
+  en: Started again, but still 2
+- ja: 初期化を戻したとき
+  en: With the reset back in place
+- ja: 「案内回数を0にする」が戻ったスクリプトと、案内回数が0になったステージ。
+  en: The script with "set guide count to 0" back in it, and the stage where guide count is 0.
+- ja: 同じ手順で0に戻る
+  en: Same steps, back to 0
+- ja: 触れた瞬間に1回だけ数える
+  en: Counting only once, at the moment it touches
+- ja: ロボットが駅に触れて「着きました」と話し、到着回数は1。
+  en: The robot is touching the station and saying "We're here", and arrivals is 1.
+- ja: 右へ5回進んだところ
+  en: After 5 moves to the right
+- ja: 「離れるまで待つ」を外した場合
+  en: Without the wait until it leaves
+- ja: 「ずっと」の中に「駅に触れたではないまで待つ」がない。駅に触れたまま3秒ほど待つと、到着回数は3になっている。
+  en: '"forever" has no "wait until not touching station?". After about 3 seconds of touching the station, arrivals is 3.'
+- ja: 止まったまま3秒ほど
+  en: About 3 seconds, standing still
+- ja: 質問に「駅」と答える
+  en: Answering "station"
+- ja: 上の場面はロボットの質問と、下の入力欄に入れた「駅」。下の場面は「駅は右です」と話すロボット。
+  en: In the upper scene, the robot's question and "station" typed in the box at the bottom. In the lower scene, the robot is saying "The station is on the right".
+- ja: ① 入力する
+  en: 1. Typing the answer
+- ja: ② 答えた後
+  en: 2. After the answer
+- ja: 「えき」と答えた場合
+  en: When you answer "the station"
+- ja: 「答え＝駅」と「答え＝公園」が赤い枠で囲まれ、ロボットは「駅か公園と入力してね」と話している。
+  en: '"answer = station" and "answer = park" have red frames, and the robot is saying "Please type station or park".'
+- ja: 「えき」はどちらとも違う
+  en: '"the station" matches neither'
+- ja: 番号・絵・セリフがそろう
+  en: The number, the picture and the words match
+- ja: 行き先番号が3で図書館の絵とセリフ、行き先番号が1で駅の絵とセリフになっている。
+  en: With place number 3, the picture and the words are the library. With place number 1, they're the station.
+- ja: 番号が3のとき
+  en: When the number is 3
+- ja: 番号が1のとき
+  en: When the number is 1
+- ja: 確かめるために番号を固定した後
+  en: After fixing the number for a check
+- ja: 「行き先番号を2にする」に変わったブロックと、公園の絵で「公園へ行こう」と話す案内板。
+  en: The block now says "set place number to 2", and the sign has the park picture and is saying "Let's go to the park".
+- ja: いつも番号は2
+  en: The number is always 2
+- ja: 乱数を二回使った場合
+  en: Using a random number twice
+- ja: 「行き先番号を1から3までの乱数にする」と「コスチュームを1から3までの乱数にする」が赤い枠。番号は1で「駅へ行こう」と話しているが、絵は図書館。
+  en: '"set place number to pick random 1 to 3" and "switch costume to pick random 1 to 3" have red frames. The number is 1 and it''s saying "Let''s go to the station", but the picture is the library.'
+- ja: 絵とセリフが食い違う
+  en: The picture and the words differ
+- ja: いちばん小さい入力と結果
+  en: The smallest input and result
+- ja: 「このスプライトが押されたとき」と「入力：クリック → 結果：案内と1秒言う」のスクリプト。ロボットがそのセリフを話している。
+  en: 'A script with "when this sprite clicked" and "say Input: click → Result: guide for 1 seconds". The robot is saying those words.'
+- ja: クリックした結果
+  en: Result of the click
+- ja: 上限を超えたときまで試す
+  en: Testing past the limit
+- ja: 案内回数は3。ロボットは4回目のクリックで「終了」と話している。
+  en: Guide count is 3. The robot is saying "Finished" on the 4th click.
+- ja: 4回目のクリック
+  en: The 4th click
+- ja: 上限を2に変えた後のブロックと結果
+  en: The blocks after changing the limit to 2, and the result
+- ja: 「案内回数＜2」に変わったスクリプト。案内回数は2で、3回目のクリックで「終了」と話している。
+  en: The script now has "guide count < 2". Guide count is 2, and it's saying "Finished" on the 3rd click.
+- ja: 3回目のクリック
+  en: The 3rd click
+- ja: 改善した後のブロックと結果
+  en: The blocks after the improvement, and the result
+- ja: 「でなければ」の中が「終了。旗で再開と1秒言う」になっている。案内回数3で、ロボットがそのセリフを話している。
+  en: The "else" part now has "say Finished. Press the flag to restart for 1 seconds". Guide count is 3, and the robot is saying those words.
+- ja: 同じ手順で比べる
+  en: Comparing with the same steps

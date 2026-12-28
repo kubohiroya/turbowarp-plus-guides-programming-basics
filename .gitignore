@@ -1,3 +1,4 @@
 node_modules/
 app-base/
 docs/
+.tmp/

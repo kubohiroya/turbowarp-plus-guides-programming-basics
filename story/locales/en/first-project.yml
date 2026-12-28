@@ -1,0 +1,104 @@
+strings:
+- ja: はじめてのプログラム
+  en: Your first program
+- ja: 空のコードから緑旗で動く案内ロボットを作る。
+  en: Start with no code and make a guide robot that moves when you press the green flag.
+- ja: 実行順序
+  en: order of steps
+- ja: 一つのスクリプトにつないだ命令は、開始の合図から順に実行される。
+  en: Commands joined in one script run one after another, starting from the start signal.
+- ja: 2つの命令の位置を入れ替え、緑旗を押して違いを観察する。
+  en: Swap the two commands, press the green flag and watch the difference.
+- ja: 「こんにちは」を2秒言ってから30歩動く。順番を逆にするとどうなる？
+  en: The robot says "Hello" for 2 seconds, then moves 30 steps. What happens if you swap the order?
+- ja: 実行順を予想して組み替え、保存・再読込できる。
+  en: You can predict the order, rearrange the blocks, and save and reopen your project.
+- ja: なし。スプライト・画面・保存は本単元で学ぶ
+  en: Nothing. This unit teaches sprites, the screen and saving
+- ja: こんにちは
+  en: Hello
+lines:
+  motivationLine0:
+    ja: ロボットにあいさつしてほしいな。どうすれば動くの？
+    en: I want the robot to say hello. How do I make it move?
+  motivationLine1:
+    ja: コンピューターにしてほしいことを、ブロックで組み立てる。それがプログラムだよ。
+    en: You put blocks together to tell the computer what to do. That's a program.
+  motivationLine2:
+    ja: 新しい作品には、すでにネコなどのスプライトがいるね。
+    en: A new project already has a sprite in it, such as a cat.
+  motivationLine3:
+    ja: スプライトは動かす相手、ステージは動く場所。まず相手を選ぼう。
+    en: A sprite is the one you move, and the stage is where it moves. First choose who to move.
+  featureLine0:
+    ja: イベントの黄色いブロックは形が違うね。
+    en: The yellow block in Events has a different shape.
+  featureLine1:
+    ja: 帽子の形はスクリプトの入口。緑の旗が押されたとき、下につないだ命令を上から順に実行するよ。
+    en: The hat shape is where a script begins. When the green flag is clicked, the commands joined below run from top to bottom.
+    figure:
+      alt:
+        ja: 旗から始まる2つの命令の順を入れ替える
+        en: Swapping the order of two commands that start from the flag
+      caption:
+        ja: 同じ命令、違う順番
+        en: Same commands, different order
+  featureLine2:
+    ja: 「こんにちは」と30歩動く命令を別々に置いたら？
+    en: What if I leave "Hello" and the 30-step move apart?
+  featureLine3:
+    ja: 旗につながっていない命令は旗からは実行されない。つないで順番を確かめよう。
+    en: The flag doesn't run commands that aren't joined to it. Join them and check the order.
+  practiceLine0:
+    ja: 先に話して、それから動くと予想したよ。
+    en: I predict it talks first and then moves.
+  practiceLine1:
+    ja: 見た目から「こんにちは と2秒言う」、動きから「30歩動かす」をつなぎ、旗を押そう。
+    en: Join "say Hello for 2 seconds" from Looks and "move 30 steps" from Motion, then press the flag.
+  practiceLine2:
+    ja: 話してから移動した！ 次は逆にしてみる。
+    en: It talked and then moved! Next I'll try the reverse.
+  practiceLine3:
+    ja: ブロックをドラッグして順番を組み替えよう。同じ場所から試すと比べやすいよ。
+    en: Drag the blocks to change the order. It's easier to compare if you start from the same place.
+  guide1Ask:
+    ja: 左が見本のブロックだよ。会話中は旗が話の進行に使われるから、旗の代わりに「実習スタートを送る」をクリックしよう。▼ではなく、文字のところを押してね。ロボットは「ステージ」で見られるよ。
+    en: The sample blocks are on the left. The flag moves the conversation on while we talk, so click "broadcast Start practice" instead of the flag. Click the words, not the ▼. You can see the robot in "Stage".
+  guide1Result:
+    ja: 「こんにちは」と話してから、右へ30歩動いた！
+    en: It said "Hello", then moved 30 steps to the right!
+    figure:
+      alt:
+        ja: 上の場面では出発点のロボットが「こんにちは」と話し、下の場面ではセリフが消えて30歩右へ動いている。
+        en: In the upper scene the robot says "Hello" at the start. In the lower scene the words are gone and it has moved 30 steps to the right.
+      caption:
+        ja: 話してから、動く
+        en: Talk, then move
+  guide2Ask:
+    ja: 今度は「30歩動かす」をつかんで下へ外し、「こんにちは」のすぐ上に差し込もう。それから「実習スタートを送る」をもう一度クリックするよ。
+    en: Now take hold of "move 30 steps", pull it out and put it just above "Hello". Then click "broadcast Start practice" again.
+  guide2Result:
+    ja: 順番が入れかわった。先に動いて、着いた場所で話したよ。図の帽子は、ふつうの作品で使う「旗」だね。
+    en: The order has changed. It moved first and talked where it arrived. The hat in the figure is the "flag" that ordinary projects use.
+    figure:
+      alt:
+        ja: 「30歩動かす」が帽子のすぐ下、「こんにちはと2秒言う」がその下にある。ロボットは30歩右へ動いた場所で「こんにちは」と話している。
+        en: '"move 30 steps" is right under the hat, with "say Hello for 2 seconds" below it. The robot is saying "Hello" 30 steps to the right.'
+      caption:
+        ja: 入れ替えた後のブロックと結果
+        en: The blocks after the swap, and the result
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 逆にしたら、移動してから話した。命令は同じなのにね。
+    en: In reverse, it moved and then talked. And the commands are the same!
+  moreLine1:
+    ja: 一つのスクリプトでは実行順が結果に関係する。他のイベントは別に始まることもあるよ。
+    en: In one script, the order of steps changes the result. Other events can start separately.
+  moreLine2:
+    ja: 作った作品をあとで開けるようにしたい。
+    en: I want to be able to open my project again later.
+  moreLine3:
+    ja: ファイルからSB3を保存し、開き直して旗を押そう。次は出発位置を決めるよ。
+    en: Save an SB3 from the File menu, open it again and press the flag. Next we'll choose the starting place.

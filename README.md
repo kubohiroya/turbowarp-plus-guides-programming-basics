@@ -9,15 +9,16 @@
 - `scripts/materials.mjs`: 上記から共通テンプレート形式の台本、目標、確認課題、独立実習ページを生成。`story/lessons/` と `story/course.json` は教育課程対応の固定証拠としてコミット。
 - `story/guide.json`: とびだすガイドの台詞・指すブロック・操作した結果の図の正本（下記）。
 - `docs/`: ビルド生成物（Pagesへ配布）。会話付き作品は Plus Editor で提供元を確認して再生し、学習者の新規・開始・完成例SB3とは区別する。
-- 日本語の詳細教材・図解・記録課題、英語の単元一覧。日本語の詳細教材の英訳は別工程。
+- `story/locales/en/`: 英語版の訳の正本（下記）。英語版の会話、実習、図解、記録課題は日本語版と同じ構成で `docs/en/` に生成します。
 
 ## 開発
 
-Node.js 24、Python 3.12。共通テンプレート（版は package.json を参照）、紙芝居App 4.0.126と公式ベースのSHA-256を固定。各版の更新は明示的に実施。
+Node.js 24、Python 3.12。共通テンプレート（版は package.json を参照）、紙芝居App 4.0.136と公式ベースのSHA-256を固定。各版の更新は明示的に実施。
 
 ```sh
 npm ci --legacy-peer-deps --ignore-scripts
 npm run build
+npm run check:locales
 npm test
 ```
 
@@ -37,6 +38,19 @@ npm test
 各単元で、いちばん大事な操作と、間違えやすい操作（順番、置き場所、二か所の直し忘れなど）を選びます。会話中は旗と矢印キーが話の進行に使われるので、旗の代わりに一番上の「実習スタートを送る」（全スプライトが始まる）を、キーやクリックの代わりにその帽子の文字の部分をクリックしてもらいます。「実習スタートを受け取ったとき」のクリックではそのスプライトしか始まりません。
 
 図は手で描きません。`npm run figures:guide -- 単元ID` が、実際の Plus Editor で `edit` と `do` のとおりに操作し、その時のブロック・位置・変数・吹き出しからSVGを作ります（先に `npm i --no-save playwright`）。生成したSVGはコミットします。値の変更では済まない「変更後」の作品は `scripts/projects.py` の `edited` に書きます。
+
+## 英語版
+
+[英語版を開く](https://kubohiroya.github.io/turbowarp-plus-guides-programming-basics/en/)
+
+英語版は、日本語の正本に `story/locales/en/` の訳を当てて作ります。`docs/en/` を直接編集しません。
+
+- `<単元ID>.yml`: 会話、実習の作品、目標の訳。`common.yml` は全単元で共通の訳、`course.yml` は講座名と部の名前。
+- `practice/<単元ID>.yml`: 独立実習ページの手順・確認・評価の訳。`practice/page.yml` は実習ページの共通の文、`practice/figures.yml` は図の中の文。
+- `pages/connections.html`: 手書きの「次に学ぶ講座」。
+- `figures/`: 英語の図。`figures/<単元ID>.svg` は `npm run build` が、`figures/guide/` は `npm run figures:guide -- 単元ID --locale=en` が英語のエディターから作ります。どちらもコミットします。
+
+どの訳にも原文 `ja` と訳文 `en` を書きます。日本語の原文を変えたのに訳を直していないと、ビルドが止まります。`npm run check:locales` は、日本語版とのブロック構造の一致、残った日本語、リンクを検査します。
 
 関連: kubohiroya/turbowarp-plus-packages#387、turbowarp-plus-curriculum。
 

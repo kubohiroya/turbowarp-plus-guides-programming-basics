@@ -1,0 +1,109 @@
+strings:
+- ja: 操作に応えて動く
+  en: Respond to input
+- ja: 自分の操作で案内ロボットを左右に動かす。
+  en: Move the guide robot left and right with your own keys.
+- ja: イベント
+  en: event
+- ja: キーを押す、スプライトをクリックするなど、処理を開始する合図。
+  en: A signal that starts a script, such as pressing a key or clicking a sprite.
+- ja: クリックしたときに「案内します」と1秒言う処理を追加する。タップできる場合はクリックを試す。
+  en: Add a script that says "I can guide you" for 1 second on a click. If you can tap, try it as a click.
+- ja: 旗を押すだけで左右に動く？
+  en: Does pressing only the flag move it left and right?
+- ja: 複数の入力イベントを独立したスクリプトで組み、動作の違いを説明する。
+  en: Build scripts for several input events separately, and explain how they behave differently.
+- ja: 01–02：スプライト・旗・座標
+  en: '01–02: sprites, the flag and coordinates'
+- ja: 案内します
+  en: I can guide you
+lines:
+  motivationLine0:
+    ja: ロボットを自分で操作したい。旗だけでは足りないね。
+    en: I want to steer the robot myself. The flag isn't enough.
+  motivationLine1:
+    ja: 入力は使う人からの合図。キーを押したときやスプライトをクリックしたときにも動作を始められるよ。
+    en: Input is a signal from the person using the project. Pressing a key or clicking a sprite can start an action too.
+  motivationLine2:
+    ja: 緑旗の続きに右キーと左キーを置けばいい？
+    en: Do I put the right and left keys after the green flag?
+  motivationLine3:
+    ja: それぞれ帽子の形だから、独立したスクリプトにする。
+    en: Each one is a hat, so make a separate script for each.
+  featureLine0:
+    ja: 右キーならxを30増やして、左キーなら30減らすんだね。
+    en: The right key adds 30 to x, and the left key takes away 30.
+  featureLine1:
+    ja: 動きの『x座標を30ずつ変える』では、今の位置から30足す。左は-30だ。
+    en: '"change x by 30" in Motion adds 30 to the current place. For left, it''s -30.'
+    figure:
+      alt:
+        ja: 右・左・クリックが異なる役割のスクリプトを始める
+        en: Right, left and click each start a script with its own job
+      caption:
+        ja: 入力ごとに別スクリプト
+        en: A script for each input
+  featureLine2:
+    ja: 合図は押したときに処理を始めるんだ。
+    en: So the signal starts the script when I press it.
+  featureLine3:
+    ja: イベントは処理の開始を知らせるできごと。旗が唯一の開始方法ではないよ。
+    en:
+    - 'An '
+    - span:
+        style: keyword
+        text: event
+    - ' is something that tells a script to start. The flag isn''t the only way.'
+  practiceLine0:
+    ja: 右と左の帽子を用意した。まず右を一回押す。
+    en: I have hats for right and left. First I'll press right once.
+  practiceLine1:
+    ja: ステージに操作が届くようにして、短く一回ずつ押そう。連続入力も試せる。
+    en: Click the stage so that it gets your keys, then press them briefly, one at a time. You can try holding a key down too.
+  practiceLine2:
+    ja: クリックした場合には話してもらいたい。
+    en: I want it to talk when I click it.
+  practiceLine3:
+    ja: 三つ目の帽子を使う。それぞれの下につなぐ命令を見比べよう。
+    en: Use a third hat. Compare the commands joined under each one.
+  guide1Ask:
+    ja: まず「実習スタートを送る」で出発点に置き、次に「右向き矢印キーが押されたとき」をクリックしよう。会話中のキーは話の移動に使うから、帽子のクリックで試すよ。
+    en: First put it at the start with "broadcast Start practice", then click "when right arrow key pressed". The keys move the conversation while we talk, so we test by clicking the hat.
+  guide1Result:
+    ja: xが30増えて、-120から-90になった！
+    en: x grew by 30, from -120 to -90!
+    figure:
+      alt:
+        ja: 上の場面はx=-120、下の場面はx=-90にいるロボット。
+        en: The robot is at x = -120 in the upper scene and at x = -90 in the lower scene.
+      caption:
+        ja: 右キーのスクリプトを1回動かした結果
+        en: Result of running the right key script once
+  guide2Ask:
+    ja: 1回で60進むようにしたい。直すのは右向き矢印のほうの、この数字だよ。変えたら、右と左を1回ずつ試そう。
+    en: Now I want 60 steps at a time. The number to change is this one, in the right arrow script. Then try right and left once each.
+  guide2Result:
+    ja: 右は60、左は30。出発点に戻らず、x=-90で止まったよ。左も-60にそろえないとね。
+    en: Right is 60 and left is 30. It didn't come back to the start but stopped at x = -90. Left has to be -60 too.
+    figure:
+      alt:
+        ja: 右向き矢印の「x座標を60ずつ変える」と、左向き矢印の「x座標を-30ずつ変える」。右と左を1回ずつ動かしたロボットはx=-90にいる。
+        en: The right arrow has "change x by 60" and the left arrow has "change x by -30". After one right and one left, the robot is at x = -90.
+      caption:
+        ja: 右だけを60にした後のブロックと結果
+        en: The blocks after changing only right to 60, and the result
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 右を押してから左を押したら元の位置、クリックで案内が出た。
+    en: I pressed right and then left, and it came back. A click showed the message.
+  moreLine1:
+    ja: 一つの長いスクリプトではなく、合図ごとに役割があるね。
+    en: It isn't one long script. Each signal has its own job.
+  moreLine2:
+    ja: 旗を押した場合は？
+    en: And if I press the flag?
+  moreLine3:
+    ja: 初期位置に戻るスクリプトが始まる。入力の違いを自分の言葉で説明しよう。
+    en: The script that goes back to the start runs. Explain the different inputs in your own words.

@@ -1,0 +1,123 @@
+strings:
+- ja: 試して改善し、作品を残す
+  en: Test, improve and save
+- ja: 試用をもとに作品を改善し、完成版をSB3で残す。
+  en: Improve your project after someone tries it, and keep the finished SB3.
+- ja: 改善
+  en: improvement
+- ja: 試した結果から問題や使いにくさを見つけ、変更すること。
+  en: Finding problems and things that are hard to use from test results, and changing them.
+- ja: 一つ変更して再テストし、SB3を別名保存。開き直し、旗・入力・境界・再開始を確認。
+  en: Change one thing, test again and save the SB3 under another name. Open it again and check the flag, the input, the boundary and a restart.
+- ja: 初めて使う人が迷う操作はない？
+  en: Is there anything that would confuse a first-time user?
+- ja: 自作作品の試用・改善前後の根拠を記録し、保存版を再読込する。
+  en: Write down the trial of your own project and the reasons before and after the improvement, and open the saved version again.
+- ja: 18：自分で作った作品
+  en: '18: the project you made'
+- ja: 案内回数
+  en: guide count
+- ja: 距離
+  en: distance
+- ja: 進む %s
+  en: move forward %s
+- ja: '["距離"]'
+  en: '["distance"]'
+- ja: クリックで案内を3回
+  en: Click me for 3 guides
+- ja: こちらです
+  en: This way
+- ja: 終了。旗で再開
+  en: Finished. Press the flag to restart
+lines:
+  motivationLine0:
+    ja: 自分では動かせるけれど、初めての人も使えるかな。
+    en: I can use it, but can someone who sees it for the first time?
+  motivationLine1:
+    ja: 作った人と初めて使う人では見え方が違う。目的や操作で迷うところを調べよう。
+    en: The person who made it and a first-time user see it differently. Find out where the purpose or the controls are confusing.
+  motivationLine2:
+    ja: まず説明せず他の人に試してもらうね。
+    en: First I'll let someone try it without explaining.
+  motivationLine3:
+    ja: 一人なら別条件の自己テストで代替できる。ただし他者試用とは区別して記録しよう。
+    en: If you're alone, you can test it yourself under other conditions. But write that down separately from a trial by someone else.
+  featureLine0:
+    ja: 案内の終わり方が分かりにくかったみたい。
+    en: It seems it wasn't clear how the guide ends.
+  featureLine1:
+    ja: 起きたことを先に記録し、どこを改善すればよいか考えよう。
+    en:
+    - 'Write down what happened first, then think about which '
+    - span:
+        style: keyword
+        text: improvement
+    - ' to make.'
+    figure:
+      alt:
+        ja: 同じ条件で比較し、改善版を別名保存
+        en: Comparing under the same conditions, and saving the improved version under another name
+      caption:
+        ja: 試用の前後を記録する
+        en: Before and after the trial
+  featureLine2:
+    ja: 終了時にもう一度旗を押すよう表示したらどうかな。
+    en: What if the end message says to press the flag again?
+  featureLine3:
+    ja: 試用した条件を同じにして、変更前と後を比べよう。
+    en: Use the same conditions for the trial, and compare before and after the change.
+  practiceLine0:
+    ja: 改善前のSB3はそのままにして、コピーを編集したよ。
+    en:
+    - 'I kept the SB3 from before the '
+    - span:
+        style: keyword
+        text: improvement
+    - ' and edited a copy.'
+  practiceLine1:
+    ja: 入力、境界、再開始の確認も再度行う。変えなかった機能が壊れていないか確かめよう。
+    en: Check the input, the boundary and a restart again. Make sure that the features you didn't change still work.
+  practiceLine2:
+    ja: 変えた部分だけじゃなく全体を見ておくんだね。
+    en: So I look at the whole project, not only the part I changed.
+  practiceLine3:
+    ja: 使いにくさから考えた変更とテスト結果を記録してね。
+    en: Write down the change that came from what was hard to use, and the test results.
+  guide1Ask:
+    ja: 試した人が「終了」の後で迷っていた。改善したのは、このセリフだよ。4回クリックして確かめよう。上の「変数」を押して「案内回数」を見てね。
+    en: Someone who tried it didn't know what to do after "Finished". This message is what we improved. Click 4 times and check. Press "Variables" at the top and look at "guide count".
+  guide1Result:
+    ja: 「終了。旗で再開」なら、次に何をすればいいか分かるね。
+    en: With "Finished. Press the flag to restart", I know what to do next.
+    figure:
+      alt:
+        ja: 「でなければ」の中が「終了。旗で再開と1秒言う」になっている。案内回数3で、ロボットがそのセリフを話している。
+        en: The "else" part now has "say Finished. Press the flag to restart for 1 seconds". Guide count is 3, and the robot is saying those words.
+      caption:
+        ja: 改善した後のブロックと結果
+        en: The blocks after the improvement, and the result
+  practiceLink:
+    ja: 単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。
+    en: Open your own SB3 from "Build it yourself" in the unit, and improve it.
+  moreLine0:
+    ja: 改善版を別名保存して開き直して動いた。
+    en:
+    - 'I saved the version with the '
+    - span:
+        style: keyword
+        text: improvement
+    - ' under another name, opened it again, and it worked.'
+  moreLine1:
+    ja: どんな作品を作り、何を確かめ、どう改善したか、自分の言葉でまとめよう。
+    en:
+    - 'What did you make, what did you check, and what was your '
+    - span:
+        style: keyword
+        text: improvement
+    - '? Say it in your own words.'
+  moreLine2:
+    ja: 作品を公開しなくてもいい？
+    en: Is it OK not to publish it?
+  moreLine3:
+    ja: もちろん。SB3と説明を自分の端末に残せば十分。次は関心のある専門講座へ進もう。
+    en: Of course. It's enough to keep the SB3 and your notes on your own device. Next, go on to a course that interests you.

@@ -1,0 +1,39 @@
+strings:
+- ja: 選んだ番号を一度だけ残す
+  en: Pick a number once and keep it
+- ja: 乱数を変数に一度だけ入れ、同じ番号で絵とセリフを選ぶ
+  en: Putting a random number in a variable once, and choosing the picture and the words by the same number
+- ja: 開始作品の案内板を選び、「コスチューム」に駅・公園・図書館の3枚があることを確かめる。変数「行き先番号」を使う。
+  en: 'Choose the sign in the starter project and check that "Costumes" has three: station, park and library. You''ll use the variable "place number".'
+- ja: 案内板のクリックに「行き先番号を1にする」をつなぐ。続けて「コスチュームを（行き先番号）にする」を置き、丸い変数を欄に入れる。
+  en: Join "set place number to 1" to the sign's click hat. Then add "switch costume to (place number)", with the round variable in the box.
+- ja: 「もし 行き先番号＝1 なら 駅へ行こう」と1秒言うスクリプトを、2（公園）、3（図書館）の分も続けて作る。1、2、3に変えて、絵とセリフを確かめる。
+  en: Next add "if place number = 1, say Let's go to the station for 1 second", and the same for 2 (park) and 3 (library). Change the number to 1, 2 and 3 and check the picture and the words.
+- ja: 「行き先番号を1にする」の1を「1から3までの乱数」に置き換える。10回クリックし、出た番号と、絵とセリフが合っているかを記録する。
+  en: Replace the 1 in "set place number to 1" with "pick random 1 to 3". Click 10 times. Write down the number, and whether the picture and the words match.
+- ja: 1に固定してクリック
+  en: Fix it to 1 and click
+- ja: 駅の絵、「駅へ行こう」
+  en: Station picture, "Let's go to the station"
+- ja: 2に固定してクリック
+  en: Fix it to 2 and click
+- ja: 公園の絵、「公園へ行こう」
+  en: Park picture, "Let's go to the park"
+- ja: 3に固定してクリック
+  en: Fix it to 3 and click
+- ja: 図書館の絵、「図書館へ行こう」
+  en: Library picture, "Let's go to the library"
+- ja: 乱数で10回クリック
+  en: Random, 10 clicks
+- ja: 1〜3のどれかが出て、絵とセリフがいつも一致する
+  en: 1, 2 or 3 comes up, and the picture and the words always match
+- ja: 乱数は「演算」、「コスチュームを…にする」は「見た目」にある。コスチュームの欄には、名前の代わりに丸い変数を入れる。絵とセリフの両方で同じ「行き先番号」を使う。
+  en: '"pick random" is in Operators and "switch costume to …" is in Looks. Put the round variable in the costume box instead of a name. Use the same "place number" for the picture and the words.'
+- ja: 行き先を一つ増やす。コスチューム、セリフ、乱数の範囲の3か所をそろえ、新しい番号に固定して先に確かめる。
+  en: Add one more place. Change the costume, the words and the range together, and check the new number first by fixing it.
+- ja: 乱数を一度だけ選び、変数に残す理由を説明できる。
+  en: I can explain why I pick the random number once and keep it in a variable.
+- ja: コスチュームとセリフを同じ値で切り替えられる。
+  en: I can switch the costume and the words with the same value.
+- ja: 値を固定した確認と、乱数での確認を使い分けられる。
+  en: I can use both a check with fixed values and a check with random numbers.

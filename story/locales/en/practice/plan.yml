@@ -1,0 +1,35 @@
+strings:
+- ja: 計画：入力 → 処理 → 結果
+  en: 'Plan: input → steps → result'
+- ja: クイズの例。最小の機能とテスト条件を先に決める
+  en: A quiz as an example. Deciding the smallest feature and the test conditions first
+- ja: 題材を案内・クイズ・ゲーム・対話するお話から選ぶ。下の題材例を参考にし、自分の使う人と目的を書く。
+  en: 'Choose a subject: a guide, a quiz, a game or an interactive story. Use the examples below as a guide, and write your own user and purpose.'
+- ja: 入力→処理→結果を短い文で書く。必要な値（初期値も）と、分岐・繰り返し・メッセージまたは定義ブロックの役割を選ぶ。
+  en: Write the input → steps → result in short sentences. Choose the values you need, with their starting values, and what branches, repeats, messages or define blocks will do.
+- ja: 最初に実装する最小の機能と、余裕があれば足す機能を分ける。通常・境界・旗で再開始の具体的な期待結果を決める。
+  en: Separate the smallest feature that you'll make first from the ones you'll add if there's time. Decide exact expected results for the usual case, the boundary and a restart with the flag.
+- ja: 制作計画を記録欄に書き、ダウンロードまたは自分のメモに残す。SB3作成は次単元から。
+  en: Write your plan in the boxes, and download it or keep it in your own notes. You'll make the SB3 in the next unit.
+- ja: 通常の入力
+  en: Usual input
+- ja: 選んだ題材で期待する反応を定義
+  en: Define the reaction you expect for your subject
+- ja: 境界
+  en: Boundary
+- ja: 回数0・上限・誤入力などから適切なものを選ぶ
+  en: 'Choose what fits: a count of 0, the maximum, a wrong input and so on'
+- ja: 旗を押す
+  en: Press the flag
+- ja: 初期値と開始状態を具体的に決める
+  en: Decide the exact starting values and state
+- ja: クイズなら『答えを押す→正誤を比べる→得点とメッセージ』。どれか1問だけでよい。最初から大きな作品を計画しない。
+  en: 'For a quiz: "press an answer → check if it''s right → score and message". One question is enough. Don''t plan a big project from the start.'
+- ja: 同じ題材で、最小版と追加機能付き版の違いを説明する。
+  en: For the same subject, explain the difference between the smallest version and the one with more features.
+- ja: 使う人・目的・入力・処理・結果を自分の言葉で記述できる。
+  en: I can describe the user, the purpose, the input, the steps and the result in my own words.
+- ja: 初期値、制御および分担または部品化を選ぶ理由を記述できる。
+  en: I can write why I chose the starting values, the control, and sharing the work or making blocks.
+- ja: 通常・境界・再開始の期待結果を書き、計画を保存できる。
+  en: I can write the expected results for the usual case, the boundary and a restart, and save the plan.

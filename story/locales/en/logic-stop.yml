@@ -1,0 +1,123 @@
+strings:
+- ja: 条件を組み合わせて終了する
+  en: Combine conditions and finish
+- ja: 3回案内または中止で終了する案内デモを作る。
+  en: Make a guide demo that ends after 3 guides or when it's stopped.
+- ja: 論理演算
+  en: logic
+- ja: かつ・または・ではないで、条件を組み合わせたり反転したりする。
+  en: Combine conditions with and / or, or turn one around with not.
+- ja: 2回で中止、3回達成、終了後の操作と再開始を段階別に確認する。
+  en: 'Check step by step: stopping at 2, reaching 3, and clicking and restarting after the end.'
+- ja: 2回で中止したときも、3回に達したときも終了する？
+  en: Does it end both when you stop it at 2 and when it reaches 3?
+- ja: 基本と応用で終了条件を確認し、発展では終了後の更新を防ぐ。
+  en: Check the end condition in the basic and applied steps, and prevent updates after the end in the advanced step.
+- ja: 04–07：繰り返し・比較・変数の初期化と更新
+  en: '04–07: repeating, comparing, and resetting and updating a variable'
+- ja: 案内回数
+  en: guide count
+- ja: 中止
+  en: stopped
+- ja: クリックで案内・スペースで中止
+  en: 'Click: guide, Space: stop'
+- ja: 案内終了
+  en: Guide finished
+lines:
+  motivationLine0:
+    ja: 3回の案内で終わりにしたいな。
+    en: I want it to finish after 3 guides.
+  motivationLine1:
+    ja: まず案内回数が3に達するまで待つ繰り返しを作ろう。
+    en: First make a loop that waits until guide count reaches 3.
+  motivationLine2:
+    ja: 条件が真になると、中の処理をもう繰り返さないの？
+    en: When the condition is true, does it stop repeating what's inside?
+  motivationLine3:
+    ja: そう。終わった後は次の命令に進める。作品全体の停止とは違うよ。
+    en: Yes. When it ends, it goes on to the next command. That's different from stopping the whole project.
+  featureLine0:
+    ja: 途中で中止したい場合にも終わらせたい。
+    en: I also want it to end when I stop it halfway.
+  featureLine1:
+    ja: 回数が3、または中止が1。どちらか一方が真なら終了する。
+    en: The count is 3, or stopped is 1. It ends if either one is true.
+    figure:
+      alt:
+        ja: または／かつの違い、終了後の更新防止
+        en: The difference between or and and, and preventing updates after the end
+      caption:
+        ja: 終了条件と更新条件
+        en: Conditions for ending and updating
+  featureLine2:
+    ja: 『かつ』は？
+    en: And "and"?
+  featureLine3:
+    ja: 両方が真の場合だけ。『ではない』は真偽を反対にする。図の4通りで確かめよう。
+    en: Only when both are true. "not" turns true and false around. Check the 4 cases in the figure.
+  practiceLine0:
+    ja: 基本版で3回を確認した。次はスペースで中止にするね。
+    en: I checked 3 guides in the basic version. Next I'll stop it with Space.
+  practiceLine1:
+    ja: 旗で中止も0にし、スペースのイベントで1に設定する。終了条件に『または』で追加しよう。
+    en: Set stopped to 0 with the flag too, and to 1 with the Space event. Add it to the end condition with "or".
+  practiceLine2:
+    ja: 途中で中止できた。でも終わってからクリックすると回数が増える。
+    en: I could stop it halfway. But if I click after the end, the count still grows.
+  practiceLine3:
+    ja: クリックは独立したイベントだからね。回数が3未満、かつ中止ではない時だけ増やすよう守りを付けよう。
+    en: The click is a separate event. Add a guard, so that it counts only when the count is less than 3 and it's not stopped.
+  guide1Ask:
+    ja: 「実習スタートを送る」で始めて、「このスプライトが押されたとき」を3回クリックしよう。上の「変数」を押して「案内回数」と「中止」を見てね。
+    en: Start with "broadcast Start practice", then click "when this sprite clicked" 3 times. Press "Variables" at the top and look at "guide count" and "stopped".
+  guide1Result:
+    ja: 3回目で「案内終了」。右側の「中止」は0のままなのに終わったね。
+    en: '"Guide finished" at the 3rd click. "stopped" on the right side is still 0, but it ended.'
+    figure:
+      alt:
+        ja: 案内回数が3、中止が0で、ロボットが「案内終了」と話している。
+        en: Guide count is 3 and stopped is 0, and the robot is saying "Guide finished".
+      caption:
+        ja: 回数の条件で終わる
+        en: Ending by the count
+  guide2Ask:
+    ja: もう一度始めて、今度はすぐに「スペースキーが押されたとき」をクリックしよう。
+    en: Start again, and this time click "when space key pressed" right away.
+  guide2Result:
+    ja: 回数は0でも、中止が1になって終わった。「または」は、どちらか片方が真でいいんだ。
+    en: The count is 0, but stopped became 1 and it ended. With "or", one true side is enough.
+    figure:
+      alt:
+        ja: 案内回数が0、中止が1で、ロボットが「案内終了」と話している。
+        en: Guide count is 0 and stopped is 1, and the robot is saying "Guide finished".
+      caption:
+        ja: 中止の条件で終わる
+        en: Ending by stopping
+  guide3Ask:
+    ja: 最後に、間違えやすいところ。案内を5回に増やすには、この3だけ直せばいいかな？
+    en: Last, an easy mistake. To have 5 guides, is it enough to change this 3?
+  guide3Result:
+    ja: ううん、二か所だ。終わる条件だけ5にすると、回数は「＜ 3」のせいで3で止まって、終われなくなるよ。
+    en: No, there are two places. If only the end condition is 5, "< 3" holds the count at 3 and it can never end.
+    figure:
+      alt:
+        ja: 終わる条件の「案内回数＝5」と、数える条件の「案内回数＜5」が赤い枠で囲まれている。
+        en: '"guide count = 5" in the end condition and "guide count < 5" in the counting condition have red frames.'
+      caption:
+        ja: 5回にするために直す二か所
+        en: The two places to change for 5 guides
+  practiceLink:
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
+    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+  moreLine0:
+    ja: 0回で中止、2回で中止、3回に達した時を比べよう。
+    en: Let's compare stopping at 0, stopping at 2 and reaching 3.
+  moreLine1:
+    ja: 緑旗で毎回初期化し、境界の2と3、終了後の操作を試す。待つ時間は短い間隔で条件を再確認するために入れているよ。
+    en: Reset with the green flag each time, and try the boundary 2 and 3 and clicks after the end. The short wait is there so that the condition is checked again and again.
+  moreLine2:
+    ja: 終わった後にも他のイベントは起こり得るんだ。
+    en: Other events can still happen after the end.
+  moreLine3:
+    ja: だから終了表示だけでなく、値が変わらない仕組みを自分で確かめる。
+    en: So check for yourself that the value doesn't change, not only that the end message appears.
