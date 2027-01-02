@@ -23,28 +23,28 @@ strings:
   en: We're here
 lines:
   motivationLine0:
-    ja: キーでロボットを駅まで動かせた。でも、着いても何も起きないね。
-    en: I moved the robot to the station with the keys. But nothing happens when it arrives.
+    ja: キーでロボットを駅まで連れてきたよ。なのに、着いても何も起きない。駅弁も出ない。
+    en: I got the robot to the station with the keys. But nothing happens. Not even a station lunch box.
   motivationLine1:
-    ja: 駅に着いたことを、作品が自分で気づけるようにしよう。
-    en: Let's make the project notice the arrival by itself.
+    ja: 駅弁は難しいですが、駅に着いたことを、作品が自分で気づけるようにしましょう。
+    en: A lunch box may be difficult, but let us make the project notice the arrival by itself.
   motivationLine2:
-    ja: x座標が60になったら、と比べればいい？
-    en: Could I check whether x is 60?
+    ja: x座標が60になったら着いた、でいいんじゃない？
+    en: Can't I just say it's there when x is 60?
   motivationLine3:
-    ja: 駅を動かしたら数も直すことになるね。相手に触れたかを調べる当たり判定を使おう。
+    ja: それだと、駅を動かすたびに数も直すことになります。相手に触れたかを調べる、当たり判定を使いましょう。
     en:
-    - 'Then you''d have to change the number if you move the station. Use a '
+    - "Then you would have to change the number whenever you move the station. Let us use a "
     - span:
         style: keyword
         text: collision check
-    - ', which finds out whether it''s touching something.'
+    - ", which finds out whether it is touching something."
   featureLine0:
-    ja: 「調べる」の中に、六角形の「…に触れた」があったよ。
-    en: In Sensing there's a six-sided "touching …?".
+    ja: いちいち直すのはやだ！ あ、「調べる」に六角形の「…に触れた」があったよ。
+    en: No way am I fixing it every time! Oh, in Sensing there's a six-sided "touching …?".
   featureLine1:
-    ja: 真か偽を返すから、「もし」にも「まで待つ」にも入れられる。相手は駅を選ぼう。
-    en: It returns true or false, so it fits in "if" and in "wait until". Choose station for it.
+    ja: それです！ 真か偽を返すので、「もし」にも「まで待つ」にも入れられます。相手は駅を選んでくださいね。
+    en: That is the one! It returns true or false, so it fits in "if" and in "wait until". Please choose station for it.
     figure:
       alt:
         ja: 駅に触れてから離れるまでの時間。ずっと調べると何度も増え、離れるまで待つと1回だけ増える
@@ -53,29 +53,29 @@ lines:
         ja: 触れている間と、触れた瞬間
         en: While touching and the first touch
   featureLine2:
-    ja: 「ずっと」の中で、触れたら到着回数を1増やすね。
-    en: Inside "forever", if it's touching, I change arrivals by 1.
+    ja: 「ずっと」の中で、触れたら到着回数を1増やす。これで完成でしょ？
+    en: Inside "forever", if it's touching, change arrivals by 1. Done, right?
   featureLine3:
-    ja: ずっと調べると、触れている間は何度も真になる。何回増えるか予想してから試そう。
-    en: If you check all the time, it's true again and again while they touch. Predict how much it grows, then try.
+    ja: ずっと調べると、触れている間は何度も真になるんです。何回増えるか、予想してから試してみてください。
+    en: If you check all the time, it is true again and again while they touch. Please predict how much it grows, and then try.
   practiceLine0:
-    ja: 駅で止まったら、到着回数がどんどん増えちゃった！
-    en: I stopped at the station, and arrivals went up and up!
+    ja: 駅で止まっただけなのに、到着回数がどんどん増える！ わんこそばみたい！
+    en: I only stopped at the station, and arrivals keeps going up! It's like noodles that keep refilling!
   practiceLine1:
-    ja: 着いた瞬間だけ数えたいね。触れるまで待って、1回数える。その次は？
-    en: You want to count only the moment it arrives. Wait until it touches, count once. And then?
+    ja: 着いた瞬間だけ数えたいですね。触れるまで待って、1回数えます。その次は、どうしましょうか？
+    en: You want to count only the moment it arrives. Wait until it touches, and count once. And what comes next?
   practiceLine2:
-    ja: 駅から離れるまで待つ。離れたら、また最初に戻って待つんだ。
-    en: Wait until it leaves the station. When it has left, go back to the top and wait again.
+    ja: 駅から離れるまで待つ！ 離れたら、また最初に戻って待てばいいんだ。
+    en: Wait until it leaves the station! Then go back to the top and wait again.
   practiceLine3:
-    ja: そのとおり。「ではない」と組み合わせれば、離れるまで待てるよ。
-    en: Exactly. Combine it with "not", and you can wait until it leaves.
+    ja: そのとおりです！ 「ではない」と組み合わせれば、離れるまで待てますよ。
+    en: Exactly! Combine it with "not", and you can wait until it leaves.
   guide1Ask:
-    ja: 見本で確かめよう。「実習スタートを送る」の後で、「右向き矢印キー」のかたまりを5回クリックしてね。上の「変数」を押して「到着回数」を見てね。
-    en: Try it in the sample. After "broadcast Start practice", click the "right arrow key" script 5 times. Press "Variables" at the top and look at "arrivals".
+    ja: 見本で確かめましょう。「実習スタートを送る」の後で、「右向き矢印キー」のかたまりを5回クリックしてください。上の「変数」を押すと、「到着回数」が見られます。
+    en: Let us try it in the sample. After "broadcast Start practice", please click the "right arrow key" script 5 times. Press "Variables" at the top to see "arrivals".
   guide1Result:
-    ja: 駅に触れたら「着きました」。止まったままでも、到着回数は1だ！
-    en: When it touched the station it said "We're here". It's still there, but arrivals is 1!
+    ja: 駅に触れたら「着きました」だって。じっと止まってても、到着回数は1のままだ！
+    en: It touched the station and said "We're here". It's still standing there, but arrivals stays at 1!
     figure:
       alt:
         ja: ロボットが駅に触れて「着きました」と話し、到着回数は1。
@@ -84,11 +84,11 @@ lines:
         ja: 触れた瞬間に1回だけ数える
         en: Counting only once, at the moment it touches
   guide2Ask:
-    ja: ここが数えすぎを防ぐ大事なブロック。いったん外して、もう一度駅まで動かしてみよう。
-    en: This is the important block that prevents counting too much. Take it off for now and move to the station again.
+    ja: ここが、数えすぎを防ぐ大事なブロックです。いったん外して、もう一度駅まで動かしてみてください。
+    en: This is the important block that prevents counting too much. Please take it off for now and move to the station again.
   guide2Result:
-    ja: 止まっているだけなのに、1秒ごとに増えていく！ 「離れるまで待つ」が必要なんだね。
-    en: It only stands there, but the number goes up every second! We need the wait until it leaves.
+    ja: 止まってるだけなのに、1秒ごとに増えてく！ 「離れるまで待つ」、さぼっちゃダメなんだ。
+    en: It's only standing there, but the number goes up every second! You can't skip the wait until it leaves.
     figure:
       alt:
         ja: 「ずっと」の中に「駅に触れたではないまで待つ」がない。駅に触れたまま3秒ほど待つと、到着回数は3になっている。
@@ -97,17 +97,17 @@ lines:
         ja: 「離れるまで待つ」を外した場合
         en: Without the wait until it leaves
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 止まっていても1回。離れて戻ったら2回になった！
-    en: Just 1, even when it stays there. It left and came back, and it was 2!
+    ja: 止まってても1回。離れて戻ったら、ちゃんと2回になった！
+    en: Just 1 while it stands there. It left and came back, and now it's 2!
   moreLine1:
-    ja: 触れているかと、触れた瞬間は別のことだと分かったね。
-    en: Touching, and the moment it starts to touch, are different things.
+    ja: 触れていることと、触れた瞬間は別なんです。電子回路にも、変化の瞬間だけを捉える仕組みが……あ、つい熱くなりました。
+    en: Touching, and the moment it starts to touch, are different things. Electronic circuits also have a way to catch only the moment of change, and... oh, I got too excited.
   moreLine2:
-    ja: ゲームの得点が増えすぎるときも、同じところを調べられそう。
-    en: If the score in a game grows too much, I could check the same place.
+    ja: ゲームで点が入りすぎるのも、これと同じかな？ 見てみよっと。
+    en: When a game gives too many points, is it the same thing? I'll go and look.
   moreLine3:
-    ja: うん。何を1回と数えるのかを先に決めよう。端やマウスポインターに触れたかも調べられるよ。
-    en: Yes. Decide first what counts as once. You can check for the edge and the mouse pointer too.
+    ja: きっと参考になりますよ。何を1回と数えるのかは、先に決めておきましょう。端やマウスポインターに触れたかも調べられます。
+    en: I am sure it will help. Please decide first what counts as once. You can check for the edge and the mouse pointer too.

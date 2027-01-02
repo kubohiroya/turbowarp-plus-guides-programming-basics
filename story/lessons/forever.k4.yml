@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "駅と公園の案内を繰り返したいけど、何回にするか分からない。",
+          "text": "駅と公園の案内を繰り返したいんだけど、何回にするか決めるの、めんどくさい。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -102,14 +102,14 @@
       {
         "Pura.say": {
           "text": [
-            "回数ではなく、止められるまで続ける『",
+            "それなら、回数を決めず、止められるまで続ける『",
             {
               "span": {
                 "style": "keyword",
                 "text": "ずっと"
               }
             },
-            "』があるよ。"
+            "』がありますよ。"
           ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
@@ -127,7 +127,7 @@
                 "text": "ずっと"
               }
             },
-            "ならいつか終わる？"
+            "って言っても、いつかは飽きて終わるんでしょ？"
           ],
           "waitFor": "advance",
           "anchor": "motivationLine2",
@@ -138,7 +138,7 @@
       },
       {
         "Pura.say": {
-          "text": "自分から回数で終わらない。停止操作で止めることができる。",
+          "text": "いいえ、飽きません。回数で終わることはないので、止めるときは停止操作をしてください。",
           "waitFor": "advance",
           "anchor": "motivationLine3",
           "styles": [
@@ -212,7 +212,7 @@
       },
       {
         "Pura.say": {
-          "text": "時間付き発話を入れて、読む時間を確保しよう。",
+          "text": "はい。時間付きの発話を入れて、読む時間を確保しましょう。",
           "waitFor": "advance",
           "anchor": "featureLine1",
           "styles": [
@@ -227,7 +227,7 @@
       },
       {
         "Moko.say": {
-          "text": "時間なしならどうなる？",
+          "text": "時間なしのほうが速くない？ なんでわざわざ待つの？",
           "waitFor": "advance",
           "anchor": "featureLine2",
           "styles": [
@@ -237,7 +237,7 @@
       },
       {
         "Pura.say": {
-          "text": "続けて更新されるので、表示の区別が難しくなる。待つ時間は見る人のためにも大事だ。",
+          "text": "続けて更新されて、表示の区別が難しくなるんです。待つ時間は、見る人への親切でもありますよ。",
           "waitFor": "advance",
           "anchor": "featureLine3",
           "styles": [
@@ -302,7 +302,7 @@
       {
         "Moko.say": {
           "text": [
-            "二つの発話を",
+            "二つのセリフを、",
             {
               "span": {
                 "style": "keyword",
@@ -320,7 +320,7 @@
       },
       {
         "Pura.say": {
-          "text": "旗で開始し、数回の切り替えを見てから赤い停止ボタンで止めよう。",
+          "text": "旗で開始し、数回の切り替えを見てから、赤い停止ボタンで止めてください。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
@@ -331,7 +331,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗をもう一度押したら最初から始まった。",
+          "text": "旗をもう一度押したら、また最初から始まった。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
@@ -342,13 +342,14 @@
       {
         "Pura.say": {
           "text": [
+            "念のためお伝えすると、",
             {
               "span": {
                 "style": "keyword",
                 "text": "ずっと"
               }
             },
-            "が終わったのではなく、実行を止めて再び開始したんだ。"
+            "が終わったのではありません。実行を止めて、もう一度開始したんです。"
           ],
           "waitFor": "advance",
           "anchor": "practiceLine3",
@@ -359,7 +360,7 @@
       },
       {
         "Pura.say": {
-          "text": "「実習スタートを送る」をクリックして、しばらく見ていよう。止めるときは、動いている「ずっと」をクリックするよ。",
+          "text": "「実習スタートを送る」をクリックして、しばらく見ていましょう。止めるときは、動いている「ずっと」をクリックしてくださいね。",
           "waitFor": "advance",
           "anchor": "guide1Ask",
           "styles": [
@@ -372,7 +373,7 @@
       },
       {
         "Moko.say": {
-          "text": "駅、公園、駅、公園……。止めるまで、ずっと続くね。",
+          "text": "駅、公園、駅、公園……。止めるまで、ほんとに続くね。働き者だなあ。",
           "waitFor": "advance",
           "anchor": "guide1Result",
           "styles": [
@@ -387,7 +388,7 @@
       },
       {
         "Pura.say": {
-          "text": "では、この「公園はこちら」を「ずっと」の外へ出して、下につないでみて。",
+          "text": "では、この「公園はこちら」を「ずっと」の外へ出して、下につないでみてください。",
           "waitFor": "advance",
           "anchor": "guide2Ask",
           "styles": [
@@ -400,7 +401,7 @@
       },
       {
         "Moko.say": {
-          "text": "あれ、下にはつながらない。「ずっと」は終わらないから、次の命令がないんだね。",
+          "text": "あれ、下にくっつかないよ。「ずっと」が終わらないから、その次がないのか！",
           "waitFor": "advance",
           "anchor": "guide2Result",
           "styles": [
@@ -415,7 +416,7 @@
       },
       {
         "Pura.say": {
-          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
           "styles": [
@@ -479,7 +480,7 @@
       },
       {
         "Moko.say": {
-          "text": "2秒に変えると切り替わる回数が少なくなった。",
+          "text": "2秒に変えたら、ゆっくりになった。切り替わる回数が減ったね。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -490,14 +491,14 @@
       {
         "Pura.say": {
           "text": [
-            "指定回数の場合は回数で終わる、",
+            "指定回数は回数で終わり、",
             {
               "span": {
                 "style": "keyword",
                 "text": "ずっと"
               }
             },
-            "の場合は停止するまで続く。"
+            "は停止するまで続きます。ゲームの画面更新も、実はこの仕組みで……はっ、話がそれました。"
           ],
           "waitFor": "advance",
           "anchor": "moreLine1",
@@ -508,7 +509,7 @@
       },
       {
         "Moko.say": {
-          "text": "じゃあ操作を受けるスクリプトは別のままなんだね。",
+          "text": "じゃあ、キーやクリックのスクリプトは、この中に入れなくていいの？",
           "waitFor": "advance",
           "anchor": "moreLine2",
           "styles": [
@@ -518,7 +519,7 @@
       },
       {
         "Pura.say": {
-          "text": "旗からの継続動作と別のイベントが独立していることも試してみよう。",
+          "text": "はい、別のままで大丈夫です。旗からの動作を続けながら、別のイベントも動くことを試してみましょう。",
           "waitFor": "advance",
           "anchor": "moreLine3",
           "styles": [

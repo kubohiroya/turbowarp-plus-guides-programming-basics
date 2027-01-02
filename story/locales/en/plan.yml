@@ -19,23 +19,23 @@ strings:
   en: 'Input: click → Result: guide'
 lines:
   motivationLine0:
-    ja: 自分の作品を作りたいけど、何から始めよう。
-    en: I want to make my own project, but where do I begin?
+    ja: 自分の作品を作りたい！ でも、何から始めればいいの？ いきなり作っちゃダメ？
+    en: I want to make my own project! But where do I begin? Can't I just start making it?
   motivationLine1:
-    ja: いきなりプログラムを組まずに、使う人、入力、処理、結果を小さく決めよう。
-    en: Don't start coding right away. Decide the user, the input, the steps and the result, and keep them small.
+    ja: お気持ちは分かりますが、先に決めると後が楽ですよ。使う人、入力、処理、結果を、小さく決めましょう。
+    en: I understand, but it is easier later if you decide first. Please decide the user, the input, the steps and the result, and keep them small.
   motivationLine2:
-    ja: クイズなら、答えを選ぶと正解かどうか分かるものかな。
-    en: 'For a quiz: you choose an answer and see if it''s right.'
+    ja: 楽になるなら考える。クイズだと、答えを選んだら正解かどうか出る、とか？
+    en: "If it's easier, I'll think. For a quiz: you choose an answer and see if it's right?"
   motivationLine3:
-    ja: 案内なら場所を選ぶ、ゲームなら目標まで移動する。題材は自由だよ。
-    en: For a guide you choose a place, and in a game you move to a goal. The subject is up to you.
+    ja: はい、そのくらいで十分です。案内なら場所を選ぶ、ゲームなら目標まで移動する。題材は自由ですよ。
+    en: Yes, that is quite enough. For a guide you choose a place, and in a game you move to a goal. The subject is up to you.
   featureLine0:
-    ja: 全部の機能を一度に作らなくてもいい？
-    en: Do I have to make every feature at once?
+    ja: 全部の機能を一度に作らなくていいよね？ いいって言って。
+    en: I don't have to make every feature at once, do I? Please say no.
   featureLine1:
-    ja: まず入力一つでステージに反応が出る最小の形を決める。次に必要なデータと制御、担当を考える。
-    en: First decide the smallest version, where one input gives a reaction on the stage. Then think about the data, the control and who does what.
+    ja: ええ、一度に作らなくて大丈夫です。まず、入力一つで反応が出る最小の形を決めます。次に、必要なデータと制御、担当を考えましょう。
+    en: No, you do not. First decide the smallest version, where one input gives a reaction. Then think about the data, the control and who does what.
     figure:
       alt:
         ja: クイズの例。最小の機能とテスト条件を先に決める
@@ -44,29 +44,29 @@ lines:
         ja: 計画：入力 → 処理 → 結果
         en: 'Plan: input → steps → result'
   featureLine2:
-    ja: 得点や回数は変数、同じ処理なら部品？
-    en: Scores and counts are variables, and repeated steps are blocks?
+    ja: 点数とか回数は変数で、何度も使うのは部品だっけ？
+    en: Scores and counts are variables, and things I use a lot are blocks, right?
   featureLine3:
-    ja: そう。メッセージによる分担か、定義ブロックによる共通化を必要に応じて選ぶ。
-    en: 'Yes. Choose what you need: share the work with messages, or group it with a define block.'
+    ja: そのとおりです。メッセージで分担するか、定義ブロックで共通にするか、必要に応じて選んでくださいね。
+    en: "That is right. Please choose what you need: share the work with messages, or group it with a define block."
   practiceLine0:
-    ja: クイズなら答えを押す、正誤を判定する、結果を表示する、だね。
-    en: 'For a quiz: press an answer, check if it''s right, show the result.'
+    ja: クイズなら、答えを押す、合ってるか調べる、結果を出す。三つで済んだ！
+    en: "For a quiz: press an answer, check if it's right, show the result. Only three!"
   practiceLine1:
-    ja: その3つを計画記録欄に書いてみよう。案内やゲームでも同じ考え方で書ける。
-    en: Write those three in the box for your plan. A guide or a game can be written in the same way.
+    ja: すばらしいです。その3つを、計画記録欄に書いてください。案内やゲームでも同じ考え方で書けますよ。
+    en: Wonderful. Please write those three in the box for your plan. A guide or a game can be written in the same way.
   practiceLine2:
-    ja: 完成したかは何で決めたらいい？
-    en: How do I decide when it's done?
+    ja: どこまでできたら完成？ 早く「できた！」って言いたい。
+    en: When is it done? I want to say "Done!" soon.
   practiceLine3:
-    ja: 期待する反応、境界となる場面、旗での初期化を具体的に書こう。
-    en: Write down exactly the reaction you expect, what happens at the boundary, and what the flag resets.
+    ja: 期待する反応、境界となる場面、旗での初期化を具体的に書いておきましょう。それが全部できたら、完成ですよ。
+    en: Please write down exactly the reaction you expect, what happens at the boundary, and what the flag resets. When all of that works, it is done.
   guide1Ask:
-    ja: 計画に書く「入力→結果」は、これくらい小さくていい。このかたまりをクリックして確かめよう。
-    en: The "input → result" in your plan can be as small as this. Click this script and see.
+    ja: 計画に書く「入力→結果」は、これくらい小さくて大丈夫です。このかたまりをクリックして確かめてください。
+    en: The "input → result" in your plan can be as small as this. Please click this script and see.
   guide1Result:
-    ja: 入力はクリック、結果は一言話すこと。これなら、できたかどうかをすぐ調べられるね。
-    en: The input is a click, and the result is one message. I can see right away whether it works.
+    ja: クリックしたら、一言話した。これだけ？ これなら、できたかどうかすぐ分かるね。
+    en: I clicked, and it said one thing. That's all? Then I can tell right away if it works.
     figure:
       alt:
         ja: 「このスプライトが押されたとき」と「入力：クリック → 結果：案内と1秒言う」のスクリプト。ロボットがそのセリフを話している。
@@ -75,17 +75,17 @@ lines:
         ja: いちばん小さい入力と結果
         en: The smallest input and result
   practiceLink:
-    ja: 単元の「自分で組む実習」で制作計画を記録しよう。
-    en: Write your plan in "Build it yourself" in the unit.
+    ja: 単元の「自分で組む実習」で、制作計画を記録してくださいね。
+    en: Please write your plan in "Build it yourself" in the unit.
   moreLine0:
-    ja: 通常と境界と再開始のテストを先に決めた。
-    en: I decided the tests for the usual case, the boundary and a restart first.
+    ja: ふつうのときと、境目と、始め直し。テストすることも先に決めたよ。
+    en: The usual case, the boundary and a restart. I've decided what to test, too.
   moreLine1:
-    ja: 計画を保存する。必要最小限の機能と余裕があれば追加する機能を分けてね。
-    en: Save the plan. Keep the features you need apart from the ones you'll add if there's time.
+    ja: では、計画を保存してください。必ず作る機能と、余裕があれば追加する機能は、分けておきましょうね。
+    en: Now please save the plan. Keep the features you need apart from the ones you will add if there is time.
   moreLine2:
-    ja: 今日はコードを書かなくてもいいの？
-    en: Is it OK not to write any code today?
+    ja: え、今日はコードを書かなくていいの？ やった、おやつだ！
+    en: Wait, I don't have to write any code today? Yay, snack time!
   moreLine3:
-    ja: この単元の成果物は計画書。次で計画に沿って動く作品を作るよ。
-    en: The result of this unit is the plan. Next you'll make a project that follows it.
+    ja: この単元の成果物は計画書ですから、胸を張ってどうぞ。熟練の開発者ほど計画を小さく……いえ、次で計画に沿って作りましょう。
+    en: The result of this unit is the plan, so you have earned it. The best developers keep their plans small, and... no, next we will make a project that follows it.

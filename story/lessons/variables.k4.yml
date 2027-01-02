@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "何回案内したか忘れるから、ロボットに数えてほしい。",
+          "text": "何回案内したか、すぐ忘れちゃう。数えるのめんどくさいから、ロボットがやってよ。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -102,14 +102,14 @@
       {
         "Pura.say": {
           "text": [
-            "名前を付けて値を記憶する",
+            "では、名前を付けて値を記憶する",
             {
               "span": {
                 "style": "keyword",
                 "text": "変数"
               }
             },
-            "を作ろう。今回は『案内回数』だ。"
+            "を作りましょう。今回の名前は『案内回数』です。"
           ],
           "waitFor": "advance",
           "anchor": "motivationLine1",
@@ -120,7 +120,7 @@
       },
       {
         "Moko.say": {
-          "text": "値は名前そのもの？",
+          "text": "名前を付けたら、その名前が値になるの？",
           "waitFor": "advance",
           "anchor": "motivationLine2",
           "styles": [
@@ -130,7 +130,7 @@
       },
       {
         "Pura.say": {
-          "text": "名前は札、値は変わる中身。数値のほか、文字列も入れられるよ。",
+          "text": "名前は札で、値は中身です。お弁当箱と名札のようなものですね。中身は変えられますし、数値のほか文字列も入れられます。",
           "waitFor": "advance",
           "anchor": "motivationLine3",
           "styles": [
@@ -194,7 +194,7 @@
       },
       {
         "Moko.say": {
-          "text": "クリックするたびに数を1にすればいい？",
+          "text": "お弁当なら分かる！ じゃあ、クリックのたびに『1にする』でいい？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -204,7 +204,7 @@
       },
       {
         "Pura.say": {
-          "text": "『1にする』なら毎回1のまま。増やしたいなら『1ずつ変える』で今の値に1を足す。",
+          "text": "『1にする』だと、何度でも1のままです。増やしたいときは『1ずつ変える』で、今の値に1を足してください。",
           "waitFor": "advance",
           "anchor": "featureLine1",
           "styles": [
@@ -219,7 +219,7 @@
       },
       {
         "Moko.say": {
-          "text": "いま2なら3ということだね。",
+          "text": "今が2なら、次は3ってことか。",
           "waitFor": "advance",
           "anchor": "featureLine2",
           "styles": [
@@ -230,14 +230,14 @@
       {
         "Pura.say": {
           "text": [
-            "そう。橙色の丸い",
+            "そのとおりです。橙色の丸い",
             {
               "span": {
                 "style": "keyword",
                 "text": "変数"
               }
             },
-            "は今の値を読む。表示や演算にも使えるよ。"
+            "は、今の値を読むブロックです。表示や演算にも使えますよ。"
           ],
           "waitFor": "advance",
           "anchor": "featureLine3",
@@ -302,7 +302,7 @@
       },
       {
         "Moko.say": {
-          "text": "一度数えた後で旗を押したら、前の回数が残る？",
+          "text": "数えた後で旗を押したら、前の回数は残っちゃう？",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -313,14 +313,14 @@
       {
         "Pura.say": {
           "text": [
-            "新しい試行では0から数えるよう、旗で",
+            "残ってしまうので、旗で",
             {
               "span": {
                 "style": "keyword",
                 "text": "変数"
               }
             },
-            "を0にする。これを初期化と呼ぶ。"
+            "を0にしましょう。新しい試行を0から始めるための、この準備を初期化と呼びます。"
           ],
           "waitFor": "advance",
           "anchor": "practiceLine1",
@@ -335,14 +335,14 @@
       {
         "Moko.say": {
           "text": [
-            "クリックで1ずつ変え、",
+            "クリックで1ずつ変えて、",
             {
               "span": {
                 "style": "keyword",
                 "text": "変数"
               }
             },
-            "表示を出したよ。"
+            "も画面に出したよ。これで覚えなくていいね。"
           ],
           "waitFor": "advance",
           "anchor": "practiceLine2",
@@ -353,7 +353,7 @@
       },
       {
         "Pura.say": {
-          "text": "0回、1回、3回で予想を記録し、旗で再開しよう。",
+          "text": "0回、1回、3回のときの予想を記録して、旗で再開してください。ちなみに、0回を忘れがちなので気をつけましょうね。",
           "waitFor": "advance",
           "anchor": "practiceLine3",
           "styles": [
@@ -363,7 +363,7 @@
       },
       {
         "Pura.say": {
-          "text": "「実習スタートを送る」の後で、「このスプライトが押されたとき」を3回クリックしよう。上の「変数」を押して「案内回数」を見てね。",
+          "text": "「実習スタートを送る」の後で、「このスプライトが押されたとき」を3回クリックしてください。上の「変数」を押すと、「案内回数」が見られます。",
           "waitFor": "advance",
           "anchor": "guide1Ask",
           "styles": [
@@ -376,7 +376,7 @@
       },
       {
         "Moko.say": {
-          "text": "1ずつ足されて、案内回数が3になった！",
+          "text": "1、2、3。案内回数が3になった！ ちゃんと数えてる。",
           "waitFor": "advance",
           "anchor": "guide1Result",
           "styles": [
@@ -391,7 +391,7 @@
       },
       {
         "Pura.say": {
-          "text": "ここで、もう一度「実習スタートを送る」をクリックすると、どうなる？",
+          "text": "ここで、もう一度「実習スタートを送る」をクリックすると、どうなるでしょうか？",
           "waitFor": "advance",
           "anchor": "guide2Ask",
           "styles": [
@@ -404,7 +404,7 @@
       },
       {
         "Moko.say": {
-          "text": "3足す0じゃなくて、0に戻った。「にする」は決め直す、「ずつ変える」は今の値に足す、だね。",
+          "text": "3足す0じゃなくて、0に戻った。「にする」は入れ直し、「ずつ変える」はおかわりだ！",
           "waitFor": "advance",
           "anchor": "guide2Result",
           "styles": [
@@ -419,7 +419,7 @@
       },
       {
         "Pura.say": {
-          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
           "styles": [
@@ -483,7 +483,7 @@
       },
       {
         "Moko.say": {
-          "text": "0、1、3、0になった。増加量を2にしたら？",
+          "text": "0、1、3、0になったよ。2ずつ増やしたらどうなるの？",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -493,7 +493,7 @@
       },
       {
         "Pura.say": {
-          "text": "旗で0にして、2回操作なら4と予想できるね。",
+          "text": "旗で0にしてから2回操作するなら、4と予想できますね。ぜひ確かめてください。",
           "waitFor": "advance",
           "anchor": "moreLine1",
           "styles": [
@@ -503,7 +503,7 @@
       },
       {
         "Moko.say": {
-          "text": "実際に4になった。『2にする』に変えると2のまま。",
+          "text": "ほんとに4だ。じゃあ『2にする』だと……何回押しても2のまま！",
           "waitFor": "advance",
           "anchor": "moreLine2",
           "styles": [
@@ -513,7 +513,7 @@
       },
       {
         "Pura.say": {
-          "text": "設定、更新、読み取りの違いを説明できれば、次の終了条件に進めるよ。",
+          "text": "設定、更新、読み取りの違いを説明できれば、次の終了条件に進めますよ。値はメモリーの中に……いえ、それはまた今度。",
           "waitFor": "advance",
           "anchor": "moreLine3",
           "styles": [

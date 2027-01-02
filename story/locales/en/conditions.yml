@@ -21,23 +21,23 @@ strings:
   en: Center or west side
 lines:
   motivationLine0:
-    ja: 場所によって案内を変えたい。右なら東側、左なら西側。
-    en: 'I want the message to depend on the place: east on the right, west on the left.'
+    ja: 右なら東側、左なら西側って言わせたい。いちいちセリフを取り替えるの、めんどくさいもん。
+    en: I want it to say east on the right and west on the left. Changing the words every time is a pain.
   motivationLine1:
-    ja: 今いる位置が条件に合うかを調べて、処理を選ぶ分岐を使おう。
-    en: Let's check whether the position fits a condition, and use a branch to choose what to do.
+    ja: では、ロボットに判断してもらいましょう。今いる位置が条件に合うかを調べて、処理を選ぶ分岐を使います。
+    en: Then let us have the robot decide. We check whether the position fits a condition, and use a branch to choose what to do.
   motivationLine2:
-    ja: 条件は数字を入れる丸いブロックと形が違うね。
-    en: The slot for it isn't round like the ones for numbers.
+    ja: 条件のところ、穴の形が変だよ。数字の丸いブロックが入らない。
+    en: The slot for the condition looks odd. The round number blocks don't fit.
   motivationLine3:
-    ja: 条件には真か偽を返す六角形のブロックが入る。
-    en: It takes six-sided blocks, which return true or false.
+    ja: 条件には、真か偽を返す六角形のブロックが入ります。形を見れば、入れられるものが分かるんですよ。
+    en: It takes six-sided blocks, which return true or false. The shape tells you what fits.
   featureLine0:
-    ja: x座標は丸い形で、数字が入っている。
-    en: '"x position" is round and holds a number.'
+    ja: x座標は丸いよ。これは数字ってこと？
+    en: "\"x position\" is round. So it's a number?"
   featureLine1:
-    ja: これは値を返すブロック。演算の『より大きい』にx座標と0を入れると真偽が返る。
-    en: That block returns a value. Put x position and 0 in "greater than" from Operators, and it returns true or false.
+    ja: はい、値を返すブロックです。演算の『より大きい』にx座標と0を入れると、真か偽が返ります。
+    en: Yes, that block returns a value. Put x position and 0 in "greater than" from Operators, and it returns true or false.
     figure:
       alt:
         ja: x座標が0より大きい時だけ東側
@@ -46,29 +46,29 @@ lines:
         ja: 条件が真か偽か
         en: Is the condition true or false?
   featureLine2:
-    ja: xが0のときも東側になっちゃう？
-    en: Is it the east side when x is 0 too?
+    ja: じゃあ、xがぴったり0のときは？ 東側になっちゃう？
+    en: So what if x is exactly 0? Is that the east side?
   featureLine3:
-    ja: 0より大きいは0を含まない。だから偽になり、でなければ側を実行する。
-    en: Greater than 0 doesn't include 0. So it's false, and the else side runs.
+    ja: よいところに気づきましたね！ 0は「0より大きい」に含まれません。偽になるので、「でなければ」側を実行します。
+    en: You noticed a good point! 0 is not greater than 0. It is false, so the else side runs.
   practiceLine0:
-    ja: クリックで毎回場所を調べるようにしたい。
-    en: I want it to check the place on every click.
+    ja: クリックするたびに、今いる場所を調べてほしいな。
+    en: I want it to check where it is on every click.
   practiceLine1:
-    ja: クリックの帽子に「もし…なら、でなければ」をつないで、両方の発話を入れよう。
-    en: Join "if … then, else" to the click hat and put both messages in it.
+    ja: クリックの帽子に「もし…なら、でなければ」をつないで、両方の発話を入れてください。
+    en: Please join "if … then, else" to the click hat and put both messages in it.
   practiceLine2:
-    ja: 中央はドラッグだけではぴったり0にしにくいね。
-    en: It's hard to drag it to exactly 0 for the center.
+    ja: 真ん中を試したいのに、ドラッグだとぴったり0にならないよ。もうやだ。
+    en: I want to test the center, but I can't drag it to exactly 0. I give up.
   practiceLine3:
-    ja: コード欄に隣接するスプライトのx座標欄で0を指定しよう。
-    en: Type 0 in the sprite's x box beside the code area.
+    ja: 大丈夫、楽な方法がありますよ。コード欄の隣にある、スプライトのx座標欄に0を入れてください。
+    en: Do not worry, there is an easier way. Please type 0 in the sprite's x box beside the code area.
   guide1Ask:
-    ja: 「実習スタートを送る」で出発点に置いたら、「このスプライトが押されたとき」をクリックしよう。xは-120だよ。
-    en: Put it at the start with "broadcast Start practice", then click "when this sprite clicked". x is -120.
+    ja: 「実習スタートを送る」で出発点に置いたら、「このスプライトが押されたとき」をクリックしてください。xは-120です。
+    en: Put it at the start with "broadcast Start practice", then please click "when this sprite clicked". x is -120.
   guide1Result:
-    ja: -120は0より大きくない。だから「でなければ」のほうの「中央・西側です」になった。
-    en: -120 isn't greater than 0. So it took "else" and said "Center or west side".
+    ja: 「中央・西側です」だって。-120は0より大きくないから、「でなければ」のほうに行ったんだ。
+    en: It said "Center or west side". -120 isn't greater than 0, so it took "else".
     figure:
       alt:
         ja: x=-120にいるロボットが「中央・西側です」と話している。
@@ -77,11 +77,11 @@ lines:
         ja: 条件が偽のとき
         en: When the condition is false
   guide2Ask:
-    ja: 条件が真になる場所も試そう。出発点のxを-120から60に変えて、「実習スタートを送る」「このスプライトが押されたとき」の順にクリックするよ。
-    en: Try a place where it's true as well. Change the starting x from -120 to 60, then click "broadcast Start practice" and "when this sprite clicked" in this order.
+    ja: 条件が真になる場所も試しましょう。出発点のxを-120から60に変えて、「実習スタートを送る」「このスプライトが押されたとき」の順にクリックしてください。
+    en: Let us try a place where it is true as well. Change the starting x from -120 to 60, then please click "broadcast Start practice" and "when this sprite clicked" in this order.
   guide2Result:
-    ja: 60は0より大きいから真。「東側です」に変わった！ 条件のブロックは変えていないのにね。
-    en: 60 is greater than 0, so it's true. Now it says "East side"! And I didn't change the condition block.
+    ja: 「東側です」に変わった！ 60は0より大きいもんね。条件のブロックには触ってないのに、かしこいな。
+    en: Now it says "East side"! 60 is greater than 0. I didn't even touch the condition block. Clever robot.
     figure:
       alt:
         ja: 「x座標を60、y座標を0にする」に変わったブロックと、x=60で「東側です」と話すロボット。
@@ -90,17 +90,17 @@ lines:
         ja: 出発点を変えた後のブロックと結果
         en: The blocks after changing the start, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 右は東側、左と0は中央・西側になった。
-    en: Right was the east side, and left and 0 were the center or west side.
+    ja: 右は東側。左と0は、中央・西側になったよ。
+    en: Right was the east side. Left and 0 were the center or west side.
   moreLine1:
-    ja: 両方の分岐と条件の境界を確かめたね。
-    en: You've checked both branches and the boundary.
+    ja: 両方の分岐と、境界の0まで確かめましたね。実は不具合は境界に隠れやすく、昔から……おっと、ここまでにします。
+    en: You have checked both branches, and even the boundary, 0. Bugs love to hide at boundaries, and for years... oh, I will stop here.
   moreLine2:
-    ja: 『0より小さい』に変えると、どこで真になるかな？
-    en: If I change it to "less than 0", where is it true?
+    ja: 『0より小さい』に変えたら、どこで真になるのかな？ 気になる。
+    en: What if I change it to "less than 0"? Where is it true then? I'm curious.
   moreLine3:
-    ja: 比較を変えると選ぶ結果が変わる。その予想も実験しよう。
-    en: A different comparison chooses a different result. Predict that and test it too.
+    ja: 比較を変えると、選ばれる結果も変わります。ぜひ予想してから実験してくださいね。
+    en: A different comparison chooses a different result. Please predict it first and then test it.

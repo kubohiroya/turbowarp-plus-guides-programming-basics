@@ -19,23 +19,23 @@ strings:
   en: Hello
 lines:
   motivationLine0:
-    ja: ロボットにあいさつしてほしいな。どうすれば動くの？
-    en: I want the robot to say hello. How do I make it move?
+    ja: ロボットにあいさつしてほしいな。ぼくは寝てるから、代わりに。どうすれば動くの？
+    en: I want the robot to say hello for me while I nap. How do I make it move?
   motivationLine1:
-    ja: コンピューターにしてほしいことを、ブロックで組み立てる。それがプログラムだよ。
-    en: You put blocks together to tell the computer what to do. That's a program.
+    ja: いい質問ですね！ コンピューターにしてほしいことを、ブロックで組み立てます。それがプログラムです。
+    en: That is a good question! You put blocks together to tell the computer what to do. That is a program.
   motivationLine2:
-    ja: 新しい作品には、すでにネコなどのスプライトがいるね。
-    en: A new project already has a sprite in it, such as a cat.
+    ja: あ、新しい作品なのに、もうネコとかのスプライトがいるじゃん。作る手間が省けた！
+    en: Hey, a new project already has a sprite in it, like a cat. Less work for me!
   motivationLine3:
-    ja: スプライトは動かす相手、ステージは動く場所。まず相手を選ぼう。
-    en: A sprite is the one you move, and the stage is where it moves. First choose who to move.
+    ja: スプライトは動かす相手、ステージは動く場所です。念のため、まず動かす相手を選んでおきましょうね。
+    en: A sprite is the one you move, and the stage is where it moves. To be safe, please choose who to move first.
   featureLine0:
-    ja: イベントの黄色いブロックは形が違うね。
-    en: The yellow block in Events has a different shape.
+    ja: イベントの黄色いブロック、これだけ形が違うよ。なんで？ 上がふくらんだパンみたい。
+    en: This yellow block in Events has a different shape. Why? It's puffy on top, like bread.
   featureLine1:
-    ja: 帽子の形はスクリプトの入口。緑の旗が押されたとき、下につないだ命令を上から順に実行するよ。
-    en: The hat shape is where a script begins. When the green flag is clicked, the commands joined below run from top to bottom.
+    ja: 帽子の形は、スクリプトの入口の印です。緑の旗が押されたとき、下につないだ命令を上から順に実行します。
+    en: The hat shape marks where a script begins. When the green flag is clicked, the commands joined below run from top to bottom.
     figure:
       alt:
         ja: 旗から始まる2つの命令の順を入れ替える
@@ -44,29 +44,29 @@ lines:
         ja: 同じ命令、違う順番
         en: Same commands, different order
   featureLine2:
-    ja: 「こんにちは」と30歩動く命令を別々に置いたら？
-    en: What if I leave "Hello" and the 30-step move apart?
+    ja: つなぐの、めんどくさいな。「こんにちは」と30歩動く命令、別々に置いといたらダメ？
+    en: Joining them is a pain. Can't I just leave "Hello" and the 30-step move apart?
   featureLine3:
-    ja: 旗につながっていない命令は旗からは実行されない。つないで順番を確かめよう。
-    en: The flag doesn't run commands that aren't joined to it. Join them and check the order.
+    ja: 旗につながっていない命令は、旗からは実行されないんです。お手数ですが、つないで順番を確かめましょう。
+    en: The flag does not run commands that are not joined to it. I am sorry for the trouble, but please join them and check the order.
   practiceLine0:
-    ja: 先に話して、それから動くと予想したよ。
-    en: I predict it talks first and then moves.
+    ja: 先に話して、それから動く。うん、ぼくの予想はこれ。
+    en: It talks first, then it moves. Yep, that's my guess.
   practiceLine1:
-    ja: 見た目から「こんにちは と2秒言う」、動きから「30歩動かす」をつなぎ、旗を押そう。
-    en: Join "say Hello for 2 seconds" from Looks and "move 30 steps" from Motion, then press the flag.
+    ja: 見た目から「こんにちは と2秒言う」、動きから「30歩動かす」をつないで、旗を押してください。
+    en: Please join "say Hello for 2 seconds" from Looks and "move 30 steps" from Motion, and then press the flag.
   practiceLine2:
-    ja: 話してから移動した！ 次は逆にしてみる。
-    en: It talked and then moved! Next I'll try the reverse.
+    ja: ほんとだ、話してから移動した！ これ、逆にしたらどうなるの？ 気になってきた。
+    en: It really talked and then moved! What if I swap them? Now I want to know.
   practiceLine3:
-    ja: ブロックをドラッグして順番を組み替えよう。同じ場所から試すと比べやすいよ。
-    en: Drag the blocks to change the order. It's easier to compare if you start from the same place.
+    ja: ブロックをドラッグして、順番を組み替えましょう。ちなみに、同じ場所から試すと比べやすいですよ。
+    en: Please drag the blocks to change the order. By the way, it is easier to compare if you start from the same place.
   guide1Ask:
-    ja: 左が見本のブロックだよ。会話中は旗が話の進行に使われるから、旗の代わりに「実習スタートを送る」をクリックしよう。▼ではなく、文字のところを押してね。ロボットは「ステージ」で見られるよ。
-    en: The sample blocks are on the left. The flag moves the conversation on while we talk, so click "broadcast Start practice" instead of the flag. Click the words, not the ▼. You can see the robot in "Stage".
+    ja: 左が見本のブロックです。会話中は旗が話の進行に使われるので、代わりに「実習スタートを送る」をクリックしてください。▼ではなく、文字のところですよ。ロボットは「ステージ」で見られます。
+    en: The sample blocks are on the left. The flag moves the conversation on while we talk, so please click "broadcast Start practice" instead. Click the words, not the ▼. You can see the robot in "Stage".
   guide1Result:
-    ja: 「こんにちは」と話してから、右へ30歩動いた！
-    en: It said "Hello", then moved 30 steps to the right!
+    ja: 「こんにちは」って話してから、右へ30歩動いた！ ぼくより働き者だ。
+    en: It said "Hello", then moved 30 steps to the right! It works harder than me.
     figure:
       alt:
         ja: 上の場面では出発点のロボットが「こんにちは」と話し、下の場面ではセリフが消えて30歩右へ動いている。
@@ -75,11 +75,11 @@ lines:
         ja: 話してから、動く
         en: Talk, then move
   guide2Ask:
-    ja: 今度は「30歩動かす」をつかんで下へ外し、「こんにちは」のすぐ上に差し込もう。それから「実習スタートを送る」をもう一度クリックするよ。
-    en: Now take hold of "move 30 steps", pull it out and put it just above "Hello". Then click "broadcast Start practice" again.
+    ja: 今度は「30歩動かす」をつかんで下へ外し、「こんにちは」のすぐ上に差し込みます。それから「実習スタートを送る」をもう一度クリックしてくださいね。
+    en: Now take hold of "move 30 steps", pull it out and put it just above "Hello". Then please click "broadcast Start practice" again.
   guide2Result:
-    ja: 順番が入れかわった。先に動いて、着いた場所で話したよ。図の帽子は、ふつうの作品で使う「旗」だね。
-    en: The order has changed. It moved first and talked where it arrived. The hat in the figure is the "flag" that ordinary projects use.
+    ja: 入れかわった！ 先に動いて、着いた場所で話したよ。図の帽子は、ふつうの作品だと「旗」だよね。
+    en: They swapped! It moved first and talked where it arrived. The hat in the figure is the "flag" in ordinary projects, right?
     figure:
       alt:
         ja: 「30歩動かす」が帽子のすぐ下、「こんにちはと2秒言う」がその下にある。ロボットは30歩右へ動いた場所で「こんにちは」と話している。
@@ -88,17 +88,17 @@ lines:
         ja: 入れ替えた後のブロックと結果
         en: The blocks after the swap, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 逆にしたら、移動してから話した。命令は同じなのにね。
-    en: In reverse, it moved and then talked. And the commands are the same!
+    ja: 命令は同じなのに、逆にしたら移動してから話した。カップ麺も、お湯より先に食べたら大変だもんね。
+    en: "Same commands, but in reverse it moved and then talked. It's like cup noodles: don't eat before the hot water!"
   moreLine1:
-    ja: 一つのスクリプトでは実行順が結果に関係する。他のイベントは別に始まることもあるよ。
-    en: In one script, the order of steps changes the result. Other events can start separately.
+    ja: まさにそれです！ 一つのスクリプトでは、実行順が結果に関係します。他のイベントは別に始まることもありますよ。
+    en: Exactly! In one script, the order of steps changes the result. Other events can start separately.
   moreLine2:
-    ja: 作った作品をあとで開けるようにしたい。
-    en: I want to be able to open my project again later.
+    ja: また一から作るのはやだ。あとで開けるようにして、おやつにしたい。
+    en: I don't want to make it all over again. Let me keep it for later and go have a snack.
   moreLine3:
-    ja: ファイルからSB3を保存し、開き直して旗を押そう。次は出発位置を決めるよ。
-    en: Save an SB3 from the File menu, open it again and press the flag. Next we'll choose the starting place.
+    ja: ファイルからSB3を保存し、開き直して旗を押しましょう。実はSB3の中身はZIPで、project.jsonが……あ、次は出発位置を決めますね。
+    en: Please save an SB3 from the File menu, open it again and press the flag. An SB3 is really a ZIP file, and the project.json inside... oh, excuse me. Next we will choose the starting place.

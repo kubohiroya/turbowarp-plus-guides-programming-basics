@@ -19,28 +19,28 @@ strings:
   en: guide count
 lines:
   motivationLine0:
-    ja: 何回案内したか忘れるから、ロボットに数えてほしい。
-    en: I forget how many times it has guided someone, so I want the robot to count.
+    ja: 何回案内したか、すぐ忘れちゃう。数えるのめんどくさいから、ロボットがやってよ。
+    en: I keep forgetting how many times it guided someone. Counting is a pain, so the robot should do it.
   motivationLine1:
-    ja: 名前を付けて値を記憶する変数を作ろう。今回は『案内回数』だ。
+    ja: では、名前を付けて値を記憶する変数を作りましょう。今回の名前は『案内回数』です。
     en:
-    - 'Let''s make a '
+    - "Then let us make a "
     - span:
         style: keyword
         text: variable
-    - ', which remembers a value under a name. This time it''s "guide count".'
+    - ', which remembers a value under a name. This time the name is "guide count".'
   motivationLine2:
-    ja: 値は名前そのもの？
-    en: Is the value the name itself?
+    ja: 名前を付けたら、その名前が値になるの？
+    en: So if I name it, is the name the value?
   motivationLine3:
-    ja: 名前は札、値は変わる中身。数値のほか、文字列も入れられるよ。
-    en: The name is a label, and the value is what's inside and can change. It can hold text as well as numbers.
+    ja: 名前は札で、値は中身です。お弁当箱と名札のようなものですね。中身は変えられますし、数値のほか文字列も入れられます。
+    en: The name is a label, and the value is what is inside, like a lunch box with a name tag. You can change what is inside. It can hold text as well as numbers.
   featureLine0:
-    ja: クリックするたびに数を1にすればいい？
-    en: Do I set the count to 1 on every click?
+    ja: お弁当なら分かる！ じゃあ、クリックのたびに『1にする』でいい？
+    en: Lunch boxes I get! So, do I use "set to 1" on every click?
   featureLine1:
-    ja: 『1にする』なら毎回1のまま。増やしたいなら『1ずつ変える』で今の値に1を足す。
-    en: With "set to 1" it's always 1. To make it grow, "change by 1" adds 1 to the current value.
+    ja: 『1にする』だと、何度でも1のままです。増やしたいときは『1ずつ変える』で、今の値に1を足してください。
+    en: With "set to 1" it is always 1. To make it grow, please use "change by 1", which adds 1 to the current value.
     figure:
       alt:
         ja: 現在の値を読む、0で初期化する、1ずつ増やす
@@ -49,44 +49,44 @@ lines:
         ja: 設定と更新
         en: Setting and updating
   featureLine2:
-    ja: いま2なら3ということだね。
-    en: So if it's 2 now, it becomes 3.
+    ja: 今が2なら、次は3ってことか。
+    en: So if it's 2 now, next it's 3.
   featureLine3:
-    ja: そう。橙色の丸い変数は今の値を読む。表示や演算にも使えるよ。
+    ja: そのとおりです。橙色の丸い変数は、今の値を読むブロックです。表示や演算にも使えますよ。
     en:
-    - 'Yes. The round orange '
+    - "That is right. The round orange "
     - span:
         style: keyword
         text: variable
-    - ' block reads the current value. You can show it or calculate with it.'
+    - " block reads the current value. You can show it or calculate with it."
   practiceLine0:
-    ja: 一度数えた後で旗を押したら、前の回数が残る？
+    ja: 数えた後で旗を押したら、前の回数は残っちゃう？
     en: If I count and then press the flag, does the old count stay?
   practiceLine1:
-    ja: 新しい試行では0から数えるよう、旗で変数を0にする。これを初期化と呼ぶ。
+    ja: 残ってしまうので、旗で変数を0にしましょう。新しい試行を0から始めるための、この準備を初期化と呼びます。
     en:
-    - 'Set the '
+    - "It does, so please set the "
     - span:
         style: keyword
         text: variable
-    - ' to 0 with the flag, so that a new try counts from 0. This is called a reset.'
+    - " to 0 with the flag. Getting ready to count from 0 in a new try is called a reset."
   practiceLine2:
-    ja: クリックで1ずつ変え、変数表示を出したよ。
+    ja: クリックで1ずつ変えて、変数も画面に出したよ。これで覚えなくていいね。
     en:
-    - 'A click changes it by 1, and I''ve made the '
+    - "A click changes it by 1, and I've put the "
     - span:
         style: keyword
         text: variable
-    - ' show on the stage.'
+    - " on the stage. Now I don't have to remember."
   practiceLine3:
-    ja: 0回、1回、3回で予想を記録し、旗で再開しよう。
-    en: Write down your predictions for 0, 1 and 3 clicks, then restart with the flag.
+    ja: 0回、1回、3回のときの予想を記録して、旗で再開してください。ちなみに、0回を忘れがちなので気をつけましょうね。
+    en: Please write down your predictions for 0, 1 and 3 clicks, then restart with the flag. By the way, 0 is easy to forget.
   guide1Ask:
-    ja: 「実習スタートを送る」の後で、「このスプライトが押されたとき」を3回クリックしよう。上の「変数」を押して「案内回数」を見てね。
-    en: After "broadcast Start practice", click "when this sprite clicked" 3 times. Press "Variables" at the top and look at "guide count".
+    ja: 「実習スタートを送る」の後で、「このスプライトが押されたとき」を3回クリックしてください。上の「変数」を押すと、「案内回数」が見られます。
+    en: After "broadcast Start practice", please click "when this sprite clicked" 3 times. Press "Variables" at the top to see "guide count".
   guide1Result:
-    ja: 1ずつ足されて、案内回数が3になった！
-    en: It grew by 1 each time, and guide count is 3!
+    ja: 1、2、3。案内回数が3になった！ ちゃんと数えてる。
+    en: 1, 2, 3. guide count is 3! It really counts.
     figure:
       alt:
         ja: 単体の完成例で、ステージ左上に案内回数が3と表示されている。
@@ -95,11 +95,11 @@ lines:
         ja: 「ずつ変える」を3回動かした結果
         en: Result of running "change by" 3 times
   guide2Ask:
-    ja: ここで、もう一度「実習スタートを送る」をクリックすると、どうなる？
-    en: What happens if you click "broadcast Start practice" once more now?
+    ja: ここで、もう一度「実習スタートを送る」をクリックすると、どうなるでしょうか？
+    en: What do you think happens if you click "broadcast Start practice" once more now?
   guide2Result:
-    ja: 3足す0じゃなくて、0に戻った。「にする」は決め直す、「ずつ変える」は今の値に足す、だね。
-    en: It isn't 3 plus 0. It went back to 0. "set" decides the value again, and "change" adds to the current one.
+    ja: 3足す0じゃなくて、0に戻った。「にする」は入れ直し、「ずつ変える」はおかわりだ！
+    en: It's not 3 plus 0. It went back to 0. "set" empties the bowl and fills it again, and "change" is a second helping!
     figure:
       alt:
         ja: 「案内回数を0にする」と「案内回数を1ずつ変える」のブロック。ステージの案内回数は3から0に戻っている。
@@ -108,17 +108,17 @@ lines:
         ja: 「にする」と「ずつ変える」の違い
         en: The difference between "set" and "change"
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 0、1、3、0になった。増加量を2にしたら？
-    en: It went 0, 1, 3, 0. What if it changes by 2?
+    ja: 0、1、3、0になったよ。2ずつ増やしたらどうなるの？
+    en: It went 0, 1, 3, 0. What if it goes up by 2?
   moreLine1:
-    ja: 旗で0にして、2回操作なら4と予想できるね。
-    en: The flag makes it 0, so after 2 clicks you can predict 4.
+    ja: 旗で0にしてから2回操作するなら、4と予想できますね。ぜひ確かめてください。
+    en: The flag makes it 0, so after 2 clicks you can predict 4. Please check it.
   moreLine2:
-    ja: 実際に4になった。『2にする』に変えると2のまま。
-    en: It really was 4. With "set to 2" it stays 2.
+    ja: ほんとに4だ。じゃあ『2にする』だと……何回押しても2のまま！
+    en: It really is 4. And with "set to 2"... it stays 2 however much I click!
   moreLine3:
-    ja: 設定、更新、読み取りの違いを説明できれば、次の終了条件に進めるよ。
-    en: If you can explain setting, updating and reading, you're ready for the stop condition next.
+    ja: 設定、更新、読み取りの違いを説明できれば、次の終了条件に進めますよ。値はメモリーの中に……いえ、それはまた今度。
+    en: If you can explain setting, updating and reading, you are ready for the stop condition next. The value sits in the memory... no, another time.
