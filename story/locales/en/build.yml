@@ -29,23 +29,23 @@ strings:
   en: Finished
 lines:
   motivationLine0:
-    ja: 計画を見ながら作品を作るよ。初めに何を作るべき？
-    en: I'll make my project with the plan beside me. What do I make first?
+    ja: 計画、持ってきたよ。で、最初に何を作ればいいの？
+    en: I brought my plan. So what do I make first?
   motivationLine1:
-    ja: 一つの入力に、一つの反応が起きる最小版を組もう。
-    en: Build the smallest version, where one input gives one reaction.
+    ja: 一つの入力に、一つの反応が起きる最小版を組みましょう。
+    en: Let us build the smallest version, where one input gives one reaction.
   motivationLine2:
-    ja: 何も起きないと困るから、まずクリックで案内を表示する。
-    en: I don't want nothing to happen, so a click shows a message first.
+    ja: じゃあ、クリックしたら案内が出るだけにする。何も起きないとつまんないし。
+    en: OK, just a click that shows a message. It's no fun if nothing happens.
   motivationLine3:
-    ja: そこまで動いたら保存しよう。次に計画に必要な機能を一つずつ足す。
-    en: Save it when that works. Then add the features in your plan one at a time.
+    ja: よい選択です。そこまで動いたら、保存してください。次に、計画に必要な機能を一つずつ足しましょう。
+    en: That is a good choice. When that works, please save it. Then add the features in your plan one at a time.
   featureLine0:
-    ja: 得点や回数が必要だから変数を作って旗で初期化する。
-    en: I need a score or a count, so I'll make a variable and reset it with the flag.
+    ja: 点数か回数がいるから、変数を作って、旗で初期化。これは覚えてるよ。
+    en: I need a score or a count, so I make a variable and reset it with the flag. I remember that one.
   featureLine1:
-    ja: 値が正しく更新されることを先に確認。次に条件や繰り返しを必要な時だけ追加する。
-    en: Check first that the value updates correctly. Then add conditions and repeats only when you need them.
+    ja: さすがです。まず値が正しく更新されることを確認してください。条件や繰り返しは、必要な時だけ追加しましょう。
+    en: Well done. Please check first that the value updates correctly. Add conditions and repeats only when you need them.
     figure:
       alt:
         ja: 機能を一つ足すごとに実行・確認・保存
@@ -54,28 +54,28 @@ lines:
         ja: 最小版から制作版へ
         en: From smallest to full version
   featureLine2:
-    ja: 役割を分ける方法はメッセージか定義ブロックを選べばいいね。
-    en: To share the work, I choose messages or a define block.
+    ja: 仕事を分けるときは、メッセージか定義ブロック。楽そうなほうでいい？
+    en: To share the work, it's messages or a define block. Can I pick whichever looks easier?
   featureLine3:
-    ja: 自分の題材でなぜその方法が合うのか説明できるようにしよう。
-    en: Be ready to explain why that way fits your subject.
+    ja: 「なぜ楽なのか」を説明できれば、立派な理由になりますよ。自分の題材に合うほうを選んでください。
+    en: If you can explain why it is easier, that is a fine reason. Please choose the one that fits your subject.
   practiceLine0:
-    ja: 一気に追加したら動かなくなった。
-    en: I added everything at once, and it stopped working.
+    ja: めんどくさくて一気に足したら、動かなくなった……。
+    en: It was a pain, so I added everything at once. Now it doesn't work...
   practiceLine1:
-    ja: 最後に動いた版へ戻り、変更を一個ずつ試そう。13で学んだ再現と最小修正を使えるね。
-    en: 'Go back to the last version that worked, and try the changes one by one. Use what you learned in 13: reproduce the bug and make the smallest fix.'
+    ja: よくあることですよ。最後に動いた版へ戻り、変更を一個ずつ試しましょう。13で学んだ再現と最小修正が使えます。
+    en: "That happens often. Please go back to the last version that worked, and try the changes one by one. You can use what you learned in 13: reproduce the bug and make the smallest fix."
   practiceLine2:
-    ja: 動いたので普通の操作と境界、再開始も試す。
-    en: It works now, so I'll test the usual steps, the boundary and a restart.
+    ja: 動いた！ ふつうの操作と、境目と、始め直しも試すね。急がば回れだなあ。
+    en: It works! I'll test the usual steps, the boundary and a restart too. Slow is fast, I guess.
   practiceLine3:
-    ja: 計画に書いた期待結果との差を記録。追加機能は最小版が動いてからでいい。
-    en: Write down where it differs from the results in your plan. Add extra features after the smallest version works.
+    ja: 計画に書いた期待結果との差も、記録してください。念のため、追加機能は最小版が動いてからで大丈夫ですよ。
+    en: Please also write down where it differs from the results in your plan. And remember, extra features can wait until the smallest version works.
   guide1Ask:
-    ja: これは制作例。「実習スタートを送る」の後で、「このスプライトが押されたとき」を4回、終わるのを待ちながらクリックしよう。回数を決めるのはここだよ。上の「変数」を押して「案内回数」を見てね。
-    en: This is a sample project. After "broadcast Start practice", click "when this sprite clicked" 4 times, and wait for each one to end. The number of times is set here. Press "Variables" at the top and look at "guide count".
+    ja: 制作例です。「実習スタートを送る」の後で、「このスプライトが押されたとき」を4回、終わるのを待ちながらクリックしてください。回数を決めるのはここです。上の「変数」を押すと、「案内回数」が見られます。
+    en: This is a sample project. After "broadcast Start practice", please click "when this sprite clicked" 4 times, and wait for each one to end. The number of times is set here. Press "Variables" at the top to see "guide count".
   guide1Result:
-    ja: 3回目までは進んで案内、4回目は「終了」だけ。回数も3で止まったね。
+    ja: 3回目までは進んで案内、4回目は「終了」だけ。回数も3で止まってる。
     en: Up to the 3rd click it moved and guided. The 4th only said "Finished". The count stopped at 3 too.
     figure:
       alt:
@@ -85,11 +85,11 @@ lines:
         ja: 上限を超えたときまで試す
         en: Testing past the limit
   guide2Ask:
-    ja: 自分の作品で回数を変えるなら、このブロックの3を直す。直したら、ちょうどの回数と1回多い回数を試そう。
-    en: To change the number in your project, change the 3 in this block. Then test exactly that number and one more.
+    ja: 自分の作品で回数を変えるなら、このブロックの3を直します。直したら、ちょうどの回数と1回多い回数を試してください。
+    en: To change the number in your project, change the 3 in this block. Then please test exactly that number and one more.
   guide2Result:
-    ja: 2にしたら、2回目までは案内、3回目で「終了」。境目の前後を試すと、間違いに気づけるね。
-    en: With 2, it guides up to the 2nd click and says "Finished" on the 3rd. Testing on both sides of the boundary shows mistakes.
+    ja: 2にしたら、2回目までは案内、3回目で「終了」。境目の前と後だけ試せばいいなら、楽でいいね。
+    en: With 2, it guides up to the 2nd click and says "Finished" on the 3rd. Testing just before and after the boundary? That's easy.
     figure:
       alt:
         ja: 「案内回数＜2」に変わったスクリプト。案内回数は2で、3回目のクリックで「終了」と話している。
@@ -98,17 +98,17 @@ lines:
         ja: 上限を2に変えた後のブロックと結果
         en: The blocks after changing the limit to 2, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 案内の見本と違う作品になったよ。
-    en: My project is different from the guide sample.
+    ja: 案内の見本と全然違う作品になっちゃった。「今日のおやつ案内」なんだけど、いいの？
+    en: Mine turned out totally different from the sample. It's "Today's Snack Guide". Is that OK?
   moreLine1:
-    ja: 自分で考えた題材ならそれでいい。見本は1つの例に過ぎない。
-    en: That's fine if it's your own idea. The sample is only one example.
+    ja: もちろんです。自分で考えた題材なら、それでいいんです。見本は、1つの例に過ぎませんよ。
+    en: Of course. That is fine if it is your own idea. The sample is only one example.
   moreLine2:
-    ja: 完成したSB3を残しておこう。
-    en: I'll keep the finished SB3.
+    ja: よかった。じゃあ、完成したSB3は残しとくね。消えたら泣くから。
+    en: Good. I'll keep the finished SB3, then. I'd cry if I lost it.
   moreLine3:
-    ja: 次に使う人に試してもらい、改善する。制作時の記録とSB3を保存してね。
-    en: Next, someone will try it and you'll improve it. Keep your notes and the SB3.
+    ja: 制作時の記録とSB3を、一緒に保存してくださいね。版を管理するGitという道具がまた便利で……いえ、それは別の講座で。次は、人に試してもらって改善しましょう。
+    en: Please keep your notes and the SB3 together. There is a tool called Git that manages all your versions, and... that is for another course. Next, someone will try it and you will improve it.

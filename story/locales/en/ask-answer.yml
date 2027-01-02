@@ -29,23 +29,23 @@ strings:
   en: Please type station or park
 lines:
   motivationLine0:
-    ja: 行き先が増えたら、行き先の数だけキーを決めないといけないのかな。
-    en: If there are more places to go, do I need a key for each one?
+    ja: 行き先が増えたら、その数だけキーを決めるの？ 覚えられないし、めんどくさいよ。
+    en: If there are more places to go, do I need a key for each one? I can't remember them all, and it's a pain.
   motivationLine1:
-    ja: 使う人に文字で答えてもらう方法もあるよ。「調べる」の「聞いて待つ」を使おう。
+    ja: 使う人に文字で答えてもらう方法もありますよ。「調べる」の「聞いて待つ」を使いましょう。
     en:
-    - 'People can also type their '
+    - "People can also type their "
     - span:
         style: keyword
         text: answer
-    - . Use "ask and wait" in Sensing.
+    - . Let us use "ask and wait" in Sensing.
   motivationLine2:
-    ja: 聞いている間、ロボットはどうなるの？
-    en: What does the robot do while it's asking?
+    ja: 聞いてる間、ロボットは何してるの？ 休憩？
+    en: What does the robot do while it's asking? Take a break?
   motivationLine3:
-    ja: そのスクリプトは答えが届くまで待つ。入力して決定すると、続きに進むんだ。
+    ja: そのスクリプトは、答えが届くまで待っています。入力して決定すると、続きに進みますよ。
     en:
-    - 'That script waits for the '
+    - "That script waits for the "
     - span:
         style: keyword
         text: answer
@@ -54,13 +54,13 @@ lines:
     ja: 入れた文字は、どこに行くの？
     en: Where does the text I type go?
   featureLine1:
-    ja: 丸い「答え」に入る。演算の「＝」で、答えと駅が同じか比べよう。
+    ja: 丸い「答え」に入ります。演算の「＝」で、答えと駅が同じかどうかを比べましょう。
     en:
     - It goes into the round "
     - span:
         style: keyword
         text: answer
-    - '". Use "=" from Operators to compare it with station.'
+    - '". Please use "=" from Operators to compare it with station.'
     figure:
       alt:
         ja: 質問の答えを駅、公園と順に比べ、どちらでもなければ入力のしかたを伝える
@@ -69,44 +69,44 @@ lines:
         ja: 答えを順に比べる
         en: Compare the answer in order
   featureLine2:
-    ja: 次に別のことを聞いたら、前の答えは残る？
+    ja: 次に別のことを聞いたら、前の答えは消えちゃう？
     en:
-    - 'If I ask something else next, does the old '
+    - "If I ask something else next, is the old "
     - span:
         style: keyword
         text: answer
-    - ' stay?'
+    - " gone?"
   featureLine3:
-    ja: 新しい答えに変わるよ。あとでも使いたい答えは、変数に入れて残そう。
+    ja: はい、新しい答えに変わります。念のため、あとでも使いたい答えは変数に入れて残しておきましょう。
     en:
-    - 'It changes to the new '
+    - "Yes, it changes to the new "
     - span:
         style: keyword
         text: answer
-    - . If you need the old one later, keep it in a variable.
+    - . To be safe, please keep the old one in a variable if you need it later.
   practiceLine0:
-    ja: 「駅」なら右、「公園」なら左と言えた。空のまま決定したら、何も言わなくなっちゃった。
-    en: It said right for "station" and left for "park". But when I confirmed with nothing typed, it said nothing.
+    ja: 「駅」なら右、「公園」なら左って言えた。でも、何も入れずに決定したら黙っちゃったよ。
+    en: It said right for "station" and left for "park". But when I confirmed with nothing typed, it went quiet.
   practiceLine1:
-    ja: 使う人は、作った人が考えた答えだけを入れるとは限らないね。
+    ja: よく試しましたね！ 使う人は、作った人が考えた答えだけを入れるとは限りません。
     en:
-    - 'People don''t always type only the '
+    - "I am glad you tried that! People do not always type only the "
     - span:
         style: keyword
         text: answers
-    - ' you thought of.'
+    - " you thought of."
   practiceLine2:
-    ja: どちらでもないときの「でなければ」に、入力のしかたを言わせるよ。
-    en: For neither one, I'll make "else" say how to type it.
+    ja: じゃあ、どっちでもないときは「でなければ」で、入力のしかたを言わせるよ。
+    en: OK, for neither one, I'll make "else" say how to type it.
   practiceLine3:
-    ja: いいね。「えき」や、後ろに空白が付いた駅も試そう。同じに見えても、別の文字なら一致しない。
-    en: Good. Try "the station", and station with a space after it. They look like the same place, but different text doesn't match.
+    ja: いいですね。「えき」や、後ろに空白が付いた駅も試してください。同じに見えても、別の文字なら一致しないんです。
+    en: Very good. Please try "the station", and station with a space after it. They look like the same place, but different text does not match.
   guide1Ask:
-    ja: 「実習スタートを送る」の後で「このスプライトが押されたとき」をクリックし、「ステージ」を開こう。下の入力欄に「駅」と入れて、右のチェックを押すよ。
-    en: After "broadcast Start practice", click "when this sprite clicked" and open "Stage". Type "station" in the box at the bottom and press the check mark on the right.
+    ja: 「実習スタートを送る」の後で「このスプライトが押されたとき」をクリックし、「ステージ」を開いてください。下の入力欄に「駅」と入れて、右のチェックを押します。
+    en: After "broadcast Start practice", please click "when this sprite clicked" and open "Stage". Type "station" in the box at the bottom and press the check mark on the right.
   guide1Result:
-    ja: 質問が出て、答えたら「駅は右です」と案内してくれた！
-    en: It asked me, and when I answered, it said "The station is on the right"!
+    ja: 質問が出た！ 答えたら、「駅は右です」って教えてくれたよ。
+    en: It asked me! I answered, and it told me "The station is on the right".
     figure:
       alt:
         ja: 上の場面はロボットの質問と、下の入力欄に入れた「駅」。下の場面は「駅は右です」と話すロボット。
@@ -115,11 +115,11 @@ lines:
         ja: 質問に「駅」と答える
         en: Answering "station"
   guide2Ask:
-    ja: 次は、ひらがなで「えき」と答えてみよう。比べているのは、このブロックだよ。
-    en: Next, answer "the station". This is the block that compares.
+    ja: 次は、ひらがなで「えき」と答えてみてください。比べているのは、このブロックです。
+    en: Next, please answer "the station". This is the block that compares.
   guide2Result:
-    ja: 読み方は同じでも「駅」とは違う文字。だから最後の「駅か公園と入力してね」になったんだ。
-    en: It means the same place, but the text is different from "station". So it ended up at "Please type station or park".
+    ja: 読み方は同じなのに、「駅」とは違う文字なんだ。最後の「駅か公園と入力してね」になっちゃった。
+    en: It's the same place, but the text isn't "station". So I ended up at "Please type station or park".
     figure:
       alt:
         ja: 「答え＝駅」と「答え＝公園」が赤い枠で囲まれ、ロボットは「駅か公園と入力してね」と話している。
@@ -128,13 +128,13 @@ lines:
         ja: 「えき」と答えた場合
         en: When you answer "the station"
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 「えき」も正解にしたいときは？
-    en: What if I want "the station" to be right too?
+    ja: 「えき」でも正解にしてほしいな。漢字に直すの、めんどくさいもん。
+    en: I want "the station" to be right too. Typing it exactly is a pain.
   moreLine1:
-    ja: 「または」で比べる答えを増やせるよ。全部の書き方を並べるより、質問で書き方を伝えるのも一つの手だね。
+    ja: 「または」で、比べる答えを増やせますよ。全部の書き方を並べるより、質問で書き方を伝えるのも一つの手です。
     en:
     - 'You can use "or" to compare with more '
     - span:
@@ -142,8 +142,8 @@ lines:
         text: answers
     - . Instead of listing every spelling, you can also say in the question how to type it.
   moreLine2:
-    ja: クイズの正解と不正解も、同じ形で作れるね。
-    en: I can make right and wrong answers for a quiz in the same way.
+    ja: これ、クイズにもできるね！ 「世界一おいしいものは？」って聞いて、プリンなら正解。
+    en: I could make a quiz with this! "What's the tastiest thing in the world?" Pudding is right.
   moreLine3:
-    ja: そう。名前や住所のような個人の情報は聞かず、作品に必要なことだけを聞こう。
-    en: Yes. Don't ask for personal information such as names and addresses. Ask only what the project needs.
+    ja: 作れますよ。名前や住所のような個人の情報は聞かず、作品に必要なことだけを聞いてくださいね。
+    en: You can. Please do not ask for personal information such as names and addresses. Ask only what the project needs.

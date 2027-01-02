@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗を何度も押すとロボットが端へ行っちゃう。",
+          "text": "旗を何度も押してたら、ロボットが端まで行っちゃった。連れ戻すの、めんどくさいよ。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,7 +101,7 @@
       },
       {
         "Pura.say": {
-          "text": "前の動きで位置が変わったままだからね。開始時に位置を決めれば、同じ条件で試せる。",
+          "text": "前の動きで変わった位置が、そのまま残っているんです。開始時に位置を決めておけば、いつも同じ条件で試せますよ。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
           "styles": [
@@ -111,7 +111,7 @@
       },
       {
         "Moko.say": {
-          "text": "ステージの真ん中を出発点にしてもいい？",
+          "text": "じゃあ、出発点はステージの真ん中でいい？ 選ぶの楽だし。",
           "waitFor": "advance",
           "anchor": "motivationLine2",
           "styles": [
@@ -122,14 +122,14 @@
       {
         "Pura.say": {
           "text": [
-            "中心が横0・縦0。場所を数字の組で表す",
+            "はい、中心は横0・縦0です。このように場所を数字の組で表したものを、",
             {
               "span": {
                 "style": "keyword",
                 "text": "座標"
               }
             },
-            "を使うよ。"
+            "といいます。"
           ],
           "waitFor": "advance",
           "anchor": "motivationLine3",
@@ -194,7 +194,7 @@
       },
       {
         "Moko.say": {
-          "text": "横の数字のxが増えると右？",
+          "text": "横の数字がxだよね。xが増えたら右に行くの？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -204,7 +204,7 @@
       },
       {
         "Pura.say": {
-          "text": "そう。yが増えると上。負の数なら中心より左や下を表す。",
+          "text": "はい、そうです。yが増えると上です。負の数なら、中心より左や下を表します。",
           "waitFor": "advance",
           "anchor": "featureLine1",
           "styles": [
@@ -219,7 +219,7 @@
       },
       {
         "Moko.say": {
-          "text": "向きもxとyで決まるの？",
+          "text": "じゃあ、向きもxとyで決まる？ 覚えることは少ないほうがいいな。",
           "waitFor": "advance",
           "anchor": "featureLine2",
           "styles": [
@@ -229,7 +229,7 @@
       },
       {
         "Pura.say": {
-          "text": "位置と向きは別の情報。右は90度、上は0度。この図で見比べよう。",
+          "text": "残念ながら、位置と向きは別の情報なんです。右は90度、上は0度です。念のため、この図で見比べてくださいね。",
           "waitFor": "advance",
           "anchor": "featureLine3",
           "styles": [
@@ -293,7 +293,7 @@
       },
       {
         "Moko.say": {
-          "text": "左の(-120, 0)から右へ30歩なら、-90になるかな。",
+          "text": "左の(-120, 0)から右へ30歩でしょ。-90かな？",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -311,7 +311,7 @@
                 "text": "座標"
               }
             },
-            "を…、y座標を…にする」で場所を設定し、90度に向け、30歩動かそう。"
+            "を…、y座標を…にする」で場所を設定し、90度に向けて、30歩動かしてみましょう。"
           ],
           "waitFor": "advance",
           "anchor": "practiceLine1",
@@ -322,7 +322,7 @@
       },
       {
         "Moko.say": {
-          "text": "今度は先にドラッグしてから旗を押すね。",
+          "text": "今度は先にドラッグで変なところへ置いて、それから旗を押すね。",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
@@ -333,14 +333,14 @@
       {
         "Pura.say": {
           "text": [
-            "どこからでも同じ到着点になるか、画面の",
+            "よい実験ですね！ どこからでも同じ到着点になるか、画面の",
             {
               "span": {
                 "style": "keyword",
                 "text": "座標"
               }
             },
-            "欄で確かめよう。"
+            "欄で確かめてください。"
           ],
           "waitFor": "advance",
           "anchor": "practiceLine3",
@@ -351,7 +351,7 @@
       },
       {
         "Pura.say": {
-          "text": "位置を決めるのはこのブロック。xを100、yを60に変えて、「実習スタートを送る」をクリックしてみよう。",
+          "text": "位置を決めるのは、このブロックです。xを100、yを60に変えて、「実習スタートを送る」をクリックしてみてください。",
           "waitFor": "advance",
           "anchor": "guide1Ask",
           "styles": [
@@ -364,7 +364,7 @@
       },
       {
         "Moko.say": {
-          "text": "(100, 60)に置かれてから右へ30歩。(130, 60)に着いた！",
+          "text": "(100, 60)に置かれてから右へ30歩。(130, 60)に着いた！ 連れ戻さなくていいの、楽だなあ。",
           "waitFor": "advance",
           "anchor": "guide1Result",
           "styles": [
@@ -379,7 +379,7 @@
       },
       {
         "Pura.say": {
-          "text": "次は向き。90を0に変えたら、どちらへ30歩進むと思う？ 予想してからクリックしよう。",
+          "text": "次は向きです。90を0に変えたら、どちらへ30歩進むと思いますか？ 予想してからクリックしてくださいね。",
           "waitFor": "advance",
           "anchor": "guide2Ask",
           "styles": [
@@ -393,7 +393,7 @@
       },
       {
         "Moko.say": {
-          "text": "今度は上へ進んで(100, 90)。xは変わらず、yだけが30増えたよ。",
+          "text": "上だ！ (100, 90)に着いた。xはそのままで、yだけ30増えてる。",
           "waitFor": "advance",
           "anchor": "guide2Result",
           "styles": [
@@ -408,7 +408,7 @@
       },
       {
         "Pura.say": {
-          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
           "styles": [
@@ -472,7 +472,7 @@
       },
       {
         "Moko.say": {
-          "text": "どこにいたとしてもいったん-120に戻るんだ。",
+          "text": "どこに置いても、いったん-120に戻るんだ。冷蔵庫の前に戻ってくるぼくみたい。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -482,7 +482,7 @@
       },
       {
         "Pura.say": {
-          "text": "位置を設定する命令と、今の位置から動く命令を区別できたね。",
+          "text": "位置を設定する命令と、今の位置から動く命令の違いですね。実はステージの横は-240から240までで……つい話しすぎました。",
           "waitFor": "advance",
           "anchor": "moreLine1",
           "styles": [
@@ -492,7 +492,7 @@
       },
       {
         "Moko.say": {
-          "text": "向きを0度に変えれば上側に進むはず。",
+          "text": "向きを0度にしたら、上に進むはずだよね。もうちょっと試したいな。",
           "waitFor": "advance",
           "anchor": "moreLine2",
           "styles": [
@@ -502,7 +502,7 @@
       },
       {
         "Pura.say": {
-          "text": "初期位置と向きを一つずつ変え、予想と実際を記録しよう。",
+          "text": "ぜひ試してください。初期位置と向きは一つずつ変えて、予想と実際を記録しましょう。",
           "waitFor": "advance",
           "anchor": "moreLine3",
           "styles": [

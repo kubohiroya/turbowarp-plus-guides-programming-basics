@@ -71,7 +71,7 @@ for(let i=0;i<data.length;i++){
    const first=line.indexOf(term),styled=first>=0?[line.slice(0,first),{span:{style:'keyword',text:term}},line.slice(first+term.length)].filter(x=>x!==''):line;
    return {[actor+'.say']:{text:styled,waitFor:'advance',anchor:sec+'Line'+k,styles:[actor.toLowerCase()],...(sec===cues[id]?.[0]&&k===cues[id][1]?{point:cue}:{}),...(sec==='feature'&&k===1?{figure:{asset:'lessonFigure',alt:diagram.alt,caption:diagram.title}}:{})}};
   });
-  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[...shown.speeches,{'Pura.say':{text:id==='plan'?'単元の「自分で組む実習」で制作計画を記録しよう。':id==='present'?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
+  d.scenes[sec]=[...prefix,...speeches,...(sec==='practice'?[...shown.speeches,{'Pura.say':{text:id==='plan'?'単元の「自分で組む実習」で、制作計画を記録してくださいね。':id==='present'?'単元の「自分で組む実習」から、自分の制作SB3を開いて改善しましょう。':'単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。',waitFor:'advance',anchor:'practiceLink',styles:['pura']}}]:[]),...(j<3?[{goto:['motivation','feature','practice','more'][j+1]}]:[])];
  }
  rubric[id]=summary;
  const p={version:1,id,goal,part:partOf(i),term,definition,practice:modify.length<=90?modify:goal,question,rubric:summary,project:'practice/'+id+'-example.sb3',page:'practice/'+id+'.html',requires:prerequisites[id],sequence:['予想・操作','結果を比較','記録・説明'],minutes,stage,titleEn:en};

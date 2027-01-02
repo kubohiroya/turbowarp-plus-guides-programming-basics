@@ -91,7 +91,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗でもクリックでも、30歩進んで案内する同じコードを書いたよ。",
+          "text": "旗でもクリックでも30歩進んで案内、って同じコードを二回も書いたよ。もう書きたくない。",
           "waitFor": "advance",
           "anchor": "motivationLine0",
           "styles": [
@@ -101,7 +101,7 @@
       },
       {
         "Pura.say": {
-          "text": "今度は同じまとまりを何度も書かずに名前を付けて、必要な所から呼び出してみよう。",
+          "text": "その気持ちが大切なんですよ！ まとまりに名前を付ければ、必要な所から呼び出すだけで済みます。",
           "waitFor": "advance",
           "anchor": "motivationLine1",
           "styles": [
@@ -111,7 +111,7 @@
       },
       {
         "Moko.say": {
-          "text": "名前を付けると、その動きがすぐ起こる？",
+          "text": "名前を付けたら、すぐ動き出すの？",
           "waitFor": "advance",
           "anchor": "motivationLine2",
           "styles": [
@@ -121,7 +121,7 @@
       },
       {
         "Pura.say": {
-          "text": "定義だけでは始まらない。呼び出す命令が実行されたときに中身を実行する。",
+          "text": "定義だけでは始まりません。呼び出す命令が実行されたときに、中身を実行します。",
           "waitFor": "advance",
           "anchor": "motivationLine3",
           "styles": [
@@ -185,7 +185,7 @@
       },
       {
         "Moko.say": {
-          "text": "ブロック定義の『ブロックを作る』で名前を入力するのね。",
+          "text": "ブロック定義の『ブロックを作る』で、名前を入れればいいんだよね？",
           "waitFor": "advance",
           "anchor": "featureLine0",
           "styles": [
@@ -195,7 +195,7 @@
       },
       {
         "Pura.say": {
-          "text": "『少し進んで案内』にし、定義の帽子の下に30歩と発話をつなごう。",
+          "text": "はい。名前は『少し進んで案内』にして、定義の帽子の下に30歩と発話をつないでください。",
           "waitFor": "advance",
           "anchor": "featureLine1",
           "styles": [
@@ -211,7 +211,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗とクリックの下に同じ呼び出しを置く。",
+          "text": "あとは旗とクリックの下に、同じ呼び出しを置くだけ？ それは楽だ。",
           "waitFor": "advance",
           "anchor": "featureLine2",
           "styles": [
@@ -221,7 +221,7 @@
       },
       {
         "Pura.say": {
-          "text": "呼び出し途中で定義に移り、終わったら呼び出した側の次の命令に戻る。",
+          "text": "呼び出すと定義に移り、終わったら元の場所の次の命令に戻ります。戻る場所を覚えておく仕組みがまた美しくて……あ、失礼しました。",
           "waitFor": "advance",
           "anchor": "featureLine3",
           "styles": [
@@ -285,7 +285,7 @@
       },
       {
         "Moko.say": {
-          "text": "最初のコードで到着位置を記録したよ。",
+          "text": "最初のコードで、どこに着いたか書いといたよ。",
           "waitFor": "advance",
           "anchor": "practiceLine0",
           "styles": [
@@ -295,7 +295,7 @@
       },
       {
         "Pura.say": {
-          "text": "今は呼び出しだけに置き換え、旗の出発位置を同じにして比較してみよう。",
+          "text": "では、呼び出しだけに置き換えましょう。念のため、旗の出発位置は同じにして比べてくださいね。",
           "waitFor": "advance",
           "anchor": "practiceLine1",
           "styles": [
@@ -305,7 +305,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗もクリックも同じ結果。定義を50歩にしたら？",
+          "text": "旗もクリックも同じ結果だ。じゃあ、定義を50歩にしたら？",
           "waitFor": "advance",
           "anchor": "practiceLine2",
           "styles": [
@@ -315,7 +315,7 @@
       },
       {
         "Pura.say": {
-          "text": "変更場所は定義の1箇所。両方の呼び出しに反映されるはず。",
+          "text": "変更するのは定義の1箇所です。両方の呼び出しに反映されるはずですよ。",
           "waitFor": "advance",
           "anchor": "practiceLine3",
           "styles": [
@@ -325,7 +325,7 @@
       },
       {
         "Pura.say": {
-          "text": "自分で作ったブロックの中身は、この定義にあるよ。呼び出しているのは何か所か、数えてみよう。",
+          "text": "自分で作ったブロックの中身は、この定義にあります。呼び出しているのは何か所か、数えてみてください。",
           "waitFor": "advance",
           "anchor": "guide1Ask",
           "styles": [
@@ -338,7 +338,7 @@
       },
       {
         "Moko.say": {
-          "text": "二か所あった。「実習スタートを受け取ったとき」と「このスプライトが押されたとき」だ。",
+          "text": "二か所あった。「実習スタートを受け取ったとき」と「このスプライトが押されたとき」だよ。",
           "waitFor": "advance",
           "anchor": "guide1Result",
           "styles": [
@@ -353,7 +353,7 @@
       },
       {
         "Pura.say": {
-          "text": "では、定義の中の30を60に変えよう。直すのは、この一か所だけ。",
+          "text": "では、定義の中の30を60に変えてください。直すのは、この一か所だけです。",
           "waitFor": "advance",
           "anchor": "guide2Ask",
           "styles": [
@@ -367,7 +367,7 @@
       },
       {
         "Moko.say": {
-          "text": "旗の代わりの帽子からも、クリックからも、60歩になった。一か所直せば、両方に効くんだね。",
+          "text": "旗の代わりの帽子も、クリックも、60歩になった。一か所直すだけで両方に効くの、最高じゃん！",
           "waitFor": "advance",
           "anchor": "guide2Result",
           "styles": [
@@ -382,7 +382,7 @@
       },
       {
         "Pura.say": {
-          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。",
+          "text": "単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。",
           "waitFor": "advance",
           "anchor": "practiceLink",
           "styles": [
@@ -446,7 +446,7 @@
       },
       {
         "Moko.say": {
-          "text": "二つの呼び出しで50歩ずつ進んだよ。",
+          "text": "どっちの呼び出しも、50歩ずつ進んだよ。",
           "waitFor": "advance",
           "anchor": "moreLine0",
           "styles": [
@@ -456,7 +456,7 @@
       },
       {
         "Pura.say": {
-          "text": "重複を見つけて、名前を付けると変更が楽になる。",
+          "text": "重複を見つけて名前を付けると、後の変更がとても楽になります。",
           "waitFor": "advance",
           "anchor": "moreLine1",
           "styles": [
@@ -466,7 +466,7 @@
       },
       {
         "Moko.say": {
-          "text": "でも命令が一つだけでも部品にした方がいい？",
+          "text": "じゃあ、命令が一つだけでも全部ブロックにしたほうがいい？ おにぎり一個にお弁当箱を使う感じだけど。",
           "waitFor": "advance",
           "anchor": "moreLine2",
           "styles": [
@@ -476,7 +476,7 @@
       },
       {
         "Pura.say": {
-          "text": "必要な時にまとめよう。次は同じ部品に違う距離を指定するよ。",
+          "text": "必要な時にまとめれば十分ですよ。次は、同じ部品に違う距離を指定しましょう。",
           "waitFor": "advance",
           "anchor": "moreLine3",
           "styles": [

@@ -25,33 +25,33 @@ strings:
   en: No records
 lines:
   motivationLine0:
-    ja: 案内回数だけじゃなく、訪れた場所全部を覚えたい。
-    en: I want to remember every place I visited, not only the count.
+    ja: 回数だけじゃつまんない。行った場所も全部覚えててほしいな。ぼくは忘れるから。
+    en: Just a count is boring. I want it to remember every place I visited. Because I won't.
   motivationLine1:
-    ja: 変数は一つの値。複数の値を順序付きで持つならリストを使おう。
+    ja: 変数が持つのは一つの値です。複数の値を順序付きで持つなら、リストを使いましょう。
     en:
-    - 'A variable is one value. To keep several values in order, use a '
+    - "A variable holds one value. To keep several values in order, please use a "
     - span:
         style: keyword
         text: list
     - .
   motivationLine2:
-    ja: 同じ駅を二回訪ねることもあるよ。
-    en: I might visit the same station twice.
+    ja: 同じ駅に二回行ったら？ 駅弁がおいしくてさ。
+    en: What if I go to the same station twice? The lunch boxes there are so good.
   motivationLine3:
-    ja: 同じ文字列も別の項目として入る。最初の項目は番号1。
+    ja: 同じ文字列でも、別々の項目として入りますよ。最初の項目は番号1です。
     en: The same text goes in as separate items. The first item is number 1.
   featureLine0:
-    ja: 空のリストから1番目を取り出したら？
+    ja: 空っぽのリストから1番目を取ろうとしたら、どうなるの？
     en:
-    - 'What if I take item 1 from an empty '
+    - "What if I try to take item 1 from an empty "
     - span:
         style: keyword
         text: list
-    - '?'
+    - "?"
   featureLine1:
-    ja: 項目がないので、先に長さが0か調べる。入っていれば番号で取り出せるよ。
-    en: There's no item, so check first whether the length is 0. If something is in it, you can take it by number.
+    ja: 項目がないので、取り出せません。先に長さが0かどうかを調べてください。入っていれば、番号で取り出せます。
+    en: There is no item to take. Please check first whether the length is 0. If something is in it, you can take it by number.
     figure:
       alt:
         ja: 駅を2回、公園を1回追加すると重複して3項目
@@ -60,39 +60,39 @@ lines:
         ja: 順番・項目番号・長さ
         en: Order, item number and length
   featureLine2:
-    ja: リストには駅や公園という文字列を入れられるんだね。
+    ja: リストに入れていいのは数字だけ？ 駅とか公園とかは？
     en:
-    - 'The '
+    - "Can the "
     - span:
         style: keyword
         text: list
-    - ' can hold text such as station and park.'
+    - " only hold numbers? What about station or park?"
   featureLine3:
-    ja: 個々の値と、順番と、長さを区別しよう。
-    en: Tell the values, their order and the length apart.
+    ja: はい、文字列も入れられますよ。大事なことなので繰り返しますが、個々の値と、順番と、長さは別のものです。
+    en: "Yes, it can hold text too. This is important, so let me say it again: the values, their order and the length are different things."
   practiceLine0:
-    ja: 旗で全部消して、クリックで駅を追加したよ。
+    ja: 旗で全部消して、クリックで駅を追加するようにしたよ。
     en: The flag deletes everything, and a click adds station.
   practiceLine1:
-    ja: 追加の後なら1番目は存在する。リスト表示で確認してから読み取ろう。
+    ja: 追加の後なら、1番目がありますね。リスト表示で確認してから、読み取ってください。
     en:
-    - 'After adding, item 1 exists. Check the '
+    - "After adding, item 1 exists. Please check the "
     - span:
         style: keyword
         text: list
-    - ' on the screen, then read it.'
+    - " on the screen, then read it."
   practiceLine2:
-    ja: 右キーで公園を追加すると順番はどうなる？
-    en: If the right key adds park, what's the order?
+    ja: 右キーで公園を足したら、どこに入るの？ 割り込み？
+    en: If the right key adds park, where does it go? Does it cut in line?
   practiceLine3:
-    ja: 末尾に追加される。駅、駅、公園なら1番目は駅、件数は3。
-    en: It goes to the end. With station, station, park, item 1 is station and the length is 3.
+    ja: きちんと末尾に並びます。駅、駅、公園なら、1番目は駅、件数は3です。
+    en: It goes politely to the end. With station, station, park, item 1 is station and the length is 3.
   guide1Ask:
-    ja: 「実習スタートを送る」の後で、「このスプライトが押されたとき」を2回、次に「右向き矢印キー」のかたまりを1回クリックしよう。毎回セリフが消えるまで待ってね。上の「変数」を押して「訪問記録」を見てね。
-    en: After "broadcast Start practice", click "when this sprite clicked" 2 times, then the "right arrow key" script once. Wait each time until the words disappear. Press "Variables" at the top and look at "visits".
+    ja: 「実習スタートを送る」の後で、「このスプライトが押されたとき」を2回、次に「右向き矢印キー」のかたまりを1回クリックしてください。毎回セリフが消えるまで待ちます。記録は、上の「変数」の「訪問記録」です。
+    en: After "broadcast Start practice", please click "when this sprite clicked" 2 times, then the "right arrow key" script once. Wait each time until the words disappear. Press "Variables" at the top to see "visits".
   guide1Result:
-    ja: 駅、駅、公園の順に3つ入った。同じ「駅」でも、別の項目として残るんだ。
-    en: 'Three went in: station, station, park. The same "station" stays as separate items.'
+    ja: 駅、駅、公園の順に3つ入った。同じ「駅」でも、まとめられずに二つ残ってる。
+    en: "Three went in: station, station, park. The two \"station\" items are both there. They didn't get merged."
     figure:
       alt:
         ja: 訪問記録のリストに、1番目が駅、2番目が駅、3番目が公園と並んでいる。長さは3。
@@ -101,11 +101,11 @@ lines:
         ja: 追加した順に並んだリスト
         en: A list in the order you added
   guide2Ask:
-    ja: スペースキーのかたまりは、記録の1番目を話すよ。この番号を3に変えて、クリックしてみよう。
-    en: The space key script says item 1 of the records. Change this number to 3 and click it.
+    ja: スペースキーのかたまりは、記録の1番目を話します。この番号を3に変えて、クリックしてみてください。
+    en: The space key script says item 1 of the records. Please change this number to 3 and click it.
   guide2Result:
-    ja: 3番目の「公園」になった。番号は、中身ではなく並んだ場所を指しているんだね。
-    en: Now it's item 3, "park". The number points to the place in the order, not to what's in it.
+    ja: 3番目の「公園」になった。番号は中身じゃなくて、並んでる場所のことなんだ。
+    en: Now it's item 3, "park". So the number is the place in line, not what's in it.
     figure:
       alt:
         ja: スペースキーのスクリプトの「訪問記録の3番目」が赤い枠で囲まれ、ロボットが「公園」と話している。
@@ -114,17 +114,17 @@ lines:
         ja: 3番目を話すように変えた後
         en: After changing it to say item 3
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 最後に旗を押したら空になった。
-    en: At the end I pressed the flag, and it was empty.
+    ja: 最後に旗を押したら、空っぽになった。
+    en: I pressed the flag at the end, and it's empty.
   moreLine1:
-    ja: 新たな試行で記録を消すのも初期化。
+    ja: 新しい試行のために記録を消すのも、初期化です。
     en: Deleting the records for a new try is a reset too.
   moreLine2:
-    ja: 空の時と、同じ値を2回入れた時を比較したよ。
-    en: I compared the empty list with one that has the same value twice.
+    ja: 空っぽのときと、同じ値が2回入ってるときを比べたよ。数えなくていいから楽だった。
+    en: I compared the empty one with one that has the same value twice. I didn't have to count, so it was easy.
   moreLine3:
-    ja: 項目番号と件数を説明して、次は処理そのものをまとめよう。
-    en: Explain the item number and the length. Next we'll group the commands themselves.
+    ja: 項目番号と件数を説明してみてください。0番から数える言語も多く、その理由が実に……いえ、次は処理をまとめましょう。
+    en: Please explain the item number and the length. Many languages count from 0, and the reason is truly... no, next we will group the commands themselves.

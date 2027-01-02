@@ -23,33 +23,33 @@ strings:
   en: '["distance"]'
 lines:
   motivationLine0:
-    ja: 同じ部品なのに、旗では20歩、クリックでは50歩進めたい。
-    en: It's the same block, but I want 20 steps for the flag and 50 for the click.
+    ja: 旗では20歩、クリックでは50歩にしたい。でも、ブロックを二つ作るのはやだなあ。
+    en: I want 20 steps for the flag and 50 for the click. But I don't want to make two blocks.
   motivationLine1:
-    ja: 違う部品を二つ作る代わりに、呼び出しごとに違う値を渡せる引数を使おう。
+    ja: 一つで済みますよ。呼び出しごとに違う値を渡せる、引数を使いましょう。
     en:
-    - 'You don''t need two blocks. Use an '
+    - "One is enough. Let us use an "
     - span:
         style: keyword
         text: argument
-    - ', which gives a different value in each call.'
+    - ", which gives a different value in each call."
   motivationLine2:
-    ja: それは変数と同じ？
-    en: Is that the same as a variable?
+    ja: 変数と何が違うの？ 同じに見えるよ。
+    en: How's that different from a variable? They look the same to me.
   motivationLine3:
-    ja: 変数は名前の付いた値を保持して更新する。引数は呼び出した時にその処理へ渡される値だ。
+    ja: 変数は、名前の付いた値を保持して更新します。引数は、呼び出した時にその処理へ渡される値なんです。
     en:
-    - 'A variable keeps a value under a name and updates it. An '
+    - "A variable keeps a value under a name and updates it. An "
     - span:
         style: keyword
         text: argument
-    - ' is a value given to the block when it''s called.'
+    - " is a value given to the block when it is called."
   featureLine0:
-    ja: 『進む』ブロックを作り、数値または文字列の入力に『距離』を付けたよ。
+    ja: 『進む』ブロックを作って、数値または文字列の入力に『距離』って付けたよ。
     en: I made a "move forward" block and added a number or text input called "distance".
   featureLine1:
-    ja: 定義の帽子の入力『距離』を、動かす歩数の欄へドラッグして入れよう。
-    en: Drag "distance" from the define hat into the box for the steps.
+    ja: 定義の帽子にある『距離』を、動かす歩数の欄へドラッグして入れてください。
+    en: Please drag "distance" from the define hat into the box for the steps.
     figure:
       alt:
         ja: 20、50、0、負の距離を同じ定義で使う
@@ -58,29 +58,29 @@ lines:
         ja: 引数：入力による動作の違い
         en: 'Arguments: input changes the move'
   featureLine2:
-    ja: 距離のブロックが丸いから、そこに値が入るんだね。
-    en: The distance block is round, so a value goes there.
+    ja: 『距離』も丸いね。丸いのは値、だったよね？
+    en: The distance block is round too. Round means a value, right?
   featureLine3:
-    ja: 呼び出しに20を入れると距離が20、50なら50として使われる。
-    en: With 20 in the call, distance is used as 20. With 50, it's 50.
+    ja: よく覚えていましたね！ 呼び出しに20を入れると距離は20、50なら50として使われます。
+    en: You remembered well! With 20 in the call, distance is used as 20. With 50, it is 50.
   practiceLine0:
-    ja: 旗では20、クリックでは50にした。
-    en: I put 20 for the flag and 50 for the click.
+    ja: 旗は20、クリックは50にしたよ。
+    en: 20 for the flag, 50 for the click. Done.
   practiceLine1:
-    ja: 位置を一度戻してから、旗→クリックの到着座標を予想して確かめよう。
-    en: Go back to the start once. Predict the coordinates after flag → click, then check.
+    ja: 位置を一度戻してから、旗→クリックの順に着く座標を予想して、確かめてください。
+    en: Please go back to the start once. Predict the coordinates after flag → click, then check.
   practiceLine2:
-    ja: -120から-100、クリックで-50だね。0と-20では？
-    en: -100 from -120, and -50 after the click. What about 0 and -20?
+    ja: -120から-100、クリックで-50だね。じゃあ、0とか-20を入れたら？
+    en: -100 from -120, and -50 after the click. So what if I put in 0 or -20?
   practiceLine3:
-    ja: 0なら進まない。負の歩数なら向きと反対側へ動く。開始条件をそろえて試してね。
-    en: With 0 it doesn't move. With a negative number it moves the opposite way. Use the same starting conditions.
+    ja: 0なら進みません。負の歩数なら、向きと反対側へ動きます。開始条件をそろえて試してくださいね。
+    en: With 0 it does not move. With a negative number it moves the opposite way. Please use the same starting conditions.
   guide1Ask:
-    ja: 呼び出すときの20を80に変えて、「実習スタートを送る」をクリックしよう。定義は触らないよ。
-    en: Change 20 in the call to 80 and click "broadcast Start practice". Don't touch the definition.
+    ja: 呼び出すときの20を80に変えて、「実習スタートを送る」をクリックしてください。定義には触らなくて大丈夫です。
+    en: Please change 20 in the call to 80 and click "broadcast Start practice". You do not need to touch the definition.
   guide1Result:
-    ja: 80歩進んで、x=-40に着いた。クリックのほうは50のまま。呼ぶたびに違う値を渡せるんだね。
-    en: It moved 80 steps and arrived at x = -40. The click still has 50. Each call can give a different value.
+    ja: 80歩進んで、x=-40に着いた。クリックのほうは50のまま。「大盛り」「並」って注文を変えるみたいだね。
+    en: It moved 80 steps to x = -40. The click still has 50. It's like ordering "large" or "regular".
     figure:
       alt:
         ja: 旗のスクリプトは「進む80」、クリックのスクリプトは「進む50」。ロボットはx=-40にいる。
@@ -89,11 +89,11 @@ lines:
         ja: 渡す値を変えた後のブロックと結果
         en: The blocks after changing the value you give, and the result
   guide2Ask:
-    ja: 間違えやすいのは定義の中。丸い「距離」を外して、ここに30と書くとどうなる？
-    en: The easy mistake is inside the definition. What if you take out the round "distance" and write 30 here?
+    ja: 間違えやすいのは、定義の中です。丸い「距離」を外して、ここに30と書くとどうなるでしょうか？
+    en: The easy mistake is inside the definition. What happens if you take out the round "distance" and write 30 here?
   guide2Result:
-    ja: 20を渡しても、50を渡しても、30歩しか進まない。渡した値を定義の中で使わないと、効き目がないんだ。
-    en: It moves only 30 steps, whether I give 20 or 50. The value has no effect unless the definition uses it.
+    ja: 20を渡しても50を渡しても、30歩だけ。定義が受け取った値を使ってないんだ。注文を聞いてないお店だ！
+    en: 20 or 50, it only moves 30 steps. The definition isn't using the value it gets. That shop doesn't listen to orders!
     figure:
       alt:
         ja: 「定義 進む 距離」の中が「30歩動かす」になっている。20を渡したロボットはx=-90にいる。
@@ -102,22 +102,22 @@ lines:
         ja: 「距離」を使わない定義にした場合
         en: A definition that doesn't use "distance"
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 値を渡して動かすけど、計算結果を直接取り出すことはできる？
-    en: I give it a value and it moves. Can I also take out the result of a calculation?
+    ja: 値を渡したら動くけど、計算の答えを返してもらうこともできるの？
+    en: I give it a value and it moves. Can it hand me back the answer to a calculation too?
   moreLine1:
-    ja: 通常のScratchの定義ブロックは命令であり、丸い報告ブロックとして値を直接返すわけではないよ。
-    en: An ordinary define block in Scratch is a command. It doesn't return a value like a round reporter block.
+    ja: 通常のScratchの定義ブロックは命令なので、丸いブロックのように値を直接返すことはできないんです。
+    en: An ordinary define block in Scratch is a command, so it cannot return a value directly the way a round block does.
   moreLine2:
-    ja: 引数があれば、距離ごとに別の処理を書かずに済むね。
+    ja: そっか。でも引数があれば、距離ごとに作らなくていいもんね。ぼくには十分！
     en:
-    - 'With an '
+    - "Oh well. With an "
     - span:
         style: keyword
         text: argument
-    - ', I don''t need a separate script for each distance.'
+    - ", I don't need one for each distance. Good enough for me!"
   moreLine3:
-    ja: 統合課題で入力と変数もつなげよう。値を渡す場所と使う場所を説明してね。
-    en: In the combined task, connect input and variables too. Explain where the value is given and where it's used.
+    ja: 統合課題で、入力と変数もつなげましょう。渡す側と受ける側の値には、別々の呼び名があって……名前はさておき、渡す場所と使う場所を説明してくださいね。
+    en: In the combined task, let us connect input and variables too. Programmers have separate names for the value you give and... never mind the names. Please explain where the value is given and where it is used.

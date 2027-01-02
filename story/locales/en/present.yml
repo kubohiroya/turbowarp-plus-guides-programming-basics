@@ -31,28 +31,28 @@ strings:
   en: Finished. Press the flag to restart
 lines:
   motivationLine0:
-    ja: 自分では動かせるけれど、初めての人も使えるかな。
-    en: I can use it, but can someone who sees it for the first time?
+    ja: ぼくは動かせるけど、初めての人にも使えるのかな？
+    en: I can use it. But can someone who's never seen it?
   motivationLine1:
-    ja: 作った人と初めて使う人では見え方が違う。目的や操作で迷うところを調べよう。
-    en: The person who made it and a first-time user see it differently. Find out where the purpose or the controls are confusing.
+    ja: 作った人と初めて使う人では、見え方が違います。目的や操作で迷うところを調べましょう。
+    en: The person who made it and a first-time user see it differently. Let us find out where the purpose or the controls are confusing.
   motivationLine2:
-    ja: まず説明せず他の人に試してもらうね。
-    en: First I'll let someone try it without explaining.
+    ja: じゃあ、何も説明しないで誰かにやってもらうね。説明するの、めんどくさいし。
+    en: So I'll let someone try it and explain nothing. Explaining is a pain anyway.
   motivationLine3:
-    ja: 一人なら別条件の自己テストで代替できる。ただし他者試用とは区別して記録しよう。
-    en: If you're alone, you can test it yourself under other conditions. But write that down separately from a trial by someone else.
+    ja: 実は、それが一番よい調べ方なんです！ 一人なら別条件の自己テストでも代替できますが、他者試用とは区別して記録してくださいね。
+    en: That is actually the best way to find out! If you are alone, you can test it yourself under other conditions, but please write that down separately from a trial by someone else.
   featureLine0:
-    ja: 案内の終わり方が分かりにくかったみたい。
-    en: It seems it wasn't clear how the guide ends.
+    ja: 案内がどこで終わったか、分かりにくかったみたい。
+    en: They couldn't really tell where the guide ended.
   featureLine1:
-    ja: 起きたことを先に記録し、どこを改善すればよいか考えよう。
+    ja: 起きたことを先に記録しましょう。どこを改善すればよいかは、その後で考えます。
     en:
-    - 'Write down what happened first, then think about which '
+    - "Please write down what happened first. After that, think about which "
     - span:
         style: keyword
         text: improvement
-    - ' to make.'
+    - " to make."
     figure:
       alt:
         ja: 同じ条件で比較し、改善版を別名保存
@@ -61,34 +61,34 @@ lines:
         ja: 試用の前後を記録する
         en: Before and after the trial
   featureLine2:
-    ja: 終了時にもう一度旗を押すよう表示したらどうかな。
-    en: What if the end message says to press the flag again?
+    ja: 終わったときに「もう一度旗を押して」って出したら、ぼくが説明しなくて済むよね？
+    en: If it says "press the flag again" at the end, I don't have to explain, right?
   featureLine3:
-    ja: 試用した条件を同じにして、変更前と後を比べよう。
-    en: Use the same conditions for the trial, and compare before and after the change.
+    ja: とてもよい案です。念のため、試用した条件を同じにして、変更前と後を比べてください。
+    en: That is a very good idea. To be safe, please use the same conditions for the trial, and compare before and after the change.
   practiceLine0:
-    ja: 改善前のSB3はそのままにして、コピーを編集したよ。
+    ja: 改善する前のSB3は取っといて、コピーのほうをいじったよ。
     en:
-    - 'I kept the SB3 from before the '
+    - "I kept the SB3 from before the "
     - span:
         style: keyword
         text: improvement
-    - ' and edited a copy.'
+    - " and worked on a copy."
   practiceLine1:
-    ja: 入力、境界、再開始の確認も再度行う。変えなかった機能が壊れていないか確かめよう。
-    en: Check the input, the boundary and a restart again. Make sure that the features you didn't change still work.
+    ja: 安心な進め方ですね。入力、境界、再開始も再度確認して、変えなかった機能が壊れていないか確かめましょう。
+    en: That is a safe way to work. Please check the input, the boundary and a restart again. Make sure that the features you did not change still work.
   practiceLine2:
-    ja: 変えた部分だけじゃなく全体を見ておくんだね。
-    en: So I look at the whole project, not only the part I changed.
+    ja: えー、変えたところだけじゃダメなの？ ……あ、前に一気に足して壊したっけ。全部見るよ。
+    en: Aw, not just the part I changed? ...Oh right, I broke it once by adding too much. I'll check it all.
   practiceLine3:
-    ja: 使いにくさから考えた変更とテスト結果を記録してね。
-    en: Write down the change that came from what was hard to use, and the test results.
+    ja: 使いにくさから考えた変更と、テスト結果も記録してくださいね。
+    en: Please write down the change that came from what was hard to use, and the test results.
   guide1Ask:
-    ja: 試した人が「終了」の後で迷っていた。改善したのは、このセリフだよ。4回クリックして確かめよう。上の「変数」を押して「案内回数」を見てね。
-    en: Someone who tried it didn't know what to do after "Finished". This message is what we improved. Click 4 times and check. Press "Variables" at the top and look at "guide count".
+    ja: 試した人が「終了」の後で迷っていたので、このセリフを改善しました。4回クリックして確かめてください。上の「変数」を押すと、「案内回数」が見られます。
+    en: Someone who tried it did not know what to do after "Finished", so this message was improved. Please click 4 times and check. Press "Variables" at the top to see "guide count".
   guide1Result:
-    ja: 「終了。旗で再開」なら、次に何をすればいいか分かるね。
-    en: With "Finished. Press the flag to restart", I know what to do next.
+    ja: 「終了。旗で再開」だって。これなら、次に何をすればいいか聞かなくても分かる！
+    en: It says "Finished. Press the flag to restart". Now I know what to do next without asking!
     figure:
       alt:
         ja: 「でなければ」の中が「終了。旗で再開と1秒言う」になっている。案内回数3で、ロボットがそのセリフを話している。
@@ -97,27 +97,27 @@ lines:
         ja: 改善した後のブロックと結果
         en: The blocks after the improvement, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から、自分の制作SB3を開いて改善しよう。
-    en: Open your own SB3 from "Build it yourself" in the unit, and improve it.
+    ja: 単元の「自分で組む実習」から、自分の制作SB3を開いて改善しましょう。
+    en: Please open your own SB3 from "Build it yourself" in the unit, and improve it.
   moreLine0:
-    ja: 改善版を別名保存して開き直して動いた。
+    ja: 改善版を別の名前で保存して、開き直しても動いたよ。
     en:
-    - 'I saved the version with the '
+    - "I saved the version with the "
     - span:
         style: keyword
         text: improvement
-    - ' under another name, opened it again, and it worked.'
+    - " under another name, opened it again, and it still works."
   moreLine1:
-    ja: どんな作品を作り、何を確かめ、どう改善したか、自分の言葉でまとめよう。
+    ja: どんな作品を作り、何を確かめ、どう改善したか、自分の言葉でまとめてみてください。
     en:
-    - 'What did you make, what did you check, and what was your '
+    - "What did you make, what did you check, and what was your "
     - span:
         style: keyword
         text: improvement
-    - '? Say it in your own words.'
+    - "? Please say it in your own words."
   moreLine2:
-    ja: 作品を公開しなくてもいい？
-    en: Is it OK not to publish it?
+    ja: 勉強は嫌いだけど、作るのは楽しかったな。ねえ、作品って公開しなくてもいいの？
+    en: I hate studying, but making this was fun. Hey, is it OK not to publish it?
   moreLine3:
-    ja: もちろん。SB3と説明を自分の端末に残せば十分。次は関心のある専門講座へ進もう。
-    en: Of course. It's enough to keep the SB3 and your notes on your own device. Next, go on to a course that interests you.
+    ja: もちろんです。SB3と説明を自分の端末に残せば十分ですよ。次は、関心のある専門講座へどうぞ。わたしのおすすめは……全部です！
+    en: Of course. It is enough to keep the SB3 and your notes on your own device. Next, please go on to a course that interests you. I recommend... all of them!

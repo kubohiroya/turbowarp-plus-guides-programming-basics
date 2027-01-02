@@ -21,23 +21,23 @@ strings:
   en: This way
 lines:
   motivationLine0:
-    ja: 旗でもクリックでも、30歩進んで案内する同じコードを書いたよ。
-    en: 'I wrote the same code for the flag and for the click: move 30 steps and guide.'
+    ja: 旗でもクリックでも30歩進んで案内、って同じコードを二回も書いたよ。もう書きたくない。
+    en: Move 30 steps and guide, for the flag and for the click. I wrote the same code twice. Never again.
   motivationLine1:
-    ja: 今度は同じまとまりを何度も書かずに名前を付けて、必要な所から呼び出してみよう。
-    en: This time, don't write the same group again and again. Give it a name and call it where you need it.
+    ja: その気持ちが大切なんですよ！ まとまりに名前を付ければ、必要な所から呼び出すだけで済みます。
+    en: That feeling is a good thing! If you give the group a name, you only need to call it where you need it.
   motivationLine2:
-    ja: 名前を付けると、その動きがすぐ起こる？
+    ja: 名前を付けたら、すぐ動き出すの？
     en: Does it run as soon as I name it?
   motivationLine3:
-    ja: 定義だけでは始まらない。呼び出す命令が実行されたときに中身を実行する。
-    en: The definition alone doesn't start. What's inside runs when a block that calls it runs.
+    ja: 定義だけでは始まりません。呼び出す命令が実行されたときに、中身を実行します。
+    en: The definition alone does not start. What is inside runs when a block that calls it runs.
   featureLine0:
-    ja: ブロック定義の『ブロックを作る』で名前を入力するのね。
-    en: I type the name in "Make a Block" in My Blocks.
+    ja: ブロック定義の『ブロックを作る』で、名前を入れればいいんだよね？
+    en: I type the name in "Make a Block" in My Blocks, right?
   featureLine1:
-    ja: 『少し進んで案内』にし、定義の帽子の下に30歩と発話をつなごう。
-    en: Call it "step and guide", and join the 30 steps and the message under its define hat.
+    ja: はい。名前は『少し進んで案内』にして、定義の帽子の下に30歩と発話をつないでください。
+    en: Yes. Please call it "step and guide", and join the 30 steps and the message under its define hat.
     figure:
       alt:
         ja: 定義を1箇所変えると2箇所の呼び出しに反映
@@ -46,29 +46,29 @@ lines:
         ja: 重複した処理を一つに
         en: One place for repeated steps
   featureLine2:
-    ja: 旗とクリックの下に同じ呼び出しを置く。
-    en: I put the same call under the flag and under the click.
+    ja: あとは旗とクリックの下に、同じ呼び出しを置くだけ？ それは楽だ。
+    en: Then I just put the same call under the flag and under the click? That's easy.
   featureLine3:
-    ja: 呼び出し途中で定義に移り、終わったら呼び出した側の次の命令に戻る。
-    en: At the call, it goes to the definition. When that's done, it goes back to the next command after the call.
+    ja: 呼び出すと定義に移り、終わったら元の場所の次の命令に戻ります。戻る場所を覚えておく仕組みがまた美しくて……あ、失礼しました。
+    en: At the call, it goes to the definition. When that is done, it goes back to the next command after the call. The way it remembers where to return is beautiful, and... oh, excuse me.
   practiceLine0:
-    ja: 最初のコードで到着位置を記録したよ。
+    ja: 最初のコードで、どこに着いたか書いといたよ。
     en: I wrote down where the first code arrived.
   practiceLine1:
-    ja: 今は呼び出しだけに置き換え、旗の出発位置を同じにして比較してみよう。
-    en: Now replace it with only the calls. Keep the same start for the flag and compare.
+    ja: では、呼び出しだけに置き換えましょう。念のため、旗の出発位置は同じにして比べてくださいね。
+    en: Now please replace it with only the calls. To be safe, keep the same start for the flag and compare.
   practiceLine2:
-    ja: 旗もクリックも同じ結果。定義を50歩にしたら？
-    en: The flag and the click give the same results. What if the definition says 50 steps?
+    ja: 旗もクリックも同じ結果だ。じゃあ、定義を50歩にしたら？
+    en: Same results for the flag and the click. So what if the definition says 50 steps?
   practiceLine3:
-    ja: 変更場所は定義の1箇所。両方の呼び出しに反映されるはず。
+    ja: 変更するのは定義の1箇所です。両方の呼び出しに反映されるはずですよ。
     en: You change one place, the definition. Both calls should follow.
   guide1Ask:
-    ja: 自分で作ったブロックの中身は、この定義にあるよ。呼び出しているのは何か所か、数えてみよう。
-    en: What's inside the block you made is in this definition. Count how many places call it.
+    ja: 自分で作ったブロックの中身は、この定義にあります。呼び出しているのは何か所か、数えてみてください。
+    en: What is inside the block you made is in this definition. Please count how many places call it.
   guide1Result:
-    ja: 二か所あった。「実習スタートを受け取ったとき」と「このスプライトが押されたとき」だ。
-    en: 'There were two: "when I receive Start practice" and "when this sprite clicked".'
+    ja: 二か所あった。「実習スタートを受け取ったとき」と「このスプライトが押されたとき」だよ。
+    en: 'Found two: "when I receive Start practice" and "when this sprite clicked".'
     figure:
       alt:
         ja: 「定義 少し進んで案内」と、旗のスクリプト、クリックのスクリプトにある「少し進んで案内」二か所が赤い枠で囲まれている。
@@ -77,11 +77,11 @@ lines:
         ja: 一つの定義と二か所の呼び出し
         en: One definition and two calls
   guide2Ask:
-    ja: では、定義の中の30を60に変えよう。直すのは、この一か所だけ。
-    en: Now change 30 to 60 in the definition. This is the only place to change.
+    ja: では、定義の中の30を60に変えてください。直すのは、この一か所だけです。
+    en: Now please change 30 to 60 in the definition. This is the only place to change.
   guide2Result:
-    ja: 旗の代わりの帽子からも、クリックからも、60歩になった。一か所直せば、両方に効くんだね。
-    en: Now it's 60 steps from the hat that stands in for the flag and from the click. One change works for both.
+    ja: 旗の代わりの帽子も、クリックも、60歩になった。一か所直すだけで両方に効くの、最高じゃん！
+    en: It's 60 steps from the hat that stands in for the flag and from the click. One change, both fixed. That's the best!
     figure:
       alt:
         ja: 「定義 少し進んで案内」の中が「60歩動かす」に変わっている。二つの呼び出しを1回ずつ動かしたロボットはx=0にいる。
@@ -90,17 +90,17 @@ lines:
         ja: 定義を一か所直した後のブロックと結果
         en: The blocks after changing one place in the definition, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: 二つの呼び出しで50歩ずつ進んだよ。
+    ja: どっちの呼び出しも、50歩ずつ進んだよ。
     en: Both calls moved 50 steps each.
   moreLine1:
-    ja: 重複を見つけて、名前を付けると変更が楽になる。
-    en: Find what's repeated and name it, and changes become easier.
+    ja: 重複を見つけて名前を付けると、後の変更がとても楽になります。
+    en: If you find what is repeated and name it, later changes become much easier.
   moreLine2:
-    ja: でも命令が一つだけでも部品にした方がいい？
-    en: Should I make a block even for a single command?
+    ja: じゃあ、命令が一つだけでも全部ブロックにしたほうがいい？ おにぎり一個にお弁当箱を使う感じだけど。
+    en: So should I make a block even for one command? Feels like a big lunch box for one rice ball.
   moreLine3:
-    ja: 必要な時にまとめよう。次は同じ部品に違う距離を指定するよ。
-    en: Group them when you need to. Next, we'll give the same block different distances.
+    ja: 必要な時にまとめれば十分ですよ。次は、同じ部品に違う距離を指定しましょう。
+    en: It is enough to group them when you need to. Next, we will give the same block different distances.

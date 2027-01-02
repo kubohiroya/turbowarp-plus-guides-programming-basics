@@ -17,28 +17,28 @@ strings:
   en: '01: joining blocks and the order they run in'
 lines:
   motivationLine0:
-    ja: 旗を何度も押すとロボットが端へ行っちゃう。
-    en: If I press the flag again and again, the robot goes off to the edge.
+    ja: 旗を何度も押してたら、ロボットが端まで行っちゃった。連れ戻すの、めんどくさいよ。
+    en: I kept pressing the flag, and the robot went off to the edge. Bringing it back is a pain.
   motivationLine1:
-    ja: 前の動きで位置が変わったままだからね。開始時に位置を決めれば、同じ条件で試せる。
-    en: That's because it stays where the last move left it. Set the position at the start, and you can test under the same conditions.
+    ja: 前の動きで変わった位置が、そのまま残っているんです。開始時に位置を決めておけば、いつも同じ条件で試せますよ。
+    en: It stays where the last move left it. If you set the position at the start, you can always test under the same conditions.
   motivationLine2:
-    ja: ステージの真ん中を出発点にしてもいい？
-    en: Can the middle of the stage be the start?
+    ja: じゃあ、出発点はステージの真ん中でいい？ 選ぶの楽だし。
+    en: So can the start be the middle of the stage? That's easy to pick.
   motivationLine3:
-    ja: 中心が横0・縦0。場所を数字の組で表す座標を使うよ。
+    ja: はい、中心は横0・縦0です。このように場所を数字の組で表したものを、座標といいます。
     en:
-    - 'The center is 0 across and 0 up. We use '
+    - "Certainly. The center is 0 across and 0 up. A pair of numbers that shows a place like this is called "
     - span:
         style: keyword
         text: coordinates
-    - ', a pair of numbers that shows a place.'
+    - .
   featureLine0:
-    ja: 横の数字のxが増えると右？
-    en: If x, the number across, gets bigger, is that right?
+    ja: 横の数字がxだよね。xが増えたら右に行くの？
+    en: The number across is x, right? If x gets bigger, does it go right?
   featureLine1:
-    ja: そう。yが増えると上。負の数なら中心より左や下を表す。
-    en: Yes. When y gets bigger, it's up. A negative number is left of or below the center.
+    ja: はい、そうです。yが増えると上です。負の数なら、中心より左や下を表します。
+    en: Yes, it does. When y gets bigger, it goes up. A negative number is left of or below the center.
     figure:
       alt:
         ja: x・yの座標と右・上の方向を比較
@@ -47,39 +47,39 @@ lines:
         ja: 位置と向き
         en: Position and direction
   featureLine2:
-    ja: 向きもxとyで決まるの？
-    en: Do x and y decide the direction too?
+    ja: じゃあ、向きもxとyで決まる？ 覚えることは少ないほうがいいな。
+    en: So do x and y decide the direction too? The less to remember, the better.
   featureLine3:
-    ja: 位置と向きは別の情報。右は90度、上は0度。この図で見比べよう。
-    en: Position and direction are separate. Right is 90 degrees and up is 0. Compare them in this figure.
+    ja: 残念ながら、位置と向きは別の情報なんです。右は90度、上は0度です。念のため、この図で見比べてくださいね。
+    en: I am afraid position and direction are separate. Right is 90 degrees and up is 0. To be sure, please compare them in this figure.
   practiceLine0:
-    ja: 左の(-120, 0)から右へ30歩なら、-90になるかな。
-    en: From (-120, 0) on the left, 30 steps to the right should be -90.
+    ja: 左の(-120, 0)から右へ30歩でしょ。-90かな？
+    en: From (-120, 0) on the left, 30 steps to the right. So, -90?
   practiceLine1:
-    ja: 動きの「x座標を…、y座標を…にする」で場所を設定し、90度に向け、30歩動かそう。
+    ja: 動きの「x座標を…、y座標を…にする」で場所を設定し、90度に向けて、30歩動かしてみましょう。
     en:
-    - 'Set the '
+    - "Please set the "
     - span:
         style: keyword
         text: coordinates
     - ' with "go to x: … y: …" in Motion, point in direction 90, and move 30 steps.'
   practiceLine2:
-    ja: 今度は先にドラッグしてから旗を押すね。
-    en: This time I'll drag it first and then press the flag.
+    ja: 今度は先にドラッグで変なところへ置いて、それから旗を押すね。
+    en: This time I'll drag it somewhere silly first, then press the flag.
   practiceLine3:
-    ja: どこからでも同じ到着点になるか、画面の座標欄で確かめよう。
+    ja: よい実験ですね！ どこからでも同じ到着点になるか、画面の座標欄で確かめてください。
     en:
-    - 'Check in the '
+    - "That is a good experiment! Please check in the "
     - span:
         style: keyword
         text: coordinates
-    - ' boxes on the screen that it arrives at the same point from anywhere.'
+    - " boxes on the screen that it arrives at the same point from anywhere."
   guide1Ask:
-    ja: 位置を決めるのはこのブロック。xを100、yを60に変えて、「実習スタートを送る」をクリックしてみよう。
-    en: This block sets the position. Change x to 100 and y to 60, then click "broadcast Start practice".
+    ja: 位置を決めるのは、このブロックです。xを100、yを60に変えて、「実習スタートを送る」をクリックしてみてください。
+    en: This block sets the position. Please change x to 100 and y to 60, then click "broadcast Start practice".
   guide1Result:
-    ja: (100, 60)に置かれてから右へ30歩。(130, 60)に着いた！
-    en: It was placed at (100, 60) and moved 30 steps to the right. It arrived at (130, 60)!
+    ja: (100, 60)に置かれてから右へ30歩。(130, 60)に着いた！ 連れ戻さなくていいの、楽だなあ。
+    en: It was placed at (100, 60) and moved 30 steps to the right. It's at (130, 60)! No more bringing it back. Nice and easy.
     figure:
       alt:
         ja: 「x座標を100、y座標を60にする」に変わったブロックと、ステージの右上寄りの(130, 60)にいるロボット。
@@ -88,11 +88,11 @@ lines:
         ja: 位置を変えた後のブロックと結果
         en: The blocks after changing the position, and the result
   guide2Ask:
-    ja: 次は向き。90を0に変えたら、どちらへ30歩進むと思う？ 予想してからクリックしよう。
-    en: Next, the direction. If you change 90 to 0, which way will it move 30 steps? Predict, then click.
+    ja: 次は向きです。90を0に変えたら、どちらへ30歩進むと思いますか？ 予想してからクリックしてくださいね。
+    en: Next is the direction. If you change 90 to 0, which way do you think it will move 30 steps? Please predict, and then click.
   guide2Result:
-    ja: 今度は上へ進んで(100, 90)。xは変わらず、yだけが30増えたよ。
-    en: This time it went up to (100, 90). x stayed the same and only y grew by 30.
+    ja: 上だ！ (100, 90)に着いた。xはそのままで、yだけ30増えてる。
+    en: Up! It's at (100, 90). x is the same, and only y grew by 30.
     figure:
       alt:
         ja: 「0度に向ける」に変わったブロックと、(100, 90)にいるロボット。
@@ -101,17 +101,17 @@ lines:
         ja: 向きを0度にした後のブロックと結果
         en: The blocks after setting the direction to 0, and the result
   practiceLink:
-    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試そう。
-    en: Open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
+    ja: 単元の「自分で組む実習」から標準Scratch作品を別に開いて、ここでの予想を試してみましょう。
+    en: Please open the ordinary Scratch project separately from "Build it yourself" in the unit, and test what you predicted here.
   moreLine0:
-    ja: どこにいたとしてもいったん-120に戻るんだ。
-    en: Wherever it was, it goes back to -120 first.
+    ja: どこに置いても、いったん-120に戻るんだ。冷蔵庫の前に戻ってくるぼくみたい。
+    en: Wherever I put it, it goes back to -120 first. Just like me and the fridge.
   moreLine1:
-    ja: 位置を設定する命令と、今の位置から動く命令を区別できたね。
-    en: Now you can tell a command that sets the position from one that moves from the current place.
+    ja: 位置を設定する命令と、今の位置から動く命令の違いですね。実はステージの横は-240から240までで……つい話しすぎました。
+    en: That is the difference between a command that sets the position and one that moves from the current place. The stage actually goes from -240 to 240 across, and... sorry, I am talking too much.
   moreLine2:
-    ja: 向きを0度に変えれば上側に進むはず。
-    en: If I change the direction to 0, it should go up.
+    ja: 向きを0度にしたら、上に進むはずだよね。もうちょっと試したいな。
+    en: If I make the direction 0, it should go up. I want to try a bit more.
   moreLine3:
-    ja: 初期位置と向きを一つずつ変え、予想と実際を記録しよう。
-    en: Change the start and the direction one at a time, and write down what you predict and what happens.
+    ja: ぜひ試してください。初期位置と向きは一つずつ変えて、予想と実際を記録しましょう。
+    en: Please do. Change the start and the direction one at a time, and write down what you predict and what happens.
